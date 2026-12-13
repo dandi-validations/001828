@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 1538
+By severity:
+  ERROR: 505
+  WARNING: 3
+  INFO: 1030
+By validator:
+  dandi: 1030
+  nwbinspector: 508
+By standard:
+  DANDI-LAYOUT: 1030
+  N/A: 508
