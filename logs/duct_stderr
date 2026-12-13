@@ -1,0 +1,1063 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:23:36,249 [    INFO] Validating 1030 files
+2026-12-13 05:23:52,152 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:52,178 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:52,589 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:52,757 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:52,841 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:54,927 [    INFO] [1/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-19T11-45-51_image.nwb: 1 issue
+2026-12-13 05:23:54,998 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:54,992 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:54,996 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:23:55,573 [    INFO] [2/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-23T12-58-12_image.nwb: 1 issue
+2026-12-13 05:23:55,758 [    INFO] [3/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-17T14-41-47_image.nwb: 1 issue
+2026-12-13 05:23:55,812 [    INFO] [4/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-16T16-59-47_image.nwb: 1 issue
+2026-12-13 05:23:56,271 [    INFO] [5/1030] sub-729837/sub-729837_ses-tmaze-2023-09-25T09-12-10_behavior+image.nwb: 1 issue
+2026-12-13 05:23:58,225 [    INFO] [6/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-16T15-09-09_image.nwb: 1 issue
+2026-12-13 05:23:58,735 [    INFO] [7/1030] sub-798395/sub-798395_ses-oft-2024-04-29T14-54-00_behavior+image.nwb: 1 issue
+2026-12-13 05:23:59,766 [    INFO] [8/1030] sub-687642/sub-687642_ses-tmaze-2023-05-16T12-21-10_behavior+image.nwb: 1 issue
+2026-12-13 05:24:06,213 [    INFO] [9/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-19T10-45-59_image.nwb: 1 issue
+2026-12-13 05:24:07,018 [    INFO] [10/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-23T11-53-22_image.nwb: 1 issue
+2026-12-13 05:24:07,549 [    INFO] [11/1030] sub-960161/sub-960161_ses-reaching-test-2025-08-18T10-34-44-960161_image.nwb: 1 issue
+2026-12-13 05:24:07,878 [    INFO] [12/1030] sub-960161/sub-960161_ses-reaching-test-2025-08-15T10-07-47-960161_image.nwb: 1 issue
+2026-12-13 05:24:09,474 [    INFO] [13/1030] sub-810731/sub-810731_ses-oft-2024-06-03T15-19-22_behavior+image.nwb: 1 issue
+2026-12-13 05:24:10,325 [    INFO] [14/1030] sub-810731/sub-810731_ses-oft-2024-04-29T15-44-20_behavior+image.nwb: 1 issue
+2026-12-13 05:24:12,363 [    INFO] [15/1030] sub-776768/sub-776768_ses-tmaze-2024-03-05T10-33-57_image.nwb: 1 issue
+2026-12-13 05:24:12,905 [    INFO] [16/1030] sub-776768/sub-776768_ses-oft-2024-02-27T15-56-31_behavior+image.nwb: 1 issue
+2026-12-13 05:24:13,363 [    INFO] [17/1030] sub-960161/sub-960161_ses-tmaze-2025-07-16T11-57-06_behavior+image.nwb: 1 issue
+2026-12-13 05:24:13,778 [    INFO] [18/1030] sub-776768/sub-776768_ses-tmaze-2024-03-04T10-31-00_image.nwb: 1 issue
+2026-12-13 05:24:14,011 [    INFO] [19/1030] sub-776768/sub-776768_ses-tmaze-2024-03-03T14-22-12_image.nwb: 1 issue
+2026-12-13 05:24:17,344 [    INFO] [20/1030] sub-776768/sub-776768_ses-tmaze-2024-03-06T10-44-12_image.nwb: 1 issue
+2026-12-13 05:24:20,878 [    INFO] [21/1030] sub-776768/sub-776768_ses-reaching-test-2024-04-19T11-14-48_image.nwb: 1 issue
+2026-12-13 05:24:21,587 [    INFO] [22/1030] sub-687644/sub-687644_ses-tmaze-2023-06-28T09-41-23_image.nwb: 1 issue
+2026-12-13 05:24:22,580 [    INFO] [23/1030] sub-776768/sub-776768_ses-reaching-test-2024-04-16T11-47-04_image.nwb: 1 issue
+2026-12-13 05:24:22,828 [    INFO] [24/1030] sub-816510/sub-816510_ses-reaching-test-2024-07-03T10-46-37_image.nwb: 1 issue
+2026-12-13 05:24:24,029 [    INFO] [25/1030] sub-687644/sub-687644_ses-tmaze-2023-06-27T13-26-47_image.nwb: 1 issue
+2026-12-13 05:24:25,195 [    INFO] [26/1030] sub-826977/sub-826977_ses-oft-2024-06-05T11-57-50_behavior+image.nwb: 1 issue
+2026-12-13 05:24:26,040 [    INFO] [27/1030] sub-542163/sub-542163_ses-tmaze-2022-06-18T12-23-45_behavior+image.nwb: 1 issue
+2026-12-13 05:24:27,202 [    INFO] [28/1030] sub-816510/sub-816510_ses-oft-2024-06-10T12-49-11_behavior+image.nwb: 1 issue
+2026-12-13 05:24:31,697 [    INFO] [29/1030] sub-687644/sub-687644_ses-tmaze-2023-06-25T15-03-08_image.nwb: 1 issue
+2026-12-13 05:24:31,828 [    INFO] [30/1030] sub-687644/sub-687644_ses-tmaze-2023-06-26T14-31-31_image.nwb: 1 issue
+2026-12-13 05:24:34,349 [    INFO] [31/1030] sub-687644/sub-687644_ses-oft-2023-05-16T15-40-21_behavior+image.nwb: 1 issue
+2026-12-13 05:24:39,329 [    INFO] [32/1030] sub-687662/sub-687662_ses-reaching-test-2023-06-20T12-59-52_image.nwb: 1 issue
+2026-12-13 05:24:42,648 [    INFO] [33/1030] sub-544685/sub-544685_ses-tmaze-2022-06-18T14-00-19_behavior+image.nwb: 1 issue
+2026-12-13 05:24:42,994 [    INFO] [34/1030] sub-687662/sub-687662_ses-tmaze-2023-05-16T12-46-55_behavior+image.nwb: 1 issue
+2026-12-13 05:24:43,896 [    INFO] [35/1030] sub-851592/sub-851592_ses-reaching-test-2025-02-01T18-32-32_image.nwb: 1 issue
+2026-12-13 05:24:43,993 [    INFO] [36/1030] sub-851592/sub-851592_ses-reaching-test-2025-01-29T12-55-00_image.nwb: 1 issue
+2026-12-13 05:24:44,358 [    INFO] [37/1030] sub-796287/sub-796287_ses-reaching-test-2024-04-24T10-03-17_image.nwb: 1 issue
+2026-12-13 05:24:44,380 [    INFO] [38/1030] sub-743242/sub-743242_ses-tmaze-2023-09-25T10-01-45_behavior+image.nwb: 1 issue
+2026-12-13 05:24:45,168 [    INFO] [39/1030] sub-687662/sub-687662_ses-tmaze-2023-05-05T13-09-53_behavior+image.nwb: 1 issue
+2026-12-13 05:24:46,859 [    INFO] [40/1030] sub-796287/sub-796287_ses-reaching-test-2024-04-23T10-26-59_image.nwb: 1 issue
+2026-12-13 05:24:51,735 [    INFO] [41/1030] sub-914943/sub-914943_ses-reaching-test-2025-06-04T12-23-34-914943_image.nwb: 1 issue
+2026-12-13 05:24:53,403 [    INFO] [42/1030] sub-730152/sub-730152_ses-tmaze-2023-11-21T14-31-30_image.nwb: 1 issue
+2026-12-13 05:24:54,327 [    INFO] [43/1030] sub-914943/sub-914943_ses-reaching-test-2025-06-01T13-55-09-914943_image.nwb: 1 issue
+2026-12-13 05:24:56,083 [    INFO] [44/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-14T11-09-02_image.nwb: 1 issue
+2026-12-13 05:24:56,853 [    INFO] [45/1030] sub-796287/sub-796287_ses-oft-2024-04-10T10-38-05_behavior+image.nwb: 1 issue
+2026-12-13 05:24:57,218 [    INFO] [46/1030] sub-978888/sub-978888_ses-oft-2025-10-10T10-48-31_behavior+image.nwb: 1 issue
+2026-12-13 05:24:57,442 [    INFO] [47/1030] sub-730152/sub-730152_ses-tmaze-2023-11-23T13-28-55_image.nwb: 1 issue
+2026-12-13 05:24:57,791 [    INFO] [48/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-10T13-18-30_image.nwb: 1 issue
+2026-12-13 05:24:58,107 [    INFO] [49/1030] sub-914943/sub-914943_ses-oft-2025-05-06T15-48-52_behavior+image.nwb: 1 issue
+2026-12-13 05:25:02,895 [    INFO] [50/1030] sub-730152/sub-730152_ses-tmaze-2023-11-22T14-59-23_image.nwb: 1 issue
+2026-12-13 05:25:04,180 [    INFO] [51/1030] sub-502044/sub-502044_ses-tmaze-2022-03-25T13-35-27_image.nwb: 1 issue
+2026-12-13 05:25:04,537 [    INFO] [52/1030] sub-730152/sub-730152_ses-tmaze-2023-11-24T09-03-56_image.nwb: 1 issue
+2026-12-13 05:25:04,804 [    INFO] [53/1030] sub-502044/sub-502044_ses-tmaze-2022-03-22T15-18-58_image.nwb: 1 issue
+2026-12-13 05:25:05,004 [    INFO] [54/1030] sub-502044/sub-502044_ses-tmaze-2022-03-24T11-30-19_image.nwb: 1 issue
+2026-12-13 05:25:06,698 [    INFO] [55/1030] sub-730152/sub-730152_ses-oft-2023-10-16T11-15-48_behavior+image.nwb: 1 issue
+2026-12-13 05:25:07,104 [    INFO] [56/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-10T13-09-47_image.nwb: 1 issue
+2026-12-13 05:25:07,740 [    INFO] [57/1030] sub-502044/sub-502044_ses-tmaze-2022-03-23T16-59-59_image.nwb: 1 issue
+2026-12-13 05:25:09,510 [    INFO] [58/1030] sub-726079/sub-726079_ses-tmaze-2023-09-13T14-14-43_behavior+image.nwb: 1 issue
+2026-12-13 05:25:13,354 [    INFO] [59/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-12T12-37-40_image.nwb: 1 issue
+2026-12-13 05:25:14,783 [    INFO] [60/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-13T10-44-26_image.nwb: 1 issue
+2026-12-13 05:25:15,013 [    INFO] [61/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-18T09-43-44_image.nwb: 1 issue
+2026-12-13 05:25:20,260 [    INFO] [62/1030] sub-531641/sub-531641_ses-tmaze-2022-03-24T15-32-03_image.nwb: 1 issue
+2026-12-13 05:25:20,510 [    INFO] [63/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-19T11-30-17_image.nwb: 1 issue
+2026-12-13 05:25:20,799 [    INFO] [64/1030] sub-842430/sub-842430_ses-oft-2024-09-10T11-13-52_behavior+image.nwb: 1 issue
+2026-12-13 05:25:20,935 [    INFO] [65/1030] sub-531641/sub-531641_ses-tmaze-2022-03-23T18-20-30_image.nwb: 1 issue
+2026-12-13 05:25:21,074 [    INFO] [66/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-16T13-09-57_image.nwb: 1 issue
+2026-12-13 05:25:21,165 [    INFO] [67/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-23T14-19-12_image.nwb: 1 issue
+2026-12-13 05:25:21,969 [    INFO] [68/1030] sub-531641/sub-531641_ses-tmaze-2022-03-25T15-06-15_image.nwb: 1 issue
+2026-12-13 05:25:25,008 [    INFO] [69/1030] sub-661506/sub-661506_ses-tmaze-2023-05-16T11-53-31_behavior+image.nwb: 1 issue
+2026-12-13 05:25:27,211 [    INFO] [70/1030] sub-502047/sub-502047_ses-tmaze-2022-03-23T17-23-22_image.nwb: 1 issue
+2026-12-13 05:25:27,441 [    INFO] [71/1030] sub-531641/sub-531641_ses-tmaze-2022-03-22T16-49-38_image.nwb: 1 issue
+2026-12-13 05:25:27,615 [    INFO] [72/1030] sub-502047/sub-502047_ses-tmaze-2022-03-24T11-57-15_image.nwb: 1 issue
+2026-12-13 05:25:28,222 [    INFO] [73/1030] sub-502047/sub-502047_ses-tmaze-2022-03-22T15-44-15_image.nwb: 1 issue
+2026-12-13 05:25:30,705 [    INFO] [74/1030] sub-502047/sub-502047_ses-tmaze-2022-03-25T14-01-53_image.nwb: 1 issue
+2026-12-13 05:25:30,860 [    INFO] [75/1030] sub-741985/sub-741985_ses-tmaze-2023-09-25T09-28-51_behavior+image.nwb: 1 issue
+2026-12-13 05:25:32,008 [    INFO] [76/1030] sub-714029/sub-714029_ses-tmaze-2023-10-06T08-46-32_image.nwb: 1 issue
+2026-12-13 05:25:33,219 [    INFO] [77/1030] sub-714029/sub-714029_ses-tmaze-2023-10-07T15-25-32_image.nwb: 1 issue
+2026-12-13 05:25:36,130 [    INFO] [78/1030] sub-698644/sub-698644_ses-tmaze-2023-05-25T17-09-12_behavior+image.nwb: 1 issue
+2026-12-13 05:25:37,590 [    INFO] [79/1030] sub-714029/sub-714029_ses-tmaze-2023-09-21T08-52-24_behavior+image.nwb: 1 issue
+2026-12-13 05:25:38,020 [    INFO] [80/1030] sub-714029/sub-714029_ses-tmaze-2023-10-09T10-02-59_image.nwb: 1 issue
+2026-12-13 05:25:38,404 [    INFO] [81/1030] sub-714029/sub-714029_ses-tmaze-2023-10-08T13-48-20_image.nwb: 1 issue
+2026-12-13 05:25:38,439 [    INFO] [82/1030] sub-717031/sub-717031_ses-tmaze-2023-10-07T15-37-33_image.nwb: 1 issue
+2026-12-13 05:25:40,351 [    INFO] [83/1030] sub-714029/sub-714029_ses-reaching-test-2023-11-10T10-20-03_image.nwb: 1 issue
+2026-12-13 05:25:42,458 [    INFO] [84/1030] sub-717031/sub-717031_ses-tmaze-2023-10-08T14-01-15_image.nwb: 1 issue
+2026-12-13 05:25:43,155 [    INFO] [85/1030] sub-702566/sub-702566_ses-tmaze-2023-06-05T10-13-43_behavior+image.nwb: 1 issue
+2026-12-13 05:25:45,080 [    INFO] [86/1030] sub-717031/sub-717031_ses-tmaze-2023-10-09T10-15-02_image.nwb: 1 issue
+2026-12-13 05:25:45,147 [    INFO] [87/1030] sub-717031/sub-717031_ses-tmaze-2023-10-06T08-59-31_image.nwb: 1 issue
+2026-12-13 05:25:47,559 [    INFO] [88/1030] sub-708064/sub-708064_ses-tmaze-2023-11-22T14-24-59_image.nwb: 1 issue
+2026-12-13 05:25:48,126 [    INFO] [89/1030] sub-717031/sub-717031_ses-tmaze-2023-09-21T09-00-54_behavior+image.nwb: 1 issue
+2026-12-13 05:25:49,760 [    INFO] [90/1030] sub-741989/sub-741989_ses-tmaze-2023-09-25T09-45-13_behavior+image.nwb: 1 issue
+2026-12-13 05:25:49,796 [    INFO] [91/1030] sub-708064/sub-708064_ses-tmaze-2023-11-21T13-55-35_image.nwb: 1 issue
+2026-12-13 05:25:50,180 [    INFO] [92/1030] sub-797006/sub-797006_ses-oft-2024-04-29T14-46-41_behavior+image.nwb: 1 issue
+2026-12-13 05:25:54,797 [    INFO] [93/1030] sub-708064/sub-708064_ses-tmaze-2023-11-23T12-54-29_image.nwb: 1 issue
+2026-12-13 05:25:54,968 [    INFO] [94/1030] sub-708064/sub-708064_ses-tmaze-2023-11-24T08-26-45_image.nwb: 1 issue
+2026-12-13 05:25:55,047 [    INFO] [95/1030] sub-708064/sub-708064_ses-tmaze-2023-09-21T08-29-54_behavior+image.nwb: 1 issue
+2026-12-13 05:25:56,875 [    INFO] [96/1030] sub-531639/sub-531639_ses-tmaze-2022-03-22T16-37-11_image.nwb: 1 issue
+2026-12-13 05:25:57,050 [    INFO] [97/1030] sub-796284/sub-796284_ses-reaching-test-2024-04-24T09-44-40_image.nwb: 1 issue
+2026-12-13 05:25:59,014 [    INFO] [98/1030] sub-796284/sub-796284_ses-reaching-test-2024-04-23T10-04-21_image.nwb: 1 issue
+2026-12-13 05:26:00,422 [    INFO] [99/1030] sub-969707/sub-969707_ses-oft-2025-10-10T10-41-05_behavior+image.nwb: 1 issue
+2026-12-13 05:26:01,640 [    INFO] [100/1030] sub-531639/sub-531639_ses-tmaze-2022-03-25T14-53-14_image.nwb: 1 issue
+2026-12-13 05:26:01,794 [    INFO] [101/1030] sub-531639/sub-531639_ses-tmaze-2022-03-24T15-18-20_image.nwb: 1 issue
+2026-12-13 05:26:01,858 [    INFO] [102/1030] sub-531639/sub-531639_ses-tmaze-2022-03-23T18-09-41_image.nwb: 1 issue
+2026-12-13 05:26:03,213 [    INFO] [103/1030] sub-796284/sub-796284_ses-oft-2024-04-10T10-13-17_behavior+image.nwb: 1 issue
+2026-12-13 05:26:03,485 [    INFO] [104/1030] sub-661507/sub-661507_ses-reaching-test-2023-06-21T15-50-26_image.nwb: 1 issue
+2026-12-13 05:26:06,603 [    INFO] [105/1030] sub-661507/sub-661507_ses-reaching-test-2023-06-20T12-22-30_image.nwb: 1 issue
+2026-12-13 05:26:11,027 [    INFO] [106/1030] sub-953108/sub-953108_ses-reaching-test-2025-08-15T14-07-56-953108_image.nwb: 1 issue
+2026-12-13 05:26:11,745 [    INFO] [107/1030] sub-779575/sub-779575_ses-tmaze-2024-03-04T11-07-45_image.nwb: 1 issue
+2026-12-13 05:26:12,197 [    INFO] [108/1030] sub-953108/sub-953108_ses-reaching-test-2025-08-19T14-21-04-953108_image.nwb: 1 issue
+2026-12-13 05:26:13,419 [    INFO] [109/1030] sub-661507/sub-661507_ses-tmaze-2023-05-05T12-07-03_behavior+image.nwb: 1 issue
+2026-12-13 05:26:16,996 [    INFO] [110/1030] sub-953108/sub-953108_ses-tmaze-2025-07-16T11-40-00_behavior+image.nwb: 1 issue
+2026-12-13 05:26:17,059 [    INFO] [111/1030] sub-779575/sub-779575_ses-oft-2024-02-27T16-11-17_behavior+image.nwb: 1 issue
+2026-12-13 05:26:17,481 [    INFO] [112/1030] sub-779575/sub-779575_ses-reaching-test-2024-04-16T13-09-46_image.nwb: 1 issue
+2026-12-13 05:26:18,217 [    INFO] [113/1030] sub-730154/sub-730154_ses-oft-2023-10-16T11-29-13_behavior+image.nwb: 1 issue
+2026-12-13 05:26:19,467 [    INFO] [114/1030] sub-779575/sub-779575_ses-tmaze-2024-03-06T11-20-02_image.nwb: 1 issue
+2026-12-13 05:26:19,499 [    INFO] [115/1030] sub-779575/sub-779575_ses-tmaze-2024-03-03T14-59-28_image.nwb: 1 issue
+2026-12-13 05:26:19,755 [    INFO] [116/1030] sub-779575/sub-779575_ses-tmaze-2024-03-05T11-13-23_image.nwb: 1 issue
+2026-12-13 05:26:24,374 [    INFO] [117/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-18T12-17-56_image.nwb: 1 issue
+2026-12-13 05:26:25,215 [    INFO] [118/1030] sub-730156/sub-730156_ses-tmaze-2023-10-07T17-05-55_image.nwb: 1 issue
+2026-12-13 05:26:26,185 [    INFO] [119/1030] sub-730156/sub-730156_ses-tmaze-2023-10-06T16-27-08_image.nwb: 1 issue
+2026-12-13 05:26:26,445 [    INFO] [120/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-23T12-22-47_image.nwb: 1 issue
+2026-12-13 05:26:26,882 [    INFO] [121/1030] sub-730156/sub-730156_ses-tmaze-2023-10-09T11-54-54_image.nwb: 1 issue
+2026-12-13 05:26:27,405 [    INFO] [122/1030] sub-730156/sub-730156_ses-tmaze-2023-10-08T15-28-51_image.nwb: 1 issue
+2026-12-13 05:26:28,239 [    INFO] [123/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-23T12-15-20_image.nwb: 1 issue
+2026-12-13 05:26:28,247 [    INFO] [124/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-16T15-27-52_image.nwb: 1 issue
+2026-12-13 05:26:35,795 [    INFO] [125/1030] sub-770699/sub-770699_ses-tmaze-2024-03-06T10-08-41_image.nwb: 1 issue
+2026-12-13 05:26:35,915 [    INFO] [126/1030] sub-770699/sub-770699_ses-tmaze-2024-03-03T13-45-15_image.nwb: 1 issue
+2026-12-13 05:26:35,942 [    INFO] [127/1030] sub-770699/sub-770699_ses-tmaze-2024-03-05T09-52-53_image.nwb: 1 issue
+2026-12-13 05:26:36,066 [    INFO] [128/1030] sub-730156/sub-730156_ses-tmaze-2023-09-21T09-30-03_behavior+image.nwb: 1 issue
+2026-12-13 05:26:36,199 [    INFO] [129/1030] sub-770699/sub-770699_ses-tmaze-2024-03-04T09-45-11_image.nwb: 1 issue
+2026-12-13 05:26:36,934 [    INFO] [130/1030] sub-969704/sub-969704_ses-oft-2025-10-10T10-25-21_behavior+image.nwb: 1 issue
+2026-12-13 05:26:37,430 [    INFO] [131/1030] sub-698322/sub-698322_ses-oft-2023-05-17T16-15-38_behavior+image.nwb: 1 issue
+2026-12-13 05:26:39,170 [    INFO] [132/1030] sub-726082/sub-726082_ses-tmaze-2023-09-13T14-22-45_behavior+image.nwb: 1 issue
+2026-12-13 05:26:44,454 [    INFO] [133/1030] sub-770699/sub-770699_ses-reaching-test-2024-04-16T10-29-39_image.nwb: 1 issue
+2026-12-13 05:26:47,883 [    INFO] [134/1030] sub-770699/sub-770699_ses-oft-2024-02-27T15-34-16_behavior+image.nwb: 1 issue
+2026-12-13 05:26:49,628 [    INFO] [135/1030] sub-810734/sub-810734_ses-oft-2024-06-03T15-33-43_behavior+image.nwb: 1 issue
+2026-12-13 05:26:50,705 [    INFO] [136/1030] sub-810734/sub-810734_ses-oft-2024-04-29T16-03-00_behavior+image.nwb: 1 issue
+2026-12-13 05:26:51,921 [    INFO] [137/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-17T11-51-45_image.nwb: 1 issue
+2026-12-13 05:26:52,981 [    INFO] [138/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-24T14-06-00_image.nwb: 1 issue
+2026-12-13 05:26:54,572 [    INFO] [139/1030] sub-588001/sub-588001_ses-tmaze-2022-10-18T14-52-26_behavior+image.nwb: 1 issue
+2026-12-13 05:26:54,828 [    INFO] [140/1030] sub-587999/sub-587999_ses-tmaze-2022-10-18T14-36-08_behavior+image.nwb: 1 issue
+2026-12-13 05:26:55,848 [    INFO] [141/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-20T10-19-49_image.nwb: 1 issue
+2026-12-13 05:26:56,636 [    INFO] [142/1030] sub-960849/sub-960849_ses-reaching-test-2025-08-15T13-28-04-960849_image.nwb: 1 issue
+2026-12-13 05:26:57,360 [    INFO] [143/1030] sub-960849/sub-960849_ses-reaching-test-2025-08-18T13-36-40-960849_image.nwb: 1 issue
+2026-12-13 05:27:04,658 [    INFO] [144/1030] sub-960849/sub-960849_ses-tmaze-2025-07-16T12-43-22_behavior+image.nwb: 1 issue
+2026-12-13 05:27:05,198 [    INFO] [145/1030] sub-775251/sub-775251_ses-reaching-test-2024-04-24T10-44-02_image.nwb: 1 issue
+2026-12-13 05:27:05,877 [    INFO] [146/1030] sub-775251/sub-775251_ses-reaching-test-2024-04-23T11-12-39_image.nwb: 1 issue
+2026-12-13 05:27:06,567 [    INFO] [147/1030] sub-969706/sub-969706_ses-oft-2025-10-10T10-34-07_behavior+image.nwb: 1 issue
+2026-12-13 05:27:06,861 [    INFO] [148/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-20T16-19-54_image.nwb: 1 issue
+2026-12-13 05:27:06,942 [    INFO] [149/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-17T09-37-58_image.nwb: 1 issue
+2026-12-13 05:27:08,549 [    INFO] [150/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-23T16-52-27_image.nwb: 1 issue
+2026-12-13 05:27:10,948 [    INFO] [151/1030] sub-775251/sub-775251_ses-oft-2024-04-10T11-30-59_behavior+image.nwb: 1 issue
+2026-12-13 05:27:13,657 [    INFO] [152/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-20T14-51-33_image.nwb: 1 issue
+2026-12-13 05:27:15,564 [    INFO] [153/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-23T12-38-35_image.nwb: 1 issue
+2026-12-13 05:27:18,437 [    INFO] [154/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-17T14-14-59_image.nwb: 1 issue
+2026-12-13 05:27:19,696 [    INFO] [155/1030] sub-700067/sub-700067_ses-tmaze-2023-05-25T17-27-56_behavior+image.nwb: 1 issue
+2026-12-13 05:27:20,363 [    INFO] [156/1030] sub-758502/sub-758502_ses-reaching-test-2024-04-23T11-35-02_image.nwb: 1 issue
+2026-12-13 05:27:20,778 [    INFO] [157/1030] sub-758502/sub-758502_ses-reaching-test-2024-04-24T11-02-18_image.nwb: 1 issue
+2026-12-13 05:27:20,785 [    INFO] [158/1030] sub-721926/sub-721926_ses-tmaze-2023-09-13T13-52-27_behavior+image.nwb: 1 issue
+2026-12-13 05:27:23,908 [    INFO] [159/1030] sub-775250/sub-775250_ses-reaching-test-2024-04-24T10-24-02_image.nwb: 1 issue
+2026-12-13 05:27:26,222 [    INFO] [160/1030] sub-758502/sub-758502_ses-oft-2024-04-10T15-15-35_behavior+image.nwb: 1 issue
+2026-12-13 05:27:26,916 [    INFO] [161/1030] sub-779570/sub-779570_ses-tmaze-2024-03-06T10-55-58_image.nwb: 1 issue
+2026-12-13 05:27:26,926 [    INFO] [162/1030] sub-758502/sub-758502_ses-oft-2024-04-10T15-07-35_behavior+image.nwb: 1 issue
+2026-12-13 05:27:27,412 [    INFO] [163/1030] sub-779570/sub-779570_ses-tmaze-2024-03-05T10-45-51_image.nwb: 1 issue
+2026-12-13 05:27:30,608 [    INFO] [164/1030] sub-779570/sub-779570_ses-oft-2024-02-27T15-17-17_behavior+image.nwb: 1 issue
+2026-12-13 05:27:31,514 [    INFO] [165/1030] sub-775250/sub-775250_ses-oft-2024-04-10T11-07-48_behavior+image.nwb: 1 issue
+2026-12-13 05:27:32,780 [    INFO] [166/1030] sub-779570/sub-779570_ses-tmaze-2024-03-03T14-34-35_image.nwb: 1 issue
+2026-12-13 05:27:33,763 [    INFO] [167/1030] sub-779570/sub-779570_ses-tmaze-2024-03-04T10-42-51_image.nwb: 1 issue
+2026-12-13 05:27:34,286 [    INFO] [168/1030] sub-960847/sub-960847_ses-reaching-test-2025-08-20T12-20-09-960847_image.nwb: 1 issue
+2026-12-13 05:27:37,203 [    INFO] [169/1030] sub-779570/sub-779570_ses-reaching-test-2024-04-16T12-12-00_image.nwb: 1 issue
+2026-12-13 05:27:38,575 [    INFO] [170/1030] sub-960847/sub-960847_ses-tmaze-2025-07-16T12-35-27_behavior+image.nwb: 1 issue
+2026-12-13 05:27:39,575 [    INFO] [171/1030] sub-960847/sub-960847_ses-reaching-test-2025-08-17T13-24-47-960847_image.nwb: 1 issue
+2026-12-13 05:27:44,955 [    INFO] [172/1030] sub-714028/sub-714028_ses-tmaze-2023-10-08T13-35-56_image.nwb: 1 issue
+2026-12-13 05:27:45,738 [    INFO] [173/1030] sub-714028/sub-714028_ses-tmaze-2023-10-09T09-50-40_image.nwb: 1 issue
+2026-12-13 05:27:45,887 [    INFO] [174/1030] sub-714028/sub-714028_ses-tmaze-2023-10-07T15-13-15_image.nwb: 1 issue
+2026-12-13 05:27:46,099 [    INFO] [175/1030] sub-702565/sub-702565_ses-tmaze-2023-06-05T10-06-22_behavior+image.nwb: 1 issue
+2026-12-13 05:27:46,196 [    INFO] [176/1030] sub-741984/sub-741984_ses-tmaze-2023-09-25T09-21-19_behavior+image.nwb: 1 issue
+2026-12-13 05:27:46,222 [    INFO] [177/1030] sub-726078/sub-726078_ses-tmaze-2023-09-12T15-15-19_behavior+image.nwb: 1 issue
+2026-12-13 05:27:46,931 [    INFO] [178/1030] sub-717250/sub-717250_ses-tmaze-2023-09-06T14-55-02_behavior+image.nwb: 1 issue
+2026-12-13 05:27:50,971 [    INFO] [179/1030] sub-702563/sub-702563_ses-tmaze-2023-06-05T09-48-38_behavior+image.nwb: 1 issue
+2026-12-13 05:27:52,332 [    INFO] [180/1030] sub-714028/sub-714028_ses-tmaze-2023-10-06T08-33-56_image.nwb: 1 issue
+2026-12-13 05:27:53,412 [    INFO] [181/1030] sub-714028/sub-714028_ses-reaching-test-2023-11-10T10-03-20_image.nwb: 1 issue
+2026-12-13 05:27:55,851 [    INFO] [182/1030] sub-714028/sub-714028_ses-reaching-test-2023-11-14T10-08-53_image.nwb: 1 issue
+2026-12-13 05:27:58,670 [    INFO] [183/1030] sub-714028/sub-714028_ses-tmaze-2023-09-21T08-45-06_behavior+image.nwb: 1 issue
+2026-12-13 05:27:59,300 [    INFO] [184/1030] sub-707111/sub-707111_ses-tmaze-2023-06-13T17-09-07_behavior+image.nwb: 1 issue
+2026-12-13 05:27:59,665 [    INFO] [185/1030] sub-725299/sub-725299_ses-tmaze-2023-10-09T10-28-10_image.nwb: 1 issue
+2026-12-13 05:27:59,824 [    INFO] [186/1030] sub-725299/sub-725299_ses-tmaze-2023-10-08T14-13-27_image.nwb: 1 issue
+2026-12-13 05:28:00,218 [    INFO] [187/1030] sub-725299/sub-725299_ses-tmaze-2023-10-06T14-51-27_image.nwb: 1 issue
+2026-12-13 05:28:02,904 [    INFO] [188/1030] sub-826978/sub-826978_ses-oft-2024-06-05T12-05-31_behavior+image.nwb: 1 issue
+2026-12-13 05:28:03,374 [    INFO] [189/1030] sub-725299/sub-725299_ses-tmaze-2023-09-21T09-09-32_behavior+image.nwb: 1 issue
+2026-12-13 05:28:05,022 [    INFO] [190/1030] sub-725299/sub-725299_ses-tmaze-2023-10-07T15-50-25_image.nwb: 1 issue
+2026-12-13 05:28:05,510 [    INFO] [191/1030] sub-960852/sub-960852_ses-reaching-test-2025-08-15T12-43-57-960852_image.nwb: 1 issue
+2026-12-13 05:28:06,145 [    INFO] [192/1030] sub-960852/sub-960852_ses-reaching-test-2025-08-18T12-57-24-960852_image.nwb: 1 issue
+2026-12-13 05:28:13,221 [    INFO] [193/1030] sub-960852/sub-960852_ses-tmaze-2025-07-16T12-59-52_behavior+image.nwb: 1 issue
+2026-12-13 05:28:14,198 [    INFO] [194/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-13T14-13-03_image.nwb: 1 issue
+2026-12-13 05:28:14,644 [    INFO] [195/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-15T10-59-23_image.nwb: 1 issue
+2026-12-13 05:28:14,899 [    INFO] [196/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-16T11-00-22_image.nwb: 1 issue
+2026-12-13 05:28:15,263 [    INFO] [197/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-18T08-29-49_image.nwb: 1 issue
+2026-12-13 05:28:16,097 [    INFO] [198/1030] sub-543453/sub-543453_ses-tmaze-2022-06-18T12-07-43_behavior+image.nwb: 1 issue
+2026-12-13 05:28:16,141 [    INFO] [199/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-23T16-17-58_image.nwb: 1 issue
+2026-12-13 05:28:17,154 [    INFO] [200/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-20T15-44-50_image.nwb: 1 issue
+2026-12-13 05:28:21,485 [    INFO] [201/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-14T09-53-36_image.nwb: 1 issue
+2026-12-13 05:28:26,892 [    INFO] [202/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-16T14-51-18_image.nwb: 1 issue
+2026-12-13 05:28:27,326 [    INFO] [203/1030] sub-850882/sub-850882_ses-reaching-test-2025-01-29T10-56-44_image.nwb: 1 issue
+2026-12-13 05:28:27,694 [    INFO] [204/1030] sub-544686/sub-544686_ses-tmaze-2022-06-18T14-15-38_behavior+image.nwb: 1 issue
+2026-12-13 05:28:27,846 [    INFO] [205/1030] sub-850882/sub-850882_ses-reaching-test-2025-02-01T16-40-02_image.nwb: 1 issue
+2026-12-13 05:28:29,128 [    INFO] [206/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-19T10-26-31_image.nwb: 1 issue
+2026-12-13 05:28:29,191 [    INFO] [207/1030] sub-521557/sub-521557_ses-tmaze-2022-03-25T14-40-09_image.nwb: 1 issue
+2026-12-13 05:28:29,225 [    INFO] [208/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-23T11-29-49_image.nwb: 1 issue
+2026-12-13 05:28:29,733 [    INFO] [209/1030] sub-721927/sub-721927_ses-tmaze-2023-09-13T13-59-12_behavior+image.nwb: 1 issue
+2026-12-13 05:28:32,694 [    INFO] [210/1030] sub-521557/sub-521557_ses-tmaze-2022-03-22T16-22-57_image.nwb: 1 issue
+2026-12-13 05:28:34,395 [    INFO] [211/1030] sub-521557/sub-521557_ses-tmaze-2022-03-23T17-58-15_image.nwb: 1 issue
+2026-12-13 05:28:34,929 [    INFO] [212/1030] sub-521557/sub-521557_ses-tmaze-2022-03-24T15-03-27_image.nwb: 1 issue
+2026-12-13 05:28:36,221 [    INFO] [213/1030] sub-581436/sub-581436_ses-tmaze-2022-10-21T16-21-39_image.nwb: 1 issue
+2026-12-13 05:28:36,525 [    INFO] [214/1030] sub-581436/sub-581436_ses-tmaze-2022-10-20T14-43-21_image.nwb: 1 issue
+2026-12-13 05:28:37,258 [    INFO] [215/1030] sub-581436/sub-581436_ses-tmaze-2022-10-23T17-10-17_image.nwb: 1 issue
+2026-12-13 05:28:38,758 [    INFO] [216/1030] sub-581436/sub-581436_ses-tmaze-2022-10-22T18-45-55_image.nwb: 1 issue
+2026-12-13 05:28:39,852 [    INFO] [217/1030] sub-798399/sub-798399_ses-oft-2024-04-29T15-15-20_behavior+image.nwb: 1 issue
+2026-12-13 05:28:40,328 [    INFO] [218/1030] sub-776767/sub-776767_ses-tmaze-2024-03-05T10-19-51_image.nwb: 1 issue
+2026-12-13 05:28:40,814 [    INFO] [219/1030] sub-726081/sub-726081_ses-tmaze-2023-09-12T15-21-37_behavior+image.nwb: 1 issue
+2026-12-13 05:28:42,051 [    INFO] [220/1030] sub-776767/sub-776767_ses-tmaze-2024-03-03T14-09-35_image.nwb: 1 issue
+2026-12-13 05:28:45,007 [    INFO] [221/1030] sub-581436/sub-581436_ses-tmaze-2022-10-17T15-51-14_behavior+image.nwb: 1 issue
+2026-12-13 05:28:46,082 [    INFO] [222/1030] sub-776767/sub-776767_ses-tmaze-2024-03-06T10-32-25_image.nwb: 1 issue
+2026-12-13 05:28:47,257 [    INFO] [223/1030] sub-717028/sub-717028_ses-tmaze-2023-11-24T08-52-09_image.nwb: 1 issue
+2026-12-13 05:28:48,045 [    INFO] [224/1030] sub-776767/sub-776767_ses-tmaze-2024-03-04T10-18-09_image.nwb: 1 issue
+2026-12-13 05:28:50,369 [    INFO] [225/1030] sub-776767/sub-776767_ses-reaching-test-2024-04-19T10-55-13_image.nwb: 1 issue
+2026-12-13 05:28:51,065 [    INFO] [226/1030] sub-776767/sub-776767_ses-reaching-test-2024-04-16T11-27-25_image.nwb: 1 issue
+2026-12-13 05:28:52,147 [    INFO] [227/1030] sub-717028/sub-717028_ses-tmaze-2023-11-23T13-16-49_image.nwb: 1 issue
+2026-12-13 05:28:52,616 [    INFO] [228/1030] sub-776767/sub-776767_ses-oft-2024-02-27T15-48-42_behavior+image.nwb: 1 issue
+2026-12-13 05:28:55,425 [    INFO] [229/1030] sub-717028/sub-717028_ses-reaching-test-2023-11-14T10-32-41_image.nwb: 1 issue
+2026-12-13 05:28:57,814 [    INFO] [230/1030] sub-717028/sub-717028_ses-reaching-test-2023-11-10T12-05-18_image.nwb: 1 issue
+2026-12-13 05:28:58,316 [    INFO] [231/1030] sub-717028/sub-717028_ses-tmaze-2023-09-21T10-06-08_behavior+image.nwb: 1 issue
+2026-12-13 05:28:58,372 [    INFO] [232/1030] sub-717028/sub-717028_ses-tmaze-2023-11-22T14-47-16_image.nwb: 1 issue
+2026-12-13 05:28:58,403 [    INFO] [233/1030] sub-717028/sub-717028_ses-tmaze-2023-11-21T14-19-13_image.nwb: 1 issue
+2026-12-13 05:29:02,188 [    INFO] [234/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-31T10-46-20_image.nwb: 1 issue
+2026-12-13 05:29:02,358 [    INFO] [235/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-17T12-29-35_image.nwb: 1 issue
+2026-12-13 05:29:03,798 [    INFO] [236/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-23T12-19-41_image.nwb: 1 issue
+2026-12-13 05:29:04,166 [    INFO] [237/1030] sub-544684/sub-544684_ses-tmaze-2022-06-18T13-45-10_behavior+image.nwb: 1 issue
+2026-12-13 05:29:05,217 [    INFO] [238/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-18T12-46-22_image.nwb: 1 issue
+2026-12-13 05:29:05,653 [    INFO] [239/1030] sub-725300/sub-725300_ses-tmaze-2023-10-06T15-03-40_image.nwb: 1 issue
+2026-12-13 05:29:05,911 [    INFO] [240/1030] sub-725300/sub-725300_ses-tmaze-2023-10-07T16-03-21_image.nwb: 1 issue
+2026-12-13 05:29:09,164 [    INFO] [241/1030] sub-725300/sub-725300_ses-tmaze-2023-10-09T10-45-23_image.nwb: 1 issue
+2026-12-13 05:29:11,196 [    INFO] [242/1030] sub-725300/sub-725300_ses-tmaze-2023-10-08T14-27-38_image.nwb: 1 issue
+2026-12-13 05:29:11,737 [    INFO] [243/1030] sub-725300/sub-725300_ses-tmaze-2023-09-21T09-16-35_behavior+image.nwb: 1 issue
+2026-12-13 05:29:13,600 [    INFO] [244/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-03T11-34-22_image.nwb: 1 issue
+2026-12-13 05:29:14,191 [    INFO] [245/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-04T09-34-06_image.nwb: 1 issue
+2026-12-13 05:29:15,129 [    INFO] [246/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-02T11-35-14_image.nwb: 1 issue
+2026-12-13 05:29:15,450 [    INFO] [247/1030] sub-579837/sub-579837_ses-tmaze-2022-10-20T14-17-52_image.nwb: 1 issue
+2026-12-13 05:29:17,558 [    INFO] [248/1030] sub-579837/sub-579837_ses-tmaze-2022-10-23T16-44-59_image.nwb: 1 issue
+2026-12-13 05:29:17,758 [    INFO] [249/1030] sub-812262/sub-812262_ses-oft-2024-06-05T15-24-47_behavior+image.nwb: 1 issue
+2026-12-13 05:29:17,812 [    INFO] [250/1030] sub-579837/sub-579837_ses-tmaze-2022-10-21T15-55-36_image.nwb: 1 issue
+2026-12-13 05:29:18,555 [    INFO] [251/1030] sub-579837/sub-579837_ses-tmaze-2022-10-22T18-24-50_image.nwb: 1 issue
+2026-12-13 05:29:19,298 [    INFO] [252/1030] sub-812262/sub-812262_ses-oft-2024-06-10T13-44-07_behavior+image.nwb: 1 issue
+2026-12-13 05:29:24,282 [    INFO] [253/1030] sub-770700/sub-770700_ses-tmaze-2024-03-04T09-57-54_image.nwb: 1 issue
+2026-12-13 05:29:26,132 [    INFO] [254/1030] sub-770700/sub-770700_ses-tmaze-2024-03-05T10-06-35_image.nwb: 1 issue
+2026-12-13 05:29:26,680 [    INFO] [255/1030] sub-770700/sub-770700_ses-tmaze-2024-03-06T10-20-27_image.nwb: 1 issue
+2026-12-13 05:29:26,761 [    INFO] [256/1030] sub-770700/sub-770700_ses-tmaze-2024-03-03T13-57-27_image.nwb: 1 issue
+2026-12-13 05:29:28,531 [    INFO] [257/1030] sub-770700/sub-770700_ses-reaching-test-2024-04-19T10-37-12_image.nwb: 1 issue
+2026-12-13 05:29:29,247 [    INFO] [258/1030] sub-770700/sub-770700_ses-oft-2024-02-27T15-41-10_behavior+image.nwb: 1 issue
+2026-12-13 05:29:29,491 [    INFO] [259/1030] sub-579837/sub-579837_ses-tmaze-2022-10-17T15-17-08_behavior+image.nwb: 1 issue
+2026-12-13 05:29:29,538 [    INFO] [260/1030] sub-770700/sub-770700_ses-reaching-test-2024-04-16T11-06-09_image.nwb: 1 issue
+2026-12-13 05:29:32,338 [    INFO] [261/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-20T11-33-21_image.nwb: 1 issue
+2026-12-13 05:29:36,995 [    INFO] [262/1030] sub-960850/sub-960850_ses-reaching-test-2025-08-20T11-37-12-960850_image.nwb: 1 issue
+2026-12-13 05:29:38,750 [    INFO] [263/1030] sub-960850/sub-960850_ses-reaching-test-2025-08-17T12-42-55-960850_image.nwb: 1 issue
+2026-12-13 05:29:40,426 [    INFO] [264/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-17T13-18-07_image.nwb: 1 issue
+2026-12-13 05:29:41,156 [    INFO] [265/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-18T14-28-31_image.nwb: 1 issue
+2026-12-13 05:29:41,681 [    INFO] [266/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-24T14-39-57_image.nwb: 1 issue
+2026-12-13 05:29:43,027 [    INFO] [267/1030] sub-960850/sub-960850_ses-tmaze-2025-07-16T12-52-49_behavior+image.nwb: 1 issue
+2026-12-13 05:29:43,259 [    INFO] [268/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-20T16-02-25_image.nwb: 1 issue
+2026-12-13 05:29:43,906 [    INFO] [269/1030] sub-750533/sub-750533_ses-oft-2024-02-27T15-26-26_behavior+image.nwb: 1 issue
+2026-12-13 05:29:47,697 [    INFO] [270/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-17T08-47-33_image.nwb: 1 issue
+2026-12-13 05:29:51,078 [    INFO] [271/1030] sub-812261/sub-812261_ses-reaching-test-2024-07-02T11-18-13_image.nwb: 1 issue
+2026-12-13 05:29:52,858 [    INFO] [272/1030] sub-851586/sub-851586_ses-reaching-test-2025-01-29T11-27-17_image.nwb: 1 issue
+2026-12-13 05:29:52,891 [    INFO] [273/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-23T16-35-54_image.nwb: 1 issue
+2026-12-13 05:29:54,312 [    INFO] [274/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-16T12-47-37_image.nwb: 1 issue
+2026-12-13 05:29:54,589 [    INFO] [275/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-19T11-11-29_image.nwb: 1 issue
+2026-12-13 05:29:54,755 [    INFO] [276/1030] sub-851586/sub-851586_ses-reaching-test-2025-02-01T16-57-36_image.nwb: 1 issue
+2026-12-13 05:29:56,587 [    INFO] [277/1030] sub-812261/sub-812261_ses-oft-2024-06-10T13-21-11_behavior+image.nwb: 1 issue
+2026-12-13 05:29:58,615 [    INFO] [278/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-23T14-00-11_image.nwb: 1 issue
+2026-12-13 05:30:03,126 [    INFO] [279/1030] sub-551239/sub-551239_ses-tmaze-2022-06-18T13-28-48_behavior+image.nwb: 1 issue
+2026-12-13 05:30:04,363 [    INFO] [280/1030] sub-717027/sub-717027_ses-tmaze-2023-11-23T13-05-38_image.nwb: 1 issue
+2026-12-13 05:30:04,663 [    INFO] [281/1030] sub-717027/sub-717027_ses-tmaze-2023-11-24T08-39-59_image.nwb: 1 issue
+2026-12-13 05:30:05,445 [    INFO] [282/1030] sub-717027/sub-717027_ses-tmaze-2023-09-21T09-59-17_behavior+image.nwb: 1 issue
+2026-12-13 05:30:05,499 [    INFO] [283/1030] sub-717027/sub-717027_ses-tmaze-2023-11-21T14-08-04_image.nwb: 1 issue
+2026-12-13 05:30:05,610 [    INFO] [284/1030] sub-700068/sub-700068_ses-tmaze-2023-05-25T17-36-17_behavior+image.nwb: 1 issue
+2026-12-13 05:30:07,065 [    INFO] [285/1030] sub-717027/sub-717027_ses-reaching-test-2023-11-10T12-51-11_image.nwb: 1 issue
+2026-12-13 05:30:07,515 [    INFO] [286/1030] sub-717027/sub-717027_ses-reaching-test-2023-11-14T10-49-14_image.nwb: 1 issue
+2026-12-13 05:30:08,385 [    INFO] [287/1030] sub-717027/sub-717027_ses-tmaze-2023-11-22T14-36-07_image.nwb: 1 issue
+2026-12-13 05:30:16,510 [    INFO] [288/1030] sub-960165/sub-960165_ses-reaching-test-2025-08-19T11-35-58-960165_image.nwb: 1 issue
+2026-12-13 05:30:18,171 [    INFO] [289/1030] sub-960165/sub-960165_ses-reaching-test-2025-08-16T11-08-02-960165_image.nwb: 1 issue
+2026-12-13 05:30:18,247 [    INFO] [290/1030] sub-542158/sub-542158_ses-tmaze-2022-06-18T12-54-40_behavior+image.nwb: 1 issue
+2026-12-13 05:30:18,580 [    INFO] [291/1030] sub-810729/sub-810729_ses-oft-2024-04-29T15-33-23_behavior+image.nwb: 1 issue
+2026-12-13 05:30:19,244 [    INFO] [292/1030] sub-810729/sub-810729_ses-oft-2024-06-03T15-12-21_behavior+image.nwb: 1 issue
+2026-12-13 05:30:21,833 [    INFO] [293/1030] sub-960165/sub-960165_ses-tmaze-2025-07-16T12-05-10_behavior+image.nwb: 1 issue
+2026-12-13 05:30:24,124 [    INFO] [294/1030] sub-741988/sub-741988_ses-tmaze-2023-09-25T09-37-08_behavior+image.nwb: 1 issue
+2026-12-13 05:30:24,140 [    INFO] [295/1030] sub-797005/sub-797005_ses-oft-2024-04-29T14-40-31_behavior+image.nwb: 1 issue
+2026-12-13 05:30:29,744 [    INFO] [296/1030] sub-721924/sub-721924_ses-tmaze-2023-09-13T13-37-26_behavior+image.nwb: 1 issue
+2026-12-13 05:30:29,938 [    INFO] [297/1030] sub-856145/sub-856145_ses-reaching-test-2025-01-29T12-00-49_image.nwb: 1 issue
+2026-12-13 05:30:31,293 [    INFO] [298/1030] sub-856145/sub-856145_ses-reaching-test-2025-02-01T17-35-52_image.nwb: 1 issue
+2026-12-13 05:30:31,408 [    INFO] [299/1030] sub-720084/sub-720084_ses-tmaze-2023-10-08T14-52-08_image.nwb: 1 issue
+2026-12-13 05:30:31,642 [    INFO] [300/1030] sub-720084/sub-720084_ses-tmaze-2023-10-09T11-13-40_image.nwb: 1 issue
+2026-12-13 05:30:32,325 [    INFO] [301/1030] sub-542159/sub-542159_ses-tmaze-2022-06-18T12-39-07_behavior+image.nwb: 1 issue
+2026-12-13 05:30:32,635 [    INFO] [302/1030] sub-730155/sub-730155_ses-tmaze-2023-09-21T09-23-29_behavior+image.nwb: 1 issue
+2026-12-13 05:30:34,528 [    INFO] [303/1030] sub-588733/sub-588733_ses-tmaze-2022-10-18T15-09-35_behavior+image.nwb: 1 issue
+2026-12-13 05:30:35,909 [    INFO] [304/1030] sub-720084/sub-720084_ses-tmaze-2023-10-07T16-28-45_image.nwb: 1 issue
+2026-12-13 05:30:36,021 [    INFO] [305/1030] sub-720084/sub-720084_ses-tmaze-2023-10-06T15-29-36_image.nwb: 1 issue
+2026-12-13 05:30:41,371 [    INFO] [306/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-13T11-29-24_image.nwb: 1 issue
+2026-12-13 05:30:42,773 [    INFO] [307/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-17T11-01-17_image.nwb: 1 issue
+2026-12-13 05:30:45,288 [    INFO] [308/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-12T13-14-22_image.nwb: 1 issue
+2026-12-13 05:30:45,706 [    INFO] [309/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-11T11-03-24_image.nwb: 1 issue
+2026-12-13 05:30:46,143 [    INFO] [310/1030] sub-810732/sub-810732_ses-oft-2024-06-03T15-26-01_behavior+image.nwb: 1 issue
+2026-12-13 05:30:46,408 [    INFO] [311/1030] sub-810732/sub-810732_ses-oft-2024-04-29T15-53-09_behavior+image.nwb: 1 issue
+2026-12-13 05:30:48,553 [    INFO] [312/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-17T11-27-21_image.nwb: 1 issue
+2026-12-13 05:30:49,464 [    INFO] [313/1030] sub-821710/sub-821710_ses-oft-2024-09-10T12-05-28_behavior+image.nwb: 1 issue
+2026-12-13 05:30:50,677 [    INFO] [314/1030] sub-798398/sub-798398_ses-oft-2024-04-29T15-08-11_behavior+image.nwb: 1 issue
+2026-12-13 05:30:53,766 [    INFO] [315/1030] sub-730085/sub-730085_ses-tmaze-2023-10-09T11-30-48_image.nwb: 1 issue
+2026-12-13 05:30:54,556 [    INFO] [316/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-13T11-47-17_image.nwb: 1 issue
+2026-12-13 05:30:55,140 [    INFO] [317/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-12T13-33-04_image.nwb: 1 issue
+2026-12-13 05:30:56,797 [    INFO] [318/1030] sub-730085/sub-730085_ses-tmaze-2023-10-08T15-03-59_image.nwb: 1 issue
+2026-12-13 05:30:57,615 [    INFO] [319/1030] sub-730085/sub-730085_ses-tmaze-2023-10-07T16-40-46_image.nwb: 1 issue
+2026-12-13 05:30:57,898 [    INFO] [320/1030] sub-730085/sub-730085_ses-tmaze-2023-10-06T15-43-06_image.nwb: 1 issue
+2026-12-13 05:30:58,924 [    INFO] [321/1030] sub-502045/sub-502045_ses-tmaze-2022-03-22T15-31-16_image.nwb: 1 issue
+2026-12-13 05:30:59,132 [    INFO] [322/1030] sub-842395/sub-842395_ses-oft-2024-09-10T12-30-21_behavior+image.nwb: 1 issue
+2026-12-13 05:30:59,996 [    INFO] [323/1030] sub-502045/sub-502045_ses-tmaze-2022-03-23T17-12-09_image.nwb: 1 issue
+2026-12-13 05:31:00,742 [    INFO] [324/1030] sub-502045/sub-502045_ses-tmaze-2022-03-25T13-48-32_image.nwb: 1 issue
+2026-12-13 05:31:01,083 [    INFO] [325/1030] sub-730085/sub-730085_ses-tmaze-2023-09-21T09-51-39_behavior+image.nwb: 1 issue
+2026-12-13 05:31:04,628 [    INFO] [326/1030] sub-502045/sub-502045_ses-tmaze-2022-03-24T11-44-11_image.nwb: 1 issue
+2026-12-13 05:31:10,542 [    INFO] [327/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-18T10-02-39_image.nwb: 1 issue
+2026-12-13 05:31:10,637 [    INFO] [328/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-12T12-57-21_image.nwb: 1 issue
+2026-12-13 05:31:11,159 [    INFO] [329/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-17T10-34-57_image.nwb: 1 issue
+2026-12-13 05:31:11,575 [    INFO] [330/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-20T09-59-51_image.nwb: 1 issue
+2026-12-13 05:31:11,770 [    INFO] [331/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-11T10-45-59_image.nwb: 1 issue
+2026-12-13 05:31:11,905 [    INFO] [332/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-13T11-02-53_image.nwb: 1 issue
+2026-12-13 05:31:12,669 [    INFO] [333/1030] sub-914945/sub-914945_ses-reaching-test-2025-06-04T12-05-36-914945_image.nwb: 1 issue
+2026-12-13 05:31:12,675 [    INFO] [334/1030] sub-821709/sub-821709_ses-oft-2024-09-10T11-42-10_behavior+image.nwb: 1 issue
+2026-12-13 05:31:17,800 [    INFO] [335/1030] sub-914945/sub-914945_ses-reaching-test-2025-06-01T13-33-03-914945_image.nwb: 1 issue
+2026-12-13 05:31:22,433 [    INFO] [336/1030] sub-776770/sub-776770_ses-reaching-test-2024-04-23T12-41-26_image.nwb: 1 issue
+2026-12-13 05:31:23,685 [    INFO] [337/1030] sub-776770/sub-776770_ses-reaching-test-2024-04-24T12-00-45_image.nwb: 1 issue
+2026-12-13 05:31:24,044 [    INFO] [338/1030] sub-776770/sub-776770_ses-oft-2024-03-06T14-20-46.nwb: OK
+2026-12-13 05:31:24,404 [    INFO] [339/1030] sub-776770/sub-776770_ses-oft-2024-03-06T15-22-14.nwb: 1 issue
+2026-12-13 05:31:24,514 [    INFO] [340/1030] sub-776770/sub-776770_ses-oft-2024-03-05T15-32-17.nwb: OK
+2026-12-13 05:31:25,926 [    INFO] [341/1030] sub-776770/sub-776770_ses-oft-2024-04-11T08-38-14_behavior+image.nwb: 1 issue
+2026-12-13 05:31:26,963 [    INFO] [342/1030] sub-776770/sub-776770_ses-oft-2024-03-01T10-41-41.nwb: 1 issue
+2026-12-13 05:31:27,157 [    INFO] [343/1030] sub-914945/sub-914945_ses-oft-2025-05-06T15-56-53_behavior+image.nwb: 1 issue
+2026-12-13 05:31:33,778 [    INFO] [344/1030] sub-698323/sub-698323_ses-tmaze-2023-06-28T11-55-35_image.nwb: 1 issue
+2026-12-13 05:31:34,155 [    INFO] [345/1030] sub-698323/sub-698323_ses-tmaze-2023-06-27T16-31-21_image.nwb: 1 issue
+2026-12-13 05:31:34,432 [    INFO] [346/1030] sub-776770/sub-776770_ses-oft-2024-03-05T12-45-35_behavior+image.nwb: 1 issue
+2026-12-13 05:31:34,988 [    INFO] [347/1030] sub-698323/sub-698323_ses-tmaze-2023-06-26T16-40-14_image.nwb: 1 issue
+2026-12-13 05:31:35,033 [    INFO] [348/1030] sub-698323/sub-698323_ses-tmaze-2023-06-25T17-19-18_image.nwb: 1 issue
+2026-12-13 05:31:36,057 [    INFO] [349/1030] sub-776770/sub-776770_ses-oft-2024-03-06T13-13-03.nwb: OK
+2026-12-13 05:31:38,369 [    INFO] [350/1030] sub-826979/sub-826979_ses-oft-2024-06-05T12-15-45_behavior+image.nwb: 1 issue
+2026-12-13 05:31:39,037 [    INFO] [351/1030] sub-698323/sub-698323_ses-oft-2023-05-17T16-23-21_behavior+image.nwb: 1 issue
+2026-12-13 05:31:42,541 [    INFO] [352/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-16T13-54-27_image.nwb: 1 issue
+2026-12-13 05:31:44,520 [    INFO] [353/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-19T09-35-20_image.nwb: 1 issue
+2026-12-13 05:31:45,176 [    INFO] [354/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-23T10-47-31_image.nwb: 1 issue
+2026-12-13 05:31:47,500 [    INFO] [355/1030] sub-914946/sub-914946_ses-reaching-test-2025-06-04T12-42-33-914946_image.nwb: 1 issue
+2026-12-13 05:31:48,699 [    INFO] [356/1030] sub-914946/sub-914946_ses-reaching-test-2025-06-01T14-13-38-914946_image.nwb: 1 issue
+2026-12-13 05:31:50,691 [    INFO] [357/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-23T11-07-45_image.nwb: 1 issue
+2026-12-13 05:31:52,649 [    INFO] [358/1030] sub-914946/sub-914946_ses-oft-2025-05-06T16-04-14_behavior+image.nwb: 1 issue
+2026-12-13 05:31:53,154 [    INFO] [359/1030] sub-726080/sub-726080_ses-tmaze-2023-09-13T14-05-36_behavior+image.nwb: 1 issue
+2026-12-13 05:31:54,866 [    INFO] [360/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-19T09-55-09_image.nwb: 1 issue
+2026-12-13 05:31:54,952 [    INFO] [361/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-16T14-13-47_image.nwb: 1 issue
+2026-12-13 05:31:58,627 [    INFO] [362/1030] sub-542157/sub-542157_ses-tmaze-2022-06-18T13-12-41_behavior+image.nwb: 1 issue
+2026-12-13 05:31:59,996 [    INFO] [363/1030] sub-707113/sub-707113_ses-tmaze-2023-06-13T17-16-42_behavior+image.nwb: 1 issue
+2026-12-13 05:32:01,681 [    INFO] [364/1030] sub-687646/sub-687646_ses-tmaze-2023-06-26T14-42-34_image.nwb: 1 issue
+2026-12-13 05:32:02,835 [    INFO] [365/1030] sub-687646/sub-687646_ses-tmaze-2023-06-25T15-16-05_image.nwb: 1 issue
+2026-12-13 05:32:04,771 [    INFO] [366/1030] sub-687646/sub-687646_ses-tmaze-2023-06-28T09-53-11_image.nwb: 1 issue
+2026-12-13 05:32:05,791 [    INFO] [367/1030] sub-810736/sub-810736_ses-oft-2024-06-03T15-40-24_behavior+image.nwb: 1 issue
+2026-12-13 05:32:06,066 [    INFO] [368/1030] sub-687646/sub-687646_ses-tmaze-2023-06-27T13-39-30_image.nwb: 1 issue
+2026-12-13 05:32:06,325 [    INFO] [369/1030] sub-687646/sub-687646_ses-oft-2023-05-16T15-48-49_behavior+image.nwb: 1 issue
+2026-12-13 05:32:06,738 [    INFO] [370/1030] sub-687665/sub-687665_ses-tmaze-2023-06-27T14-16-22_image.nwb: 1 issue
+2026-12-13 05:32:06,869 [    INFO] [371/1030] sub-953105/sub-953105_ses-tmaze-2025-07-16T11-28-30_behavior+image.nwb: 1 issue
+2026-12-13 05:32:07,122 [    INFO] [372/1030] sub-810736/sub-810736_ses-oft-2024-04-29T16-10-47_behavior+image.nwb: 1 issue
+2026-12-13 05:32:12,817 [    INFO] [373/1030] sub-687665/sub-687665_ses-tmaze-2023-06-25T15-51-07_image.nwb: 1 issue
+2026-12-13 05:32:13,977 [    INFO] [374/1030] sub-687665/sub-687665_ses-tmaze-2023-06-26T15-17-50_image.nwb: 1 issue
+2026-12-13 05:32:14,482 [    INFO] [375/1030] sub-687665/sub-687665_ses-tmaze-2023-06-28T10-30-23_image.nwb: 1 issue
+2026-12-13 05:32:17,105 [    INFO] [376/1030] sub-802372/sub-802372_ses-reaching-test-2024-04-24T11-42-50_image.nwb: 1 issue
+2026-12-13 05:32:18,176 [    INFO] [377/1030] sub-802372/sub-802372_ses-oft-2024-06-05T13-36-57.nwb: OK
+2026-12-13 05:32:18,463 [    INFO] [378/1030] sub-802372/sub-802372_ses-oft-2024-06-07T16-04-12.nwb: OK
+2026-12-13 05:32:19,368 [    INFO] [379/1030] sub-687665/sub-687665_ses-oft-2023-05-16T16-12-32_behavior+image.nwb: 1 issue
+2026-12-13 05:32:21,372 [    INFO] [380/1030] sub-802372/sub-802372_ses-oft-2024-04-11T09-15-12_behavior+image.nwb: 1 issue
+2026-12-13 05:32:21,402 [    INFO] [381/1030] sub-802372/sub-802372_ses-oft-2024-06-07T14-18-51.nwb: OK
+2026-12-13 05:32:22,072 [    INFO] [382/1030] sub-802372/sub-802372_ses-oft-2024-06-07T09-22-48.nwb: OK
+2026-12-13 05:32:28,677 [    INFO] [383/1030] sub-513383/sub-513383_ses-tmaze-2022-03-23T17-34-51_image.nwb: 1 issue
+2026-12-13 05:32:28,722 [    INFO] [384/1030] sub-513383/sub-513383_ses-tmaze-2022-03-24T14-35-36_image.nwb: 1 issue
+2026-12-13 05:32:29,065 [    INFO] [385/1030] sub-802372/sub-802372_ses-oft-2024-06-07T11-19-12.nwb: OK
+2026-12-13 05:32:29,149 [    INFO] [386/1030] sub-802372/sub-802372_ses-reaching-test-2024-04-23T12-22-00_image.nwb: 1 issue
+2026-12-13 05:32:29,534 [    INFO] [387/1030] sub-513383/sub-513383_ses-tmaze-2022-03-25T14-14-36_image.nwb: 1 issue
+2026-12-13 05:32:29,640 [    INFO] [388/1030] sub-513383/sub-513383_ses-tmaze-2022-03-22T15-57-53_image.nwb: 1 issue
+2026-12-13 05:32:30,491 [    INFO] [389/1030] sub-729833/sub-729833_ses-tmaze-2023-09-25T08-58-23_behavior+image.nwb: 1 issue
+2026-12-13 05:32:32,287 [    INFO] [390/1030] sub-802372/sub-802372_ses-oft-2024-04-11T09-03-40_behavior+image.nwb: 1 issue
+2026-12-13 05:32:33,673 [    INFO] [391/1030] sub-960844/sub-960844_ses-reaching-test-2025-08-15T10-32-06-960844_image.nwb: 1 issue
+2026-12-13 05:32:38,946 [    INFO] [392/1030] sub-729835/sub-729835_ses-tmaze-2023-09-25T09-05-53_behavior+image.nwb: 1 issue
+2026-12-13 05:32:40,358 [    INFO] [393/1030] sub-730153/sub-730153_ses-tmaze-2023-11-21T14-42-55_image.nwb: 1 issue
+2026-12-13 05:32:41,126 [    INFO] [394/1030] sub-960844/sub-960844_ses-reaching-test-2025-08-18T10-55-57-960844_image.nwb: 1 issue
+2026-12-13 05:32:44,095 [    INFO] [395/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-23T15-10-22_image.nwb: 1 issue
+2026-12-13 05:32:45,307 [    INFO] [396/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-19T17-47-44_image.nwb: 1 issue
+2026-12-13 05:32:45,411 [    INFO] [397/1030] sub-960844/sub-960844_ses-tmaze-2025-07-16T12-20-35_behavior+image.nwb: 1 issue
+2026-12-13 05:32:45,643 [    INFO] [398/1030] sub-730153/sub-730153_ses-oft-2023-10-16T11-22-19_behavior+image.nwb: 1 issue
+2026-12-13 05:32:45,702 [    INFO] [399/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-16T14-11-57_image.nwb: 1 issue
+2026-12-13 05:32:46,631 [    INFO] [400/1030] sub-730153/sub-730153_ses-tmaze-2023-11-23T13-40-41_image.nwb: 1 issue
+2026-12-13 05:32:47,639 [    INFO] [401/1030] sub-730153/sub-730153_ses-reaching-test-2023-11-10T13-35-24_image.nwb: 1 issue
+2026-12-13 05:32:51,543 [    INFO] [402/1030] sub-730153/sub-730153_ses-tmaze-2023-11-24T09-16-10_image.nwb: 1 issue
+2026-12-13 05:32:53,674 [    INFO] [403/1030] sub-730153/sub-730153_ses-tmaze-2023-11-22T15-10-43_image.nwb: 1 issue
+2026-12-13 05:32:57,351 [    INFO] [404/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-18T13-16-42_image.nwb: 1 issue
+2026-12-13 05:32:58,726 [    INFO] [405/1030] sub-730153/sub-730153_ses-reaching-test-2023-11-14T11-29-08_image.nwb: 1 issue
+2026-12-13 05:32:59,357 [    INFO] [406/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-16T17-26-17_image.nwb: 1 issue
+2026-12-13 05:32:59,400 [    INFO] [407/1030] sub-810728/sub-810728_ses-oft-2024-06-03T15-05-28_behavior+image.nwb: 1 issue
+2026-12-13 05:32:59,584 [    INFO] [408/1030] sub-725942/sub-725942_ses-tmaze-2023-09-12T15-09-04_behavior+image.nwb: 1 issue
+2026-12-13 05:33:00,124 [    INFO] [409/1030] sub-810728/sub-810728_ses-oft-2024-04-29T15-26-08_behavior+image.nwb: 1 issue
+2026-12-13 05:33:00,673 [    INFO] [410/1030] sub-584260/sub-584260_ses-tmaze-2022-10-20T14-55-17_image.nwb: 1 issue
+2026-12-13 05:33:01,304 [    INFO] [411/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-23T13-19-45_image.nwb: 1 issue
+2026-12-13 05:33:05,674 [    INFO] [412/1030] sub-584260/sub-584260_ses-tmaze-2022-10-22T18-56-23_image.nwb: 1 issue
+2026-12-13 05:33:06,491 [    INFO] [413/1030] sub-584260/sub-584260_ses-tmaze-2022-10-23T17-22-56_image.nwb: 1 issue
+2026-12-13 05:33:07,303 [    INFO] [414/1030] sub-779574/sub-779574_ses-tmaze-2024-03-03T14-46-38_image.nwb: 1 issue
+2026-12-13 05:33:07,352 [    INFO] [415/1030] sub-584260/sub-584260_ses-tmaze-2022-10-21T16-34-21_image.nwb: 1 issue
+2026-12-13 05:33:07,681 [    INFO] [416/1030] sub-779574/sub-779574_ses-tmaze-2024-03-04T10-55-25_image.nwb: 1 issue
+2026-12-13 05:33:09,294 [    INFO] [417/1030] sub-584260/sub-584260_ses-tmaze-2022-10-17T16-07-08_behavior+image.nwb: 1 issue
+2026-12-13 05:33:11,640 [    INFO] [418/1030] sub-729832/sub-729832_ses-tmaze-2023-09-25T08-52-00_behavior+image.nwb: 1 issue
+2026-12-13 05:33:12,319 [    INFO] [419/1030] sub-717252/sub-717252_ses-tmaze-2023-09-06T15-02-31_behavior+image.nwb: 1 issue
+2026-12-13 05:33:15,724 [    INFO] [420/1030] sub-779574/sub-779574_ses-tmaze-2024-03-05T10-59-51_image.nwb: 1 issue
+2026-12-13 05:33:15,858 [    INFO] [421/1030] sub-779574/sub-779574_ses-tmaze-2024-03-06T11-08-11_image.nwb: 1 issue
+2026-12-13 05:33:17,295 [    INFO] [422/1030] sub-779574/sub-779574_ses-oft-2024-02-27T16-04-02_behavior+image.nwb: 1 issue
+2026-12-13 05:33:18,597 [    INFO] [423/1030] sub-779574/sub-779574_ses-reaching-test-2024-04-16T12-48-27_image.nwb: 1 issue
+2026-12-13 05:33:18,992 [    INFO] [424/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-11T09-50-17_image.nwb: 1 issue
+2026-12-13 05:33:21,025 [    INFO] [425/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-17T09-15-44_image.nwb: 1 issue
+2026-12-13 05:33:22,696 [    INFO] [426/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-13T09-53-12_image.nwb: 1 issue
+2026-12-13 05:33:24,078 [    INFO] [427/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-18T09-20-21_image.nwb: 1 issue
+2026-12-13 05:33:26,214 [    INFO] [428/1030] sub-714027/sub-714027_ses-tmaze-2023-10-07T15-00-30_image.nwb: 1 issue
+2026-12-13 05:33:27,054 [    INFO] [429/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-12T11-59-27_image.nwb: 1 issue
+2026-12-13 05:33:27,355 [    INFO] [430/1030] sub-714027/sub-714027_ses-tmaze-2023-10-08T13-23-05_image.nwb: 1 issue
+2026-12-13 05:33:28,031 [    INFO] [431/1030] sub-851587/sub-851587_ses-reaching-test-2025-02-01T17-15-55_image.nwb: 1 issue
+2026-12-13 05:33:28,995 [    INFO] [432/1030] sub-829248/sub-829248_ses-oft-2024-09-10T10-12-10_behavior+image.nwb: 1 issue
+2026-12-13 05:33:29,028 [    INFO] [433/1030] sub-714027/sub-714027_ses-tmaze-2023-10-09T09-37-14_image.nwb: 1 issue
+2026-12-13 05:33:29,263 [    INFO] [434/1030] sub-851587/sub-851587_ses-reaching-test-2025-01-29T11-43-01_image.nwb: 1 issue
+2026-12-13 05:33:35,265 [    INFO] [435/1030] sub-714027/sub-714027_ses-reaching-test-2023-11-10T09-44-09_image.nwb: 1 issue
+2026-12-13 05:33:35,373 [    INFO] [436/1030] sub-714027/sub-714027_ses-tmaze-2023-09-21T08-38-08_behavior+image.nwb: 1 issue
+2026-12-13 05:33:35,613 [    INFO] [437/1030] sub-714027/sub-714027_ses-tmaze-2023-10-06T08-17-19_image.nwb: 1 issue
+2026-12-13 05:33:36,234 [    INFO] [438/1030] sub-741415/sub-741415_ses-tmaze-2024-02-12T09-04-21_image.nwb: 1 issue
+2026-12-13 05:33:36,871 [    INFO] [439/1030] sub-741415/sub-741415_ses-tmaze-2024-02-09T10-24-50_image.nwb: 1 issue
+2026-12-13 05:33:37,182 [    INFO] [440/1030] sub-741415/sub-741415_ses-tmaze-2024-02-11T18-02-05_image.nwb: 1 issue
+2026-12-13 05:33:38,038 [    INFO] [441/1030] sub-741415/sub-741415_ses-reaching-test-2024-01-24T13-29-19_image.nwb: 1 issue
+2026-12-13 05:33:41,072 [    INFO] [442/1030] sub-741415/sub-741415_ses-tmaze-2024-02-10T17-35-46_image.nwb: 1 issue
+2026-12-13 05:33:41,418 [    INFO] [443/1030] sub-741415/sub-741415_ses-tmaze-2024-02-20T15-55-46_behavior+image.nwb: 1 issue
+2026-12-13 05:33:41,774 [    INFO] [444/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-17T09-40-11_image.nwb: 1 issue
+2026-12-13 05:33:46,157 [    INFO] [445/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-20T09-19-47_image.nwb: 1 issue
+2026-12-13 05:33:47,900 [    INFO] [446/1030] sub-798396/sub-798396_ses-oft-2024-04-29T15-01-16_behavior+image.nwb: 1 issue
+2026-12-13 05:33:48,100 [    INFO] [447/1030] sub-502041/sub-502041_ses-tmaze-2022-03-24T11-15-58_image.nwb: 1 issue
+2026-12-13 05:33:48,323 [    INFO] [448/1030] sub-842388/sub-842388_ses-oft-2024-09-10T10-44-03_behavior+image.nwb: 1 issue
+2026-12-13 05:33:48,427 [    INFO] [449/1030] sub-502041/sub-502041_ses-tmaze-2022-03-23T16-48-57_image.nwb: 1 issue
+2026-12-13 05:33:48,999 [    INFO] [450/1030] sub-502041/sub-502041_ses-tmaze-2022-03-25T13-21-31_image.nwb: 1 issue
+2026-12-13 05:33:49,290 [    INFO] [451/1030] sub-502041/sub-502041_ses-tmaze-2022-03-22T15-08-03_image.nwb: 1 issue
+2026-12-13 05:33:49,414 [    INFO] [452/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-13T10-14-09_image.nwb: 1 issue
+2026-12-13 05:33:58,121 [    INFO] [453/1030] sub-802369/sub-802369_ses-reaching-test-2024-04-23T13-07-56_image.nwb: 1 issue
+2026-12-13 05:34:00,077 [    INFO] [454/1030] sub-802369/sub-802369_ses-oft-2024-06-07T13-28-13.nwb: OK
+2026-12-13 05:34:00,834 [    INFO] [455/1030] sub-802369/sub-802369_ses-oft-2024-06-07T08-32-39.nwb: OK
+2026-12-13 05:34:01,029 [    INFO] [456/1030] sub-730084/sub-730084_ses-tmaze-2023-09-21T09-45-04_behavior+image.nwb: 1 issue
+2026-12-13 05:34:01,173 [    INFO] [457/1030] sub-802369/sub-802369_ses-oft-2024-06-05T12-45-12.nwb: OK
+2026-12-13 05:34:01,509 [    INFO] [458/1030] sub-802369/sub-802369_ses-oft-2024-06-07T10-21-27.nwb: OK
+2026-12-13 05:34:02,194 [    INFO] [459/1030] sub-721925/sub-721925_ses-tmaze-2023-09-13T13-30-35_behavior+image.nwb: 1 issue
+2026-12-13 05:34:03,778 [    INFO] [460/1030] sub-802369/sub-802369_ses-oft-2024-04-11T09-36-03_behavior+image.nwb: 1 issue
+2026-12-13 05:34:07,551 [    INFO] [461/1030] sub-802369/sub-802369_ses-oft-2024-06-07T15-15-22.nwb: OK
+2026-12-13 05:34:07,759 [    INFO] [462/1030] sub-579835/sub-579835_ses-tmaze-2022-10-22T18-13-45_image.nwb: 1 issue
+2026-12-13 05:34:08,489 [    INFO] [463/1030] sub-579835/sub-579835_ses-tmaze-2022-10-23T16-32-00_image.nwb: 1 issue
+2026-12-13 05:34:09,518 [    INFO] [464/1030] sub-730082/sub-730082_ses-tmaze-2023-10-08T14-39-52_image.nwb: 1 issue
+2026-12-13 05:34:09,551 [    INFO] [465/1030] sub-579835/sub-579835_ses-tmaze-2022-10-20T14-05-25_image.nwb: 1 issue
+2026-12-13 05:34:10,629 [    INFO] [466/1030] sub-579835/sub-579835_ses-tmaze-2022-10-21T15-42-20_image.nwb: 1 issue
+2026-12-13 05:34:10,759 [    INFO] [467/1030] sub-730082/sub-730082_ses-tmaze-2023-10-09T11-01-27_image.nwb: 1 issue
+2026-12-13 05:34:12,576 [    INFO] [468/1030] sub-730082/sub-730082_ses-tmaze-2023-10-06T15-16-47_image.nwb: 1 issue
+2026-12-13 05:34:12,667 [    INFO] [469/1030] sub-579835/sub-579835_ses-tmaze-2022-10-17T15-01-12_behavior+image.nwb: 1 issue
+2026-12-13 05:34:13,097 [    INFO] [470/1030] sub-730082/sub-730082_ses-tmaze-2023-10-07T16-16-31_image.nwb: 1 issue
+2026-12-13 05:34:18,700 [    INFO] [471/1030] sub-730082/sub-730082_ses-tmaze-2023-09-21T09-37-55_behavior+image.nwb: 1 issue
+2026-12-13 05:34:21,097 [    INFO] [472/1030] sub-960845/sub-960845_ses-reaching-test-2025-08-15T10-58-34-960845_image.nwb: 1 issue
+2026-12-13 05:34:22,595 [    INFO] [473/1030] sub-960845/sub-960845_ses-reaching-test-2025-08-18T11-16-05-960845_image.nwb: 1 issue
+2026-12-13 05:34:26,035 [    INFO] [474/1030] sub-960845/sub-960845_ses-tmaze-2025-07-16T12-27-33_behavior+image.nwb: 1 issue
+2026-12-13 05:34:26,612 [    INFO] [475/1030] sub-953109/sub-953109_ses-tmaze-2025-07-16T11-49-16_behavior+image.nwb: 1 issue
+2026-12-13 05:34:27,201 [    INFO] [476/1030] sub-934107/sub-934107_ses-reaching-test-2025-06-01T16-02-22-934107_image.nwb: 1 issue
+2026-12-13 05:34:28,173 [    INFO] [477/1030] sub-587998/sub-587998_ses-tmaze-2022-10-18T14-20-07_behavior+image.nwb: 1 issue
+2026-12-13 05:34:28,190 [    INFO] [478/1030] sub-797004/sub-797004_ses-oft-2024-04-29T14-32-54_behavior+image.nwb: 1 issue
+2026-12-13 05:34:28,207 [    INFO] [479/1030] sub-750530/sub-750530_ses-oft-2023-11-28T15-19-00_behavior+image.nwb: 1 issue
+2026-12-13 05:34:28,325 [    INFO] [480/1030] sub-934107/sub-934107_ses-reaching-test-2025-06-04T14-40-20-934107_image.nwb: 1 issue
+2026-12-13 05:34:34,710 [    INFO] [481/1030] sub-583415/sub-583415_ses-tmaze-2022-10-21T16-08-07_image.nwb: 1 issue
+2026-12-13 05:34:35,258 [    INFO] [482/1030] sub-583415/sub-583415_ses-tmaze-2022-10-22T18-35-23_image.nwb: 1 issue
+2026-12-13 05:34:35,639 [    INFO] [483/1030] sub-583415/sub-583415_ses-tmaze-2022-10-23T16-57-43_image.nwb: 1 issue
+2026-12-13 05:34:35,893 [    INFO] [484/1030] sub-583415/sub-583415_ses-tmaze-2022-10-20T14-31-10_image.nwb: 1 issue
+2026-12-13 05:34:37,213 [    INFO] [485/1030] sub-816516/sub-816516_ses-reaching-test-2024-08-13T14-52-28_image.nwb: 1 issue
+2026-12-13 05:34:39,003 [    INFO] [486/1030] sub-934107/sub-934107_ses-oft-2025-05-06T16-45-23_behavior+image.nwb: 1 issue
+2026-12-13 05:34:40,043 [    INFO] [487/1030] sub-583415/sub-583415_ses-tmaze-2022-10-17T15-36-04_behavior+image.nwb: 1 issue
+2026-12-13 05:34:40,094 [    INFO] [488/1030] sub-588734/sub-588734_ses-tmaze-2022-10-18T15-32-29_behavior+image.nwb: 1 issue
+2026-12-13 05:34:45,614 [    INFO] [489/1030] sub-743240/sub-743240_ses-tmaze-2023-09-25T09-53-09_behavior+image.nwb: 1 issue
+2026-12-13 05:34:46,327 [    INFO] [490/1030] sub-687643/sub-687643_ses-tmaze-2023-06-26T14-20-33_image.nwb: 1 issue
+2026-12-13 05:34:46,987 [    INFO] [491/1030] sub-687643/sub-687643_ses-tmaze-2023-06-28T09-29-33_image.nwb: 1 issue
+2026-12-13 05:34:47,185 [    INFO] [492/1030] sub-960166/sub-960166_ses-reaching-test-2025-08-18T11-58-22-960166_image.nwb: 1 issue
+2026-12-13 05:34:47,844 [    INFO] [493/1030] sub-687643/sub-687643_ses-tmaze-2023-06-25T14-51-08_image.nwb: 1 issue
+2026-12-13 05:34:47,869 [    INFO] [494/1030] sub-687643/sub-687643_ses-tmaze-2023-06-27T13-14-49_image.nwb: 1 issue
+2026-12-13 05:34:49,623 [    INFO] [495/1030] sub-687643/sub-687643_ses-oft-2023-05-16T15-31-06_behavior+image.nwb: 1 issue
+2026-12-13 05:34:51,682 [    INFO] [496/1030] sub-960166/sub-960166_ses-reaching-test-2025-08-15T11-43-16-960166_image.nwb: 1 issue
+2026-12-13 05:34:52,988 [    INFO] [497/1030] sub-960166/sub-960166_ses-tmaze-2025-07-16T12-12-43_behavior+image.nwb: 1 issue
+2026-12-13 05:34:56,167 [    INFO] [498/1030] sub-579834/sub-579834_ses-tmaze-2022-10-23T16-15-08_image.nwb: 1 issue
+2026-12-13 05:34:56,376 [    INFO] [499/1030] sub-579834/sub-579834_ses-tmaze-2022-10-20T13-54-00_image.nwb: 1 issue
+2026-12-13 05:34:56,802 [    INFO] [500/1030] sub-702561/sub-702561_ses-tmaze-2023-06-05T09-32-32_behavior+image.nwb: 1 issue
+2026-12-13 05:34:57,500 [    INFO] [501/1030] sub-579834/sub-579834_ses-tmaze-2022-10-22T18-02-46_image.nwb: 1 issue
+2026-12-13 05:34:57,535 [    INFO] [502/1030] sub-579834/sub-579834_ses-tmaze-2022-10-21T15-28-36_image.nwb: 1 issue
+2026-12-13 05:35:04,142 [    INFO] [503/1030] sub-579834/sub-579834_ses-tmaze-2022-10-17T14-44-51_behavior+image.nwb: 1 issue
+2026-12-13 05:35:05,684 [    INFO] [504/1030] sub-925015/sub-925015_ses-oft-2025-05-06T16-20-14_behavior+image.nwb: 1 issue
+2026-12-13 05:35:06,589 [    INFO] [505/1030] sub-702564/sub-702564_ses-tmaze-2023-06-05T09-58-28_behavior+image.nwb: 1 issue
+2026-12-13 05:35:07,333 [    INFO] [506/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-16T12-27-13_image.nwb: 1 issue
+2026-12-13 05:35:08,342 [    INFO] [507/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-23T13-42-22_image.nwb: 1 issue
+2026-12-13 05:35:08,943 [    INFO] [508/1030] sub-776769/sub-776769_ses-oft-2024-03-01T10-16-32.nwb: OK
+2026-12-13 05:35:09,041 [    INFO] [509/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-19T10-54-00_image.nwb: 1 issue
+2026-12-13 05:35:15,126 [    INFO] [510/1030] sub-776769/sub-776769_ses-oft-2024-03-05T13-30-56_behavior+image.nwb: 1 issue
+2026-12-13 05:35:15,284 [    INFO] [511/1030] sub-776769/sub-776769_ses-reaching-test-2024-04-24T11-21-30_image.nwb: 1 issue
+2026-12-13 05:35:16,783 [    INFO] [512/1030] sub-776769/sub-776769_ses-oft-2024-03-06T13-54-29.nwb: OK
+2026-12-13 05:35:17,061 [    INFO] [513/1030] sub-776769/sub-776769_ses-reaching-test-2024-04-23T11-57-47_image.nwb: 1 issue
+2026-12-13 05:35:18,191 [    INFO] [514/1030] sub-776769/sub-776769_ses-oft-2024-03-06T12-48-19.nwb: 1 issue
+2026-12-13 05:35:19,627 [    INFO] [515/1030] sub-776769/sub-776769_ses-oft-2024-03-06T14-58-22.nwb: OK
+2026-12-13 05:35:21,086 [    INFO] [516/1030] sub-776769/sub-776769_ses-oft-2024-03-05T15-09-16.nwb: OK
+2026-12-13 05:35:24,827 [    INFO] [517/1030] sub-776769/sub-776769_ses-oft-2024-04-11T08-12-21_behavior+image.nwb: 1 issue
+2026-12-13 05:35:25,458 [    INFO] [518/1030] sub-729837/sub-729837_ses-tmaze-2023-09-25T09-12-10_behavior+image/75679143-9fc5-46d6-b01b-c81a782799f2_external_file_0.mp4: OK
+2026-12-13 05:35:26,333 [    INFO] [519/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-17T13-44-25_image.nwb: 1 issue
+2026-12-13 05:35:26,596 [    INFO] [520/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-23T12-43-44_image.nwb: 1 issue
+2026-12-13 05:35:27,803 [    INFO] [521/1030] sub-584261/sub-584261_ses-tmaze-2022-10-17T16-22-21_behavior+image.nwb: 1 issue
+2026-12-13 05:35:28,593 [    INFO] [522/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-18T13-14-49_image.nwb: 1 issue
+2026-12-13 05:35:29,979 [    INFO] [523/1030] sub-776769/sub-776769_ses-oft-2024-03-05T12-11-33_behavior+image.nwb: 1 issue
+2026-12-13 05:35:30,102 [    INFO] [524/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-23T12-58-12_image/d5e065d8-8756-4ebd-bbeb-dfebfbf4f353_external_file_0.mp4: OK
+2026-12-13 05:35:30,255 [    INFO] [525/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-17T14-41-47_image/475ea2b8-b82e-42e0-9f32-05091b5bda4c_external_file_0.mp4: OK
+2026-12-13 05:35:30,361 [    INFO] [526/1030] sub-750528/sub-750528_ses-oft-2023-11-28T14-52-48_behavior+image.nwb: 1 issue
+2026-12-13 05:35:30,459 [    INFO] [527/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-19T11-45-51_image/033ddcb4-8117-4fa5-a4c5-36e2bf3338e1_external_file_0.mp4: OK
+2026-12-13 05:35:30,568 [    INFO] [528/1030] sub-878491/sub-878491_ses-reaching-test-2025-06-16T16-59-47_image/3f61247b-e1c1-4874-9a53-655a3754598c_external_file_0.mp4: OK
+2026-12-13 05:35:30,660 [    INFO] [529/1030] sub-687642/sub-687642_ses-tmaze-2023-05-16T12-21-10_behavior+image/b0131d75-425b-45e1-b538-009544ab036f_external_file_0.mp4: OK
+2026-12-13 05:35:30,756 [    INFO] [530/1030] sub-798395/sub-798395_ses-oft-2024-04-29T14-54-00_behavior+image/906c85a3-e77f-4088-9cd3-c31d9f677b41_external_file_0.mp4: OK
+2026-12-13 05:35:33,411 [    INFO] [531/1030] sub-702562/sub-702562_ses-tmaze-2023-06-05T09-41-08_behavior+image.nwb: 1 issue
+2026-12-13 05:35:33,483 [    INFO] [532/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-19T10-45-59_image/652884fd-0d2d-4b2b-8cce-519d50404dbe_external_file_0.mp4: OK
+2026-12-13 05:35:33,620 [    INFO] [533/1030] sub-700065/sub-700065_ses-tmaze-2023-05-25T17-19-25_behavior+image.nwb: 1 issue
+2026-12-13 05:35:33,683 [    INFO] [534/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-23T11-53-22_image/feefbe22-256e-47f6-809a-bec2eb75fdd8_external_file_0.mp4: OK
+2026-12-13 05:35:33,750 [    INFO] [535/1030] sub-871749/sub-871749_ses-reaching-test-2025-06-16T15-09-09_image/2be72a8f-8197-44b2-94f4-3e5e6c35ca28_external_file_0.mp4: OK
+2026-12-13 05:35:33,813 [    INFO] [536/1030] sub-810731/sub-810731_ses-oft-2024-06-03T15-19-22_behavior+image/6845a462-bfe0-4526-b8a7-af3b252b881c_external_file_0.mp4: OK
+2026-12-13 05:35:33,877 [    INFO] [537/1030] sub-810731/sub-810731_ses-oft-2024-04-29T15-44-20_behavior+image/a609b185-3081-4adf-9416-045277eca88e_external_file_0.mp4: OK
+2026-12-13 05:35:33,943 [    INFO] [538/1030] sub-960161/sub-960161_ses-reaching-test-2025-08-15T10-07-47-960161_image/6e784cdd-caa2-4d40-9485-000072d7cc29_external_file_0.mp4: OK
+2026-12-13 05:35:34,007 [    INFO] [539/1030] sub-960161/sub-960161_ses-tmaze-2025-07-16T11-57-06_behavior+image/831e2c8e-b90c-49d5-ab85-5a7d845cc335_external_file_0.mp4: OK
+2026-12-13 05:35:34,073 [    INFO] [540/1030] sub-960161/sub-960161_ses-reaching-test-2025-08-18T10-34-44-960161_image/5f3bc01a-7ec6-45cf-84b4-ce04163e52c7_external_file_0.mp4: OK
+2026-12-13 05:35:34,140 [    INFO] [541/1030] sub-776768/sub-776768_ses-tmaze-2024-03-03T14-22-12_image/100db79f-1686-48a1-9439-b6a16ca547c5_external_file_0.mp4: OK
+2026-12-13 05:35:34,205 [    INFO] [542/1030] sub-776768/sub-776768_ses-tmaze-2024-03-05T10-33-57_image/89a24511-f554-4a14-8398-9a7df25240ac_external_file_0.mp4: OK
+2026-12-13 05:35:34,270 [    INFO] [543/1030] sub-776768/sub-776768_ses-oft-2024-02-27T15-56-31_behavior+image/a908b1a3-0603-4a51-9306-1d5f95e23f89_external_file_0.mp4: OK
+2026-12-13 05:35:34,334 [    INFO] [544/1030] sub-776768/sub-776768_ses-tmaze-2024-03-06T10-44-12_image/693845c6-15dd-4bc5-84d6-03216893399a_external_file_0.mp4: OK
+2026-12-13 05:35:34,398 [    INFO] [545/1030] sub-776768/sub-776768_ses-reaching-test-2024-04-19T11-14-48_image/cc238757-7505-40cf-958a-03dfb4aca191_external_file_0.mp4: OK
+2026-12-13 05:35:34,464 [    INFO] [546/1030] sub-776768/sub-776768_ses-reaching-test-2024-04-16T11-47-04_image/097f6722-e13b-48b0-a44c-531782730316_external_file_0.mp4: OK
+2026-12-13 05:35:34,528 [    INFO] [547/1030] sub-776768/sub-776768_ses-tmaze-2024-03-04T10-31-00_image/6d71ef0e-1759-4786-be2c-5497799ed305_external_file_0.mp4: OK
+2026-12-13 05:35:34,595 [    INFO] [548/1030] sub-826977/sub-826977_ses-oft-2024-06-05T11-57-50_behavior+image/3ff04a81-315d-44e2-9bd2-33389f7c71e0_external_file_0.mp4: OK
+2026-12-13 05:35:34,661 [    INFO] [549/1030] sub-816510/sub-816510_ses-reaching-test-2024-07-03T10-46-37_image/64e18b6e-f40e-4f89-8b45-a2ae5f8793f5_external_file_0.mp4: OK
+2026-12-13 05:35:34,727 [    INFO] [550/1030] sub-816510/sub-816510_ses-oft-2024-06-10T12-49-11_behavior+image/f7440434-bfeb-4b43-b6d1-f1a5d13e08b3_external_file_0.mp4: OK
+2026-12-13 05:35:34,792 [    INFO] [551/1030] sub-542163/sub-542163_ses-tmaze-2022-06-18T12-23-45_behavior+image/8d208935-a39e-4576-ac18-7b4a3d906448_external_file_0.mp4: OK
+2026-12-13 05:35:34,855 [    INFO] [552/1030] sub-687644/sub-687644_ses-tmaze-2023-06-28T09-41-23_image/d751b941-9203-4f92-837b-90ea43cc6714_external_file_0.mp4: OK
+2026-12-13 05:35:34,919 [    INFO] [553/1030] sub-687644/sub-687644_ses-tmaze-2023-06-27T13-26-47_image/d3d6374c-c868-493d-9469-781c07d9bc63_external_file_0.mp4: OK
+2026-12-13 05:35:34,984 [    INFO] [554/1030] sub-687644/sub-687644_ses-tmaze-2023-06-26T14-31-31_image/c1c80a95-79de-406e-aed2-01cc7caf3f65_external_file_0.mp4: OK
+2026-12-13 05:35:35,052 [    INFO] [555/1030] sub-687644/sub-687644_ses-tmaze-2023-06-25T15-03-08_image/212decca-15ba-4fcd-8318-5d05aad5becb_external_file_0.mp4: OK
+2026-12-13 05:35:35,118 [    INFO] [556/1030] sub-687644/sub-687644_ses-oft-2023-05-16T15-40-21_behavior+image/d73c929b-8691-465a-b227-c7ef28884ac8_external_file_0.mp4: OK
+2026-12-13 05:35:35,181 [    INFO] [557/1030] sub-687662/sub-687662_ses-reaching-test-2023-06-20T12-59-52_image/81c81b7b-1606-4919-881e-2475bd1604ef_external_file_0.mp4: OK
+2026-12-13 05:35:35,245 [    INFO] [558/1030] sub-687662/sub-687662_ses-tmaze-2023-05-05T13-09-53_behavior+image/59301f18-ab15-4b36-a7fd-80e86c5499db_external_file_0.mp4: OK
+2026-12-13 05:35:35,311 [    INFO] [559/1030] sub-687662/sub-687662_ses-tmaze-2023-05-16T12-46-55_behavior+image/f9dc3ee7-929e-4d61-b715-ed277ee8b379_external_file_0.mp4: OK
+2026-12-13 05:35:35,376 [    INFO] [560/1030] sub-544685/sub-544685_ses-tmaze-2022-06-18T14-00-19_behavior+image/3ff4626f-bac0-4c3e-a8a0-571b4e9d5b30_external_file_0.mp4: OK
+2026-12-13 05:35:35,446 [    INFO] [561/1030] sub-743242/sub-743242_ses-tmaze-2023-09-25T10-01-45_behavior+image/187d9403-82f5-460c-9560-5ae28bf4bc49_external_file_0.mp4: OK
+2026-12-13 05:35:35,510 [    INFO] [562/1030] sub-851592/sub-851592_ses-reaching-test-2025-02-01T18-32-32_image/6a3e42e1-e963-4485-890c-6666a86db10c_external_file_0.mp4: OK
+2026-12-13 05:35:35,575 [    INFO] [563/1030] sub-851592/sub-851592_ses-reaching-test-2025-01-29T12-55-00_image/8ab05a1a-4b85-4473-85e2-5778484b1b66_external_file_0.mp4: OK
+2026-12-13 05:35:35,644 [    INFO] [564/1030] sub-796287/sub-796287_ses-reaching-test-2024-04-24T10-03-17_image/bd177bb7-dcc7-45c6-b123-152d712d40a0_external_file_0.mp4: OK
+2026-12-13 05:35:35,711 [    INFO] [565/1030] sub-796287/sub-796287_ses-oft-2024-04-10T10-38-05_behavior+image/e93e58dc-83ac-4d16-8941-a27882845ef3_external_file_0.mp4: OK
+2026-12-13 05:35:35,777 [    INFO] [566/1030] sub-796287/sub-796287_ses-reaching-test-2024-04-23T10-26-59_image/bbefa615-709a-4f90-bc5c-6a66e7b51d8c_external_file_0.mp4: OK
+2026-12-13 05:35:35,844 [    INFO] [567/1030] sub-978888/sub-978888_ses-oft-2025-10-10T10-48-31_behavior+image/c1c1a238-28b6-4518-ab90-87d15eb65a14_external_file_0.mp4: OK
+2026-12-13 05:35:35,908 [    INFO] [568/1030] sub-914943/sub-914943_ses-reaching-test-2025-06-01T13-55-09-914943_image/5b2ebece-d1c9-4d82-979f-c8a77b23818b_external_file_0.mp4: OK
+2026-12-13 05:35:35,973 [    INFO] [569/1030] sub-914943/sub-914943_ses-reaching-test-2025-06-04T12-23-34-914943_image/b443550d-b7a4-4fc1-a632-33f887329a56_external_file_0.mp4: OK
+2026-12-13 05:35:36,037 [    INFO] [570/1030] sub-914943/sub-914943_ses-oft-2025-05-06T15-48-52_behavior+image/29fbfabf-6397-4e6d-9e63-535ca7c29f82_external_file_0.mp4: OK
+2026-12-13 05:35:36,103 [    INFO] [571/1030] sub-730152/sub-730152_ses-tmaze-2023-11-22T14-59-23_image/062d0236-7dae-47ff-9fd4-dde2810ba821_external_file_0.mp4: OK
+2026-12-13 05:35:36,170 [    INFO] [572/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-10T13-18-30_image/dd9c40af-12aa-4a28-9b66-daee21c9d6f1_external_file_0.mp4: OK
+2026-12-13 05:35:36,233 [    INFO] [573/1030] sub-730152/sub-730152_ses-oft-2023-10-16T11-15-48_behavior+image/d33b412e-22a9-49b5-8bac-7a8d52a0bdf9_external_file_0.mp4: OK
+2026-12-13 05:35:36,299 [    INFO] [574/1030] sub-730152/sub-730152_ses-tmaze-2023-11-23T13-28-55_image/45b04ab3-3e79-4a82-a2e1-fef745eb3694_external_file_0.mp4: OK
+2026-12-13 05:35:36,364 [    INFO] [575/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-14T11-09-02_image/846c42fa-300b-45fd-97de-68efc8c5eaa2_external_file_0.mp4: OK
+2026-12-13 05:35:36,432 [    INFO] [576/1030] sub-730152/sub-730152_ses-tmaze-2023-11-21T14-31-30_image/2a9b0805-f669-4e20-ad92-539362ea6760_external_file_0.mp4: OK
+2026-12-13 05:35:36,503 [    INFO] [577/1030] sub-730152/sub-730152_ses-reaching-test-2023-11-10T13-09-47_image/42361872-a8ae-46ad-acfd-ec2dd912dc32_external_file_0.mp4: OK
+2026-12-13 05:35:36,570 [    INFO] [578/1030] sub-730152/sub-730152_ses-tmaze-2023-11-24T09-03-56_image/0ccb158a-607d-41eb-aaef-7ed7f74394cf_external_file_0.mp4: OK
+2026-12-13 05:35:36,637 [    INFO] [579/1030] sub-726079/sub-726079_ses-tmaze-2023-09-13T14-14-43_behavior+image/99d00fd9-9c35-4d0f-85ac-4a0e9025ea38_external_file_0.mp4: OK
+2026-12-13 05:35:36,704 [    INFO] [580/1030] sub-502044/sub-502044_ses-tmaze-2022-03-25T13-35-27_image/beb28167-ff19-49fd-94a8-4b3278017096_external_file_0.mp4: OK
+2026-12-13 05:35:36,770 [    INFO] [581/1030] sub-502044/sub-502044_ses-tmaze-2022-03-23T16-59-59_image/e81ef528-bba0-4b63-8164-25aa4965b5d3_external_file_0.mp4: OK
+2026-12-13 05:35:36,835 [    INFO] [582/1030] sub-502044/sub-502044_ses-tmaze-2022-03-22T15-18-58_image/78f5cef1-5306-4139-b4da-dc1b333d6459_external_file_0.mp4: OK
+2026-12-13 05:35:36,899 [    INFO] [583/1030] sub-502044/sub-502044_ses-tmaze-2022-03-24T11-30-19_image/8806f685-1016-4cdf-9a57-b681a7d1b0c8_external_file_0.mp4: OK
+2026-12-13 05:35:36,965 [    INFO] [584/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-13T10-44-26_image/8a152560-178d-410e-96d8-f6b64679d6bc_external_file_0.mp4: OK
+2026-12-13 05:35:37,031 [    INFO] [585/1030] sub-842430/sub-842430_ses-oft-2024-09-10T11-13-52_behavior+image/788383b9-c89e-403f-9f6b-bd9d6f2ffd4c_external_file_0.mp4: OK
+2026-12-13 05:35:37,098 [    INFO] [586/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-18T09-43-44_image/8f7904e4-ae38-4193-af39-d2ea0c16d566_external_file_0.mp4: OK
+2026-12-13 05:35:37,164 [    INFO] [587/1030] sub-842430/sub-842430_ses-reaching-test-2024-09-12T12-37-40_image/124d3945-65e0-45b3-80e4-b54aab8a7c56_external_file_0.mp4: OK
+2026-12-13 05:35:37,231 [    INFO] [588/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-19T11-30-17_image/29f7c4f5-631e-49b6-a47f-973a27b033fd_external_file_0.mp4: OK
+2026-12-13 05:35:37,297 [    INFO] [589/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-23T14-19-12_image/bbde7e16-d848-466b-ba91-6c5a4cadd0d8_external_file_0.mp4: OK
+2026-12-13 05:35:37,364 [    INFO] [590/1030] sub-842431/sub-842431_ses-reaching-test-2024-09-16T13-09-57_image/12783dd0-c62a-473c-ae3f-0c092dbf6f42_external_file_0.mp4: OK
+2026-12-13 05:35:37,429 [    INFO] [591/1030] sub-661506/sub-661506_ses-tmaze-2023-05-16T11-53-31_behavior+image/bc795761-d6ab-4c10-8d11-d1b65b2f10e9_external_file_0.mp4: OK
+2026-12-13 05:35:37,497 [    INFO] [592/1030] sub-531641/sub-531641_ses-tmaze-2022-03-23T18-20-30_image/4a97a228-0083-4856-8a6a-f9f453335658_external_file_0.mp4: OK
+2026-12-13 05:35:37,563 [    INFO] [593/1030] sub-531641/sub-531641_ses-tmaze-2022-03-25T15-06-15_image/0ad31117-ce21-46b0-b097-320c30485d96_external_file_0.mp4: OK
+2026-12-13 05:35:37,628 [    INFO] [594/1030] sub-531641/sub-531641_ses-tmaze-2022-03-24T15-32-03_image/ea3c95a5-1ae7-4b7c-b88e-08f974368d33_external_file_0.mp4: OK
+2026-12-13 05:35:37,695 [    INFO] [595/1030] sub-531641/sub-531641_ses-tmaze-2022-03-22T16-49-38_image/70f07495-f533-4d03-9c92-3c05ddcd4cd2_external_file_0.mp4: OK
+2026-12-13 05:35:37,765 [    INFO] [596/1030] sub-741985/sub-741985_ses-tmaze-2023-09-25T09-28-51_behavior+image/f3c7fa70-b7a4-4e15-8b51-1945fab2a571_external_file_0.mp4: OK
+2026-12-13 05:35:37,831 [    INFO] [597/1030] sub-502047/sub-502047_ses-tmaze-2022-03-24T11-57-15_image/374122bc-a96e-4655-9dd4-5688ba42b159_external_file_0.mp4: OK
+2026-12-13 05:35:37,897 [    INFO] [598/1030] sub-502047/sub-502047_ses-tmaze-2022-03-22T15-44-15_image/03109855-fef2-45a8-8f18-7125baedcdb9_external_file_0.mp4: OK
+2026-12-13 05:35:37,964 [    INFO] [599/1030] sub-502047/sub-502047_ses-tmaze-2022-03-25T14-01-53_image/d61f6a94-4320-4d81-85c3-145a7bf1487e_external_file_0.mp4: OK
+2026-12-13 05:35:38,030 [    INFO] [600/1030] sub-502047/sub-502047_ses-tmaze-2022-03-23T17-23-22_image/b3723f1f-358a-4d2f-a9f9-fbf1188136e7_external_file_0.mp4: OK
+2026-12-13 05:35:38,099 [    INFO] [601/1030] sub-698644/sub-698644_ses-tmaze-2023-05-25T17-09-12_behavior+image/39d5c258-7e6e-46c3-9ef3-2e377c92d723_external_file_0.mp4: OK
+2026-12-13 05:35:38,168 [    INFO] [602/1030] sub-714029/sub-714029_ses-tmaze-2023-10-06T08-46-32_image/3e3e6e41-75e4-479a-9aa2-d03b7046e2e2_external_file_0.mp4: OK
+2026-12-13 05:35:38,231 [    INFO] [603/1030] sub-714029/sub-714029_ses-tmaze-2023-10-08T13-48-20_image/aa76a20b-c6bf-487e-b45b-9d23bc7b8d27_external_file_0.mp4: OK
+2026-12-13 05:35:38,298 [    INFO] [604/1030] sub-714029/sub-714029_ses-tmaze-2023-10-09T10-02-59_image/62464e1b-ac09-453c-8472-6a0c09020a55_external_file_0.mp4: OK
+2026-12-13 05:35:38,364 [    INFO] [605/1030] sub-714029/sub-714029_ses-reaching-test-2023-11-10T10-20-03_image/3127a618-ca64-47d0-9b06-5538f0b95690_external_file_0.mp4: OK
+2026-12-13 05:35:38,432 [    INFO] [606/1030] sub-714029/sub-714029_ses-tmaze-2023-10-07T15-25-32_image/15a702d0-2b91-4bfc-b5cb-580af136f71e_external_file_0.mp4: OK
+2026-12-13 05:35:38,498 [    INFO] [607/1030] sub-714029/sub-714029_ses-tmaze-2023-09-21T08-52-24_behavior+image/1ae94cab-8e6c-4534-96c5-96203be0dbc1_external_file_0.mp4: OK
+2026-12-13 05:35:38,565 [    INFO] [608/1030] sub-702566/sub-702566_ses-tmaze-2023-06-05T10-13-43_behavior+image/7c2f0f9c-9269-4c83-8b5d-d6266634bda5_external_file_0.mp4: OK
+2026-12-13 05:35:38,630 [    INFO] [609/1030] sub-717031/sub-717031_ses-tmaze-2023-10-07T15-37-33_image/e034bae6-9f2f-45c3-af33-443c159f6e70_external_file_0.mp4: OK
+2026-12-13 05:35:38,697 [    INFO] [610/1030] sub-717031/sub-717031_ses-tmaze-2023-09-21T09-00-54_behavior+image/62e962e4-e0c4-4fac-b255-91dbc079c235_external_file_0.mp4: OK
+2026-12-13 05:35:38,770 [    INFO] [611/1030] sub-717031/sub-717031_ses-tmaze-2023-10-09T10-15-02_image/5aa53560-5d5d-4679-82b9-b700c244137f_external_file_0.mp4: OK
+2026-12-13 05:35:38,844 [    INFO] [612/1030] sub-717031/sub-717031_ses-tmaze-2023-10-08T14-01-15_image/34ade721-d51d-40f8-9fa1-b282aa5c72ae_external_file_0.mp4: OK
+2026-12-13 05:35:38,909 [    INFO] [613/1030] sub-717031/sub-717031_ses-tmaze-2023-10-06T08-59-31_image/f9f61d33-f842-4a7b-832e-558e118345ac_external_file_0.mp4: OK
+2026-12-13 05:35:38,978 [    INFO] [614/1030] sub-797006/sub-797006_ses-oft-2024-04-29T14-46-41_behavior+image/bfed8d8d-cb88-463d-9e6a-53b9092886c3_external_file_0.mp4: OK
+2026-12-13 05:35:39,043 [    INFO] [615/1030] sub-741989/sub-741989_ses-tmaze-2023-09-25T09-45-13_behavior+image/f115a72b-b154-4377-bb92-53ccad04f5f9_external_file_0.mp4: OK
+2026-12-13 05:35:39,109 [    INFO] [616/1030] sub-708064/sub-708064_ses-tmaze-2023-11-24T08-26-45_image/64f86226-512d-48e8-83b9-b774d43b8b25_external_file_0.mp4: OK
+2026-12-13 05:35:39,177 [    INFO] [617/1030] sub-708064/sub-708064_ses-tmaze-2023-11-21T13-55-35_image/862ec1cf-c373-4c86-990b-17ba19e007e7_external_file_0.mp4: OK
+2026-12-13 05:35:39,241 [    INFO] [618/1030] sub-708064/sub-708064_ses-tmaze-2023-11-22T14-24-59_image/f3b27c6d-aad8-41ae-81f6-823ce0cec676_external_file_0.mp4: OK
+2026-12-13 05:35:39,305 [    INFO] [619/1030] sub-708064/sub-708064_ses-tmaze-2023-11-23T12-54-29_image/fdf85f3c-f0ba-4cb3-be46-c336cadc17c7_external_file_0.mp4: OK
+2026-12-13 05:35:39,370 [    INFO] [620/1030] sub-708064/sub-708064_ses-tmaze-2023-09-21T08-29-54_behavior+image/17c27254-6c9c-44f2-bb03-24c89a837cc1_external_file_0.mp4: OK
+2026-12-13 05:35:39,437 [    INFO] [621/1030] sub-969707/sub-969707_ses-oft-2025-10-10T10-41-05_behavior+image/5f97bcd7-6a7d-42c5-a5a3-a6411da3c196_external_file_0.mp4: OK
+2026-12-13 05:35:39,505 [    INFO] [622/1030] sub-796284/sub-796284_ses-reaching-test-2024-04-24T09-44-40_image/b302cacd-083c-4a0c-8944-49b72e3db253_external_file_0.mp4: OK
+2026-12-13 05:35:39,574 [    INFO] [623/1030] sub-796284/sub-796284_ses-reaching-test-2024-04-23T10-04-21_image/7dc9d24e-5a32-4110-91dd-b5396231ef1c_external_file_0.mp4: OK
+2026-12-13 05:35:39,638 [    INFO] [624/1030] sub-796284/sub-796284_ses-oft-2024-04-10T10-13-17_behavior+image/0511c931-6f75-4c4f-93a7-727bec88ffd8_external_file_0.mp4: OK
+2026-12-13 05:35:39,701 [    INFO] [625/1030] sub-531639/sub-531639_ses-tmaze-2022-03-24T15-18-20_image/0ae616c2-ee32-454f-a2ef-0af793940dc2_external_file_0.mp4: OK
+2026-12-13 05:35:39,765 [    INFO] [626/1030] sub-531639/sub-531639_ses-tmaze-2022-03-22T16-37-11_image/7b8ed624-c01c-4d26-bdf2-28f71acb921c_external_file_0.mp4: OK
+2026-12-13 05:35:39,831 [    INFO] [627/1030] sub-531639/sub-531639_ses-tmaze-2022-03-25T14-53-14_image/de933034-f568-40f0-a15a-4850fc160c67_external_file_0.mp4: OK
+2026-12-13 05:35:39,898 [    INFO] [628/1030] sub-531639/sub-531639_ses-tmaze-2022-03-23T18-09-41_image/993e52c8-fd32-4f38-84c4-7ea4f22560a5_external_file_0.mp4: OK
+2026-12-13 05:35:39,962 [    INFO] [629/1030] sub-661507/sub-661507_ses-tmaze-2023-05-05T12-07-03_behavior+image/228131fe-c9c3-4c69-b614-90e6d03b87a8_external_file_0.mp4: OK
+2026-12-13 05:35:40,028 [    INFO] [630/1030] sub-661507/sub-661507_ses-reaching-test-2023-06-21T15-50-26_image/21ca389a-b52e-474f-bec6-b9dc18efa091_external_file_0.mp4: OK
+2026-12-13 05:35:40,091 [    INFO] [631/1030] sub-661507/sub-661507_ses-reaching-test-2023-06-20T12-22-30_image/f18cbde0-60dd-425f-b12c-e057d89717f9_external_file_0.mp4: OK
+2026-12-13 05:35:40,155 [    INFO] [632/1030] sub-953108/sub-953108_ses-tmaze-2025-07-16T11-40-00_behavior+image/08997be2-2007-443e-ac4a-2f9b61825a52_external_file_0.mp4: OK
+2026-12-13 05:35:40,218 [    INFO] [633/1030] sub-953108/sub-953108_ses-reaching-test-2025-08-19T14-21-04-953108_image/58d9fbd0-4712-47e9-999f-3341d7a980af_external_file_0.mp4: OK
+2026-12-13 05:35:40,282 [    INFO] [634/1030] sub-953108/sub-953108_ses-reaching-test-2025-08-15T14-07-56-953108_image/fbeb469e-0124-4a93-8aa2-846188b3f3cd_external_file_0.mp4: OK
+2026-12-13 05:35:40,347 [    INFO] [635/1030] sub-730154/sub-730154_ses-oft-2023-10-16T11-29-13_behavior+image/c95c1fa9-7d83-4925-9446-12fe4489f0f1_external_file_0.mp4: OK
+2026-12-13 05:35:40,412 [    INFO] [636/1030] sub-779575/sub-779575_ses-tmaze-2024-03-06T11-20-02_image/7ab63c77-87a3-45d4-b14e-5cf863ba1a69_external_file_0.mp4: OK
+2026-12-13 05:35:40,477 [    INFO] [637/1030] sub-779575/sub-779575_ses-tmaze-2024-03-05T11-13-23_image/e93e0a85-a5b5-4cfa-a9db-c56730c2d653_external_file_0.mp4: OK
+2026-12-13 05:35:40,542 [    INFO] [638/1030] sub-779575/sub-779575_ses-tmaze-2024-03-04T11-07-45_image/96fc74ef-232a-46ea-a1c8-e9eda3b82f39_external_file_0.mp4: OK
+2026-12-13 05:35:40,606 [    INFO] [639/1030] sub-779575/sub-779575_ses-tmaze-2024-03-03T14-59-28_image/8fb186e9-2f81-4050-b1f0-31be86e162d3_external_file_0.mp4: OK
+2026-12-13 05:35:40,676 [    INFO] [640/1030] sub-779575/sub-779575_ses-oft-2024-02-27T16-11-17_behavior+image/b892f18e-f974-4f64-ae4a-d59fa1cdac45_external_file_0.mp4: OK
+2026-12-13 05:35:40,744 [    INFO] [641/1030] sub-779575/sub-779575_ses-reaching-test-2024-04-16T13-09-46_image/6d22b1e9-a6d4-4f8a-a94a-2870c244d883_external_file_0.mp4: OK
+2026-12-13 05:35:40,811 [    INFO] [642/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-16T15-27-52_image/55baf500-7307-4cc2-bd1d-0cfbef14ae4d_external_file_0.mp4: OK
+2026-12-13 05:35:40,877 [    INFO] [643/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-18T12-17-56_image/5801b8a2-4520-4f68-a67c-aae7300d7169_external_file_0.mp4: OK
+2026-12-13 05:35:40,943 [    INFO] [644/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-23T12-15-20_image/f03cfc0d-3ad5-4154-8336-bc2b41a815d4_external_file_0.mp4: OK
+2026-12-13 05:35:41,007 [    INFO] [645/1030] sub-871739/sub-871739_ses-reaching-test-2025-06-23T12-22-47_image/8d59c7e7-9050-4195-97ec-880d235ad14f_external_file_0.mp4: OK
+2026-12-13 05:35:41,072 [    INFO] [646/1030] sub-730156/sub-730156_ses-tmaze-2023-09-21T09-30-03_behavior+image/146eba88-bd85-4aa3-a0df-a7d75a821ecb_external_file_0.mp4: OK
+2026-12-13 05:35:41,136 [    INFO] [647/1030] sub-730156/sub-730156_ses-tmaze-2023-10-07T17-05-55_image/6b3db0d4-d0f9-455d-92d7-5c2b4600b7e3_external_file_0.mp4: OK
+2026-12-13 05:35:41,201 [    INFO] [648/1030] sub-730156/sub-730156_ses-tmaze-2023-10-06T16-27-08_image/6c9e46aa-5669-4a64-965c-36531bd652aa_external_file_0.mp4: OK
+2026-12-13 05:35:41,266 [    INFO] [649/1030] sub-730156/sub-730156_ses-tmaze-2023-10-09T11-54-54_image/10568fdc-0226-4e71-9a2e-ad457b45c3d9_external_file_0.mp4: OK
+2026-12-13 05:35:41,331 [    INFO] [650/1030] sub-730156/sub-730156_ses-tmaze-2023-10-08T15-28-51_image/9ad6c407-d2ba-4a59-b29c-310b9a5a4325_external_file_0.mp4: OK
+2026-12-13 05:35:41,398 [    INFO] [651/1030] sub-969704/sub-969704_ses-oft-2025-10-10T10-25-21_behavior+image/b3138fba-00c3-4dba-96d4-de0623064b51_external_file_0.mp4: OK
+2026-12-13 05:35:41,463 [    INFO] [652/1030] sub-698322/sub-698322_ses-oft-2023-05-17T16-15-38_behavior+image/b3f83244-4447-4e95-9b88-e1faef8ca861_external_file_0.mp4: OK
+2026-12-13 05:35:41,529 [    INFO] [653/1030] sub-726082/sub-726082_ses-tmaze-2023-09-13T14-22-45_behavior+image/969c17ad-1230-4b50-900c-747346380e44_external_file_0.mp4: OK
+2026-12-13 05:35:41,595 [    INFO] [654/1030] sub-770699/sub-770699_ses-reaching-test-2024-04-16T10-29-39_image/f4e3ebb1-b045-4675-ac26-6803b8434825_external_file_0.mp4: OK
+2026-12-13 05:35:41,662 [    INFO] [655/1030] sub-770699/sub-770699_ses-tmaze-2024-03-05T09-52-53_image/783ca611-8fa7-43d7-b373-bd4902086757_external_file_0.mp4: OK
+2026-12-13 05:35:41,728 [    INFO] [656/1030] sub-770699/sub-770699_ses-tmaze-2024-03-03T13-45-15_image/6589d933-9666-4d78-a0ac-5e62557d6b29_external_file_0.mp4: OK
+2026-12-13 05:35:41,795 [    INFO] [657/1030] sub-770699/sub-770699_ses-tmaze-2024-03-06T10-08-41_image/a9feb470-4791-4f51-a84d-38c02b7aca79_external_file_0.mp4: OK
+2026-12-13 05:35:41,861 [    INFO] [658/1030] sub-770699/sub-770699_ses-tmaze-2024-03-04T09-45-11_image/44e24f1d-156c-4a81-b53a-ff9f5bd14873_external_file_0.mp4: OK
+2026-12-13 05:35:41,925 [    INFO] [659/1030] sub-770699/sub-770699_ses-oft-2024-02-27T15-34-16_behavior+image/8ee887a3-def9-4598-a7d1-8817cebb735c_external_file_0.mp4: OK
+2026-12-13 05:35:41,990 [    INFO] [660/1030] sub-810734/sub-810734_ses-oft-2024-06-03T15-33-43_behavior+image/f773746e-1ca9-47db-a99f-ce46f61a4afd_external_file_0.mp4: OK
+2026-12-13 05:35:42,055 [    INFO] [661/1030] sub-810734/sub-810734_ses-oft-2024-04-29T16-03-00_behavior+image/d406adca-1e2b-4d34-9bef-90712cc7bd68_external_file_0.mp4: OK
+2026-12-13 05:35:42,119 [    INFO] [662/1030] sub-587999/sub-587999_ses-tmaze-2022-10-18T14-36-08_behavior+image/6f545d77-d587-4949-ac2e-d1dc4fef2f14_external_file_0.mp4: OK
+2026-12-13 05:35:42,188 [    INFO] [663/1030] sub-588001/sub-588001_ses-tmaze-2022-10-18T14-52-26_behavior+image/6f743960-441a-452e-9fa4-1fbfd16d0d34_external_file_0.mp4: OK
+2026-12-13 05:35:42,251 [    INFO] [664/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-24T14-06-00_image/e52056c0-d67b-46a1-a2a1-23a64aa2ec42_external_file_0.mp4: OK
+2026-12-13 05:35:42,316 [    INFO] [665/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-17T11-51-45_image/7adfbbe3-f41d-4903-b607-b4a9d642cf33_external_file_0.mp4: OK
+2026-12-13 05:35:42,381 [    INFO] [666/1030] sub-843357/sub-843357_ses-reaching-test-2024-09-20T10-19-49_image/9b61b3a1-da49-4f2b-b25c-922593af8ec7_external_file_0.mp4: OK
+2026-12-13 05:35:42,446 [    INFO] [667/1030] sub-960849/sub-960849_ses-reaching-test-2025-08-15T13-28-04-960849_image/df719b2a-3125-474e-8fdd-a799094af193_external_file_0.mp4: OK
+2026-12-13 05:35:42,512 [    INFO] [668/1030] sub-960849/sub-960849_ses-tmaze-2025-07-16T12-43-22_behavior+image/5c683699-258a-4ce1-bc33-e633fb9379a2_external_file_0.mp4: OK
+2026-12-13 05:35:42,577 [    INFO] [669/1030] sub-960849/sub-960849_ses-reaching-test-2025-08-18T13-36-40-960849_image/df0d24ba-cb0f-400b-86e9-5da217962b0f_external_file_0.mp4: OK
+2026-12-13 05:35:42,645 [    INFO] [670/1030] sub-969706/sub-969706_ses-oft-2025-10-10T10-34-07_behavior+image/8e4c35d7-c27a-4cb5-b59f-951d2cd72270_external_file_0.mp4: OK
+2026-12-13 05:35:42,711 [    INFO] [671/1030] sub-775251/sub-775251_ses-oft-2024-04-10T11-30-59_behavior+image/2ceb53a2-10d8-434e-aa68-13f08e584577_external_file_0.mp4: OK
+2026-12-13 05:35:42,776 [    INFO] [672/1030] sub-775251/sub-775251_ses-reaching-test-2024-04-23T11-12-39_image/12ca6263-78f0-4906-8579-07752974a30d_external_file_0.mp4: OK
+2026-12-13 05:35:42,842 [    INFO] [673/1030] sub-775251/sub-775251_ses-reaching-test-2024-04-24T10-44-02_image/b2e48704-a0ae-4ce1-be98-65e9074cfd30_external_file_0.mp4: OK
+2026-12-13 05:35:42,906 [    INFO] [674/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-23T16-52-27_image/4adb51d9-5ebe-401a-8a9a-e95a90864b01_external_file_0.mp4: OK
+2026-12-13 05:35:42,972 [    INFO] [675/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-17T09-37-58_image/cd8f3ecc-517d-44a3-91a9-02e705216170_external_file_0.mp4: OK
+2026-12-13 05:35:43,039 [    INFO] [676/1030] sub-828031/sub-828031_ses-reaching-test-2024-08-20T16-19-54_image/64e6eb20-767b-4a2b-a3bc-dc811911f06a_external_file_0.mp4: OK
+2026-12-13 05:35:43,103 [    INFO] [677/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-20T14-51-33_image/ee5dac00-e91d-4325-afc4-45ada9006480_external_file_0.mp4: OK
+2026-12-13 05:35:43,169 [    INFO] [678/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-17T14-14-59_image/e78c61f9-1c8f-4ce8-9099-62f5203e4bb7_external_file_0.mp4: OK
+2026-12-13 05:35:43,234 [    INFO] [679/1030] sub-871738/sub-871738_ses-reaching-test-2025-06-23T12-38-35_image/6aab52e5-6ac1-4da9-9b79-717a2e0f10c0_external_file_0.mp4: OK
+2026-12-13 05:35:43,300 [    INFO] [680/1030] sub-700067/sub-700067_ses-tmaze-2023-05-25T17-27-56_behavior+image/127ea7df-1d7a-4bcf-b157-726c7812136a_external_file_0.mp4: OK
+2026-12-13 05:35:43,365 [    INFO] [681/1030] sub-721926/sub-721926_ses-tmaze-2023-09-13T13-52-27_behavior+image/8c1542ad-09fa-4c88-9e40-aeb746bb1592_external_file_0.mp4: OK
+2026-12-13 05:35:43,431 [    INFO] [682/1030] sub-758502/sub-758502_ses-oft-2024-04-10T15-15-35_behavior+image/26159fe2-279b-43ca-b4f9-3e6db2a7525d_external_file_0.mp4: OK
+2026-12-13 05:35:43,497 [    INFO] [683/1030] sub-758502/sub-758502_ses-reaching-test-2024-04-23T11-35-02_image/848a7ca4-43cc-45ce-887f-8e1a7a22ef18_external_file_0.mp4: OK
+2026-12-13 05:35:43,562 [    INFO] [684/1030] sub-758502/sub-758502_ses-oft-2024-04-10T15-07-35_behavior+image/7d0e8304-e57f-4969-b4d5-2473bbdfb9da_external_file_0.mp4: OK
+2026-12-13 05:35:43,628 [    INFO] [685/1030] sub-758502/sub-758502_ses-reaching-test-2024-04-24T11-02-18_image/6d7a8195-29b4-454c-bdc6-bd2459695ec1_external_file_0.mp4: OK
+2026-12-13 05:35:43,692 [    INFO] [686/1030] sub-775250/sub-775250_ses-oft-2024-04-10T11-07-48_behavior+image/60fd9533-f9f9-4778-b2d6-5d0b1d44c71a_external_file_0.mp4: OK
+2026-12-13 05:35:43,758 [    INFO] [687/1030] sub-775250/sub-775250_ses-reaching-test-2024-04-24T10-24-02_image/e3d524e0-d564-4d38-8da6-754fea9dd6a8_external_file_0.mp4: OK
+2026-12-13 05:35:43,824 [    INFO] [688/1030] sub-779570/sub-779570_ses-tmaze-2024-03-05T10-45-51_image/7d9e9cd8-1598-40a6-8928-dc586c6fface_external_file_0.mp4: OK
+2026-12-13 05:35:43,891 [    INFO] [689/1030] sub-779570/sub-779570_ses-tmaze-2024-03-06T10-55-58_image/cc4a65c5-fb8e-4013-82eb-5be17125a299_external_file_0.mp4: OK
+2026-12-13 05:35:43,956 [    INFO] [690/1030] sub-779570/sub-779570_ses-reaching-test-2024-04-16T12-12-00_image/f8790698-c920-4bcc-8227-706ad11df6f4_external_file_0.mp4: OK
+2026-12-13 05:35:44,020 [    INFO] [691/1030] sub-779570/sub-779570_ses-tmaze-2024-03-04T10-42-51_image/13362a5a-4621-44c4-b70c-1851038890b5_external_file_0.mp4: OK
+2026-12-13 05:35:44,086 [    INFO] [692/1030] sub-779570/sub-779570_ses-tmaze-2024-03-03T14-34-35_image/d4b585d9-8ff7-405f-a317-1d51bdaf6ea4_external_file_0.mp4: OK
+2026-12-13 05:35:44,149 [    INFO] [693/1030] sub-779570/sub-779570_ses-oft-2024-02-27T15-17-17_behavior+image/19dadb2d-116c-4cba-ad4f-ed829c714c3f_external_file_0.mp4: OK
+2026-12-13 05:35:44,213 [    INFO] [694/1030] sub-960847/sub-960847_ses-tmaze-2025-07-16T12-35-27_behavior+image/903c69f0-befa-48f2-aa00-295d833c3d89_external_file_0.mp4: OK
+2026-12-13 05:35:44,277 [    INFO] [695/1030] sub-960847/sub-960847_ses-reaching-test-2025-08-17T13-24-47-960847_image/636f70ec-7c6b-4be1-ab45-95bd2543c6cf_external_file_0.mp4: OK
+2026-12-13 05:35:44,341 [    INFO] [696/1030] sub-960847/sub-960847_ses-reaching-test-2025-08-20T12-20-09-960847_image/349e1553-7f00-4208-84bb-05a0fa30a49e_external_file_0.mp4: OK
+2026-12-13 05:35:44,406 [    INFO] [697/1030] sub-741984/sub-741984_ses-tmaze-2023-09-25T09-21-19_behavior+image/46eb5fb2-05f2-48a1-8dd1-8bae2fdb6a06_external_file_0.mp4: OK
+2026-12-13 05:35:44,471 [    INFO] [698/1030] sub-726078/sub-726078_ses-tmaze-2023-09-12T15-15-19_behavior+image/73e37835-6670-4882-a978-72e5fbfce6aa_external_file_0.mp4: OK
+2026-12-13 05:35:44,539 [    INFO] [699/1030] sub-702565/sub-702565_ses-tmaze-2023-06-05T10-06-22_behavior+image/521b19b2-8912-41d3-80c9-b069262fdc3b_external_file_0.mp4: OK
+2026-12-13 05:35:44,610 [    INFO] [700/1030] sub-717250/sub-717250_ses-tmaze-2023-09-06T14-55-02_behavior+image/6d040378-83f6-44e8-9190-6a14b8fa65fb_external_file_0.mp4: OK
+2026-12-13 05:35:44,677 [    INFO] [701/1030] sub-702563/sub-702563_ses-tmaze-2023-06-05T09-48-38_behavior+image/2aa27cea-0910-4768-ae5a-a4e1684ad283_external_file_0.mp4: OK
+2026-12-13 05:35:44,743 [    INFO] [702/1030] sub-714028/sub-714028_ses-tmaze-2023-10-06T08-33-56_image/a5a3952a-593b-4ef1-af9f-9fc16d2cdccd_external_file_0.mp4: OK
+2026-12-13 05:35:44,808 [    INFO] [703/1030] sub-714028/sub-714028_ses-tmaze-2023-10-07T15-13-15_image/281fbf78-6a48-41b0-86df-18db1256b881_external_file_0.mp4: OK
+2026-12-13 05:35:44,873 [    INFO] [704/1030] sub-714028/sub-714028_ses-reaching-test-2023-11-10T10-03-20_image/66359928-d70f-49dd-b049-75629a52197d_external_file_0.mp4: OK
+2026-12-13 05:35:44,938 [    INFO] [705/1030] sub-714028/sub-714028_ses-tmaze-2023-10-08T13-35-56_image/cc42bbf1-71ca-45b9-8e07-d6d7b0c99bdf_external_file_0.mp4: OK
+2026-12-13 05:35:45,003 [    INFO] [706/1030] sub-714028/sub-714028_ses-tmaze-2023-09-21T08-45-06_behavior+image/21d100c7-8628-4c3a-b44e-f24110f6ce7e_external_file_0.mp4: OK
+2026-12-13 05:35:45,069 [    INFO] [707/1030] sub-714028/sub-714028_ses-reaching-test-2023-11-14T10-08-53_image/79e11710-8117-4dba-a4bc-c77d3400380b_external_file_0.mp4: OK
+2026-12-13 05:35:45,133 [    INFO] [708/1030] sub-714028/sub-714028_ses-tmaze-2023-10-09T09-50-40_image/9360a923-563a-4e36-807a-a2da822b1953_external_file_0.mp4: OK
+2026-12-13 05:35:45,198 [    INFO] [709/1030] sub-707111/sub-707111_ses-tmaze-2023-06-13T17-09-07_behavior+image/b67e0a3a-ad73-455f-9179-0627e3b0834c_external_file_0.mp4: OK
+2026-12-13 05:35:45,262 [    INFO] [710/1030] sub-826978/sub-826978_ses-oft-2024-06-05T12-05-31_behavior+image/c58472be-754c-4047-aec1-b16c32940b5e_external_file_0.mp4: OK
+2026-12-13 05:35:45,328 [    INFO] [711/1030] sub-725299/sub-725299_ses-tmaze-2023-09-21T09-09-32_behavior+image/9f5aff29-7630-418d-a3f7-7a82f082c340_external_file_0.mp4: OK
+2026-12-13 05:35:45,393 [    INFO] [712/1030] sub-725299/sub-725299_ses-tmaze-2023-10-06T14-51-27_image/0cefeeb0-586c-4f6d-bad7-780af32b7960_external_file_0.mp4: OK
+2026-12-13 05:35:45,457 [    INFO] [713/1030] sub-725299/sub-725299_ses-tmaze-2023-10-07T15-50-25_image/8bbf8555-c6a6-4381-9e01-7c95548f1408_external_file_0.mp4: OK
+2026-12-13 05:35:45,523 [    INFO] [714/1030] sub-725299/sub-725299_ses-tmaze-2023-10-08T14-13-27_image/0b1344b9-ed45-44a8-b761-ef4ca7b310de_external_file_0.mp4: OK
+2026-12-13 05:35:45,588 [    INFO] [715/1030] sub-725299/sub-725299_ses-tmaze-2023-10-09T10-28-10_image/85f6b950-531e-47d3-91ec-9cbb17846191_external_file_0.mp4: OK
+2026-12-13 05:35:45,654 [    INFO] [716/1030] sub-960852/sub-960852_ses-tmaze-2025-07-16T12-59-52_behavior+image/8997345f-9065-4842-9da1-1c546bc9e34c_external_file_0.mp4: OK
+2026-12-13 05:35:45,718 [    INFO] [717/1030] sub-960852/sub-960852_ses-reaching-test-2025-08-18T12-57-24-960852_image/aa6ab468-225c-4f7f-906e-6a11956dcc46_external_file_0.mp4: OK
+2026-12-13 05:35:45,782 [    INFO] [718/1030] sub-960852/sub-960852_ses-reaching-test-2025-08-15T12-43-57-960852_image/0c52fa3a-a875-4f00-9523-d58680c2a6a2_external_file_0.mp4: OK
+2026-12-13 05:35:45,848 [    INFO] [719/1030] sub-543453/sub-543453_ses-tmaze-2022-06-18T12-07-43_behavior+image/4555ee74-de8b-4bdb-b509-83bbb955da59_external_file_0.mp4: OK
+2026-12-13 05:35:45,912 [    INFO] [720/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-20T15-44-50_image/9c5c91db-fc7c-4d70-b21c-5a71be3a562f_external_file_0.mp4: OK
+2026-12-13 05:35:45,977 [    INFO] [721/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-14T09-53-36_image/9d07ca42-115b-450d-a235-aa8184d507d0_external_file_0.mp4: OK
+2026-12-13 05:35:46,042 [    INFO] [722/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-16T11-00-22_image/c2c0606f-4cc9-4fdf-b985-2bc29e721d50_external_file_0.mp4: OK
+2026-12-13 05:35:46,109 [    INFO] [723/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-15T10-59-23_image/2440ee3c-2ff6-4b43-affb-e260be8e18d4_external_file_0.mp4: OK
+2026-12-13 05:35:46,177 [    INFO] [724/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-18T08-29-49_image/d4835313-8bfe-4940-811b-cf73f6caceab_external_file_0.mp4: OK
+2026-12-13 05:35:46,247 [    INFO] [725/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-13T14-13-03_image/82426a30-6697-4db1-9d72-3b9a964c5f2d_external_file_0.mp4: OK
+2026-12-13 05:35:46,313 [    INFO] [726/1030] sub-828027/sub-828027_ses-reaching-test-2024-08-23T16-17-58_image/f9998837-62c7-43d8-80f9-654da57cc1c0_external_file_0.mp4: OK
+2026-12-13 05:35:46,380 [    INFO] [727/1030] sub-544686/sub-544686_ses-tmaze-2022-06-18T14-15-38_behavior+image/27214679-6346-4ce6-a880-c79398fc96e9_external_file_0.mp4: OK
+2026-12-13 05:35:46,446 [    INFO] [728/1030] sub-850882/sub-850882_ses-reaching-test-2025-02-01T16-40-02_image/cc25497f-cdba-4377-8c27-20b0e454a711_external_file_0.mp4: OK
+2026-12-13 05:35:46,515 [    INFO] [729/1030] sub-850882/sub-850882_ses-reaching-test-2025-01-29T10-56-44_image/eba99922-6c17-4d1f-b66e-38f1d831a853_external_file_0.mp4: OK
+2026-12-13 05:35:46,584 [    INFO] [730/1030] sub-721927/sub-721927_ses-tmaze-2023-09-13T13-59-12_behavior+image/8776675b-58fd-4757-91f4-332d14047f6a_external_file_0.mp4: OK
+2026-12-13 05:35:46,650 [    INFO] [731/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-16T14-51-18_image/5484ba77-b63f-49a0-8705-95bca8dba2a6_external_file_0.mp4: OK
+2026-12-13 05:35:46,714 [    INFO] [732/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-19T10-26-31_image/ca898cf2-2bca-4097-bca2-152bca83f724_external_file_0.mp4: OK
+2026-12-13 05:35:46,783 [    INFO] [733/1030] sub-871748/sub-871748_ses-reaching-test-2025-06-23T11-29-49_image/f3d18855-530e-45da-aec0-e9fe19847716_external_file_0.mp4: OK
+2026-12-13 05:35:46,849 [    INFO] [734/1030] sub-521557/sub-521557_ses-tmaze-2022-03-25T14-40-09_image/a30e6299-acb4-43c2-a0f6-1f0b83822fb9_external_file_0.mp4: OK
+2026-12-13 05:35:46,914 [    INFO] [735/1030] sub-521557/sub-521557_ses-tmaze-2022-03-23T17-58-15_image/ea35c9ae-b349-4e42-aeeb-952f41a5cf4f_external_file_0.mp4: OK
+2026-12-13 05:35:46,978 [    INFO] [736/1030] sub-521557/sub-521557_ses-tmaze-2022-03-24T15-03-27_image/6cf0707e-59e5-4a78-ae80-8c15bb8f01a8_external_file_0.mp4: OK
+2026-12-13 05:35:47,041 [    INFO] [737/1030] sub-521557/sub-521557_ses-tmaze-2022-03-22T16-22-57_image/d174070c-8a3d-4d0f-a8e1-3c023afd3822_external_file_0.mp4: OK
+2026-12-13 05:35:47,106 [    INFO] [738/1030] sub-798399/sub-798399_ses-oft-2024-04-29T15-15-20_behavior+image/208be050-3ea9-470c-83a9-2c8723093ad7_external_file_0.mp4: OK
+2026-12-13 05:35:47,172 [    INFO] [739/1030] sub-726081/sub-726081_ses-tmaze-2023-09-12T15-21-37_behavior+image/1d808dbe-7f0b-4557-93e3-f787d03173e5_external_file_0.mp4: OK
+2026-12-13 05:35:47,238 [    INFO] [740/1030] sub-581436/sub-581436_ses-tmaze-2022-10-22T18-45-55_image/b77118ca-d876-455e-b8c0-2fb861611fb7_external_file_0.mp4: OK
+2026-12-13 05:35:47,303 [    INFO] [741/1030] sub-581436/sub-581436_ses-tmaze-2022-10-23T17-10-17_image/00ebd80a-d3fc-43c6-85cd-4930c5696b5e_external_file_0.mp4: OK
+2026-12-13 05:35:47,368 [    INFO] [742/1030] sub-581436/sub-581436_ses-tmaze-2022-10-21T16-21-39_image/79cda4db-2f69-4273-a3e9-3648944b871a_external_file_0.mp4: OK
+2026-12-13 05:35:47,434 [    INFO] [743/1030] sub-581436/sub-581436_ses-tmaze-2022-10-17T15-51-14_behavior+image/97d5751b-a00f-442e-8e73-a48117e6d608_external_file_0.mp4: OK
+2026-12-13 05:35:47,500 [    INFO] [744/1030] sub-581436/sub-581436_ses-tmaze-2022-10-20T14-43-21_image/889cd8c9-3d4d-42f2-9913-aa5d3e9c8bd6_external_file_0.mp4: OK
+2026-12-13 05:35:47,565 [    INFO] [745/1030] sub-776767/sub-776767_ses-tmaze-2024-03-03T14-09-35_image/8745d854-f970-4041-90fd-779159a8a4f8_external_file_0.mp4: OK
+2026-12-13 05:35:47,629 [    INFO] [746/1030] sub-776767/sub-776767_ses-tmaze-2024-03-04T10-18-09_image/e0de18fa-20de-4aaa-9671-7e11d8b6a707_external_file_0.mp4: OK
+2026-12-13 05:35:47,692 [    INFO] [747/1030] sub-776767/sub-776767_ses-tmaze-2024-03-06T10-32-25_image/98ebf9ba-cadd-40f9-a45c-846d2c3a6d35_external_file_0.mp4: OK
+2026-12-13 05:35:47,756 [    INFO] [748/1030] sub-776767/sub-776767_ses-reaching-test-2024-04-19T10-55-13_image/551f3c69-ab53-44c0-a4d2-fcdaac4ba3f2_external_file_0.mp4: OK
+2026-12-13 05:35:47,821 [    INFO] [749/1030] sub-776767/sub-776767_ses-oft-2024-02-27T15-48-42_behavior+image/269d2a37-e636-41bc-b2cd-1db60efd0762_external_file_0.mp4: OK
+2026-12-13 05:35:47,886 [    INFO] [750/1030] sub-776767/sub-776767_ses-tmaze-2024-03-05T10-19-51_image/74c77bd0-29db-47e1-8897-6d7c73b91340_external_file_0.mp4: OK
+2026-12-13 05:35:47,952 [    INFO] [751/1030] sub-776767/sub-776767_ses-reaching-test-2024-04-16T11-27-25_image/6940578b-d480-4856-b745-648c889bedf3_external_file_0.mp4: OK
+2026-12-13 05:35:48,015 [    INFO] [752/1030] sub-717028/sub-717028_ses-tmaze-2023-11-24T08-52-09_image/c3fe7068-eb93-4db2-b208-4447613969eb_external_file_0.mp4: OK
+2026-12-13 05:35:48,078 [    INFO] [753/1030] sub-717028/sub-717028_ses-tmaze-2023-11-21T14-19-13_image/7bef0327-c266-49d3-8a95-577d38d0f433_external_file_0.mp4: OK
+2026-12-13 05:35:48,140 [    INFO] [754/1030] sub-717028/sub-717028_ses-reaching-test-2023-11-10T12-05-18_image/c8bef6f9-7769-442d-8d23-c0eefb829937_external_file_0.mp4: OK
+2026-12-13 05:35:48,203 [    INFO] [755/1030] sub-717028/sub-717028_ses-tmaze-2023-11-23T13-16-49_image/3fde4929-6ffb-4b14-b320-f0dcd817f144_external_file_0.mp4: OK
+2026-12-13 05:35:48,268 [    INFO] [756/1030] sub-717028/sub-717028_ses-tmaze-2023-09-21T10-06-08_behavior+image/422d8c5a-77bd-4907-bb88-ef98fd5031ef_external_file_0.mp4: OK
+2026-12-13 05:35:48,332 [    INFO] [757/1030] sub-717028/sub-717028_ses-tmaze-2023-11-22T14-47-16_image/01800170-5b14-4ce2-9934-92933ef4bf07_external_file_0.mp4: OK
+2026-12-13 05:35:48,396 [    INFO] [758/1030] sub-717028/sub-717028_ses-reaching-test-2023-11-14T10-32-41_image/94d6fe05-aed7-4b2d-87c4-43cf380a2b59_external_file_0.mp4: OK
+2026-12-13 05:35:48,462 [    INFO] [759/1030] sub-544684/sub-544684_ses-tmaze-2022-06-18T13-45-10_behavior+image/24fd5d8d-7a0f-460e-ad52-405668eae272_external_file_0.mp4: OK
+2026-12-13 05:35:48,524 [    INFO] [760/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-31T10-46-20_image/50289816-c6df-4f1f-aa46-6c3582ef3a62_external_file_0.mp4: OK
+2026-12-13 05:35:48,588 [    INFO] [761/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-18T12-46-22_image/88679e6f-f3a3-4fee-a39b-477fad255b05_external_file_0.mp4: OK
+2026-12-13 05:35:48,652 [    INFO] [762/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-17T12-29-35_image/4766a187-d41a-4fef-9391-f439213acef2_external_file_0.mp4: OK
+2026-12-13 05:35:48,714 [    INFO] [763/1030] sub-741417/sub-741417_ses-reaching-test-2024-01-23T12-19-41_image/31d16988-dacf-4b9f-8b10-eff1a29c1be7_external_file_0.mp4: OK
+2026-12-13 05:35:48,779 [    INFO] [764/1030] sub-725300/sub-725300_ses-tmaze-2023-10-07T16-03-21_image/3f814c62-bf4a-4b4a-9782-e9fdbbb6e7c7_external_file_0.mp4: OK
+2026-12-13 05:35:48,844 [    INFO] [765/1030] sub-725300/sub-725300_ses-tmaze-2023-09-21T09-16-35_behavior+image/55320aac-adf7-4fda-87e1-8804e9a73891_external_file_0.mp4: OK
+2026-12-13 05:35:48,911 [    INFO] [766/1030] sub-725300/sub-725300_ses-tmaze-2023-10-09T10-45-23_image/b07d30ee-3297-4898-acd0-034f0ab3f96b_external_file_0.mp4: OK
+2026-12-13 05:35:48,975 [    INFO] [767/1030] sub-725300/sub-725300_ses-tmaze-2023-10-06T15-03-40_image/3dc077ca-03e9-4f94-abaa-fa0ac31de2bc_external_file_0.mp4: OK
+2026-12-13 05:35:49,041 [    INFO] [768/1030] sub-725300/sub-725300_ses-tmaze-2023-10-08T14-27-38_image/472ddfc3-89f8-44c9-a778-cc7b70be9e17_external_file_0.mp4: OK
+2026-12-13 05:35:49,106 [    INFO] [769/1030] sub-812262/sub-812262_ses-oft-2024-06-10T13-44-07_behavior+image/95c9d616-a80c-46af-aee5-a1246ebe2897_external_file_0.mp4: OK
+2026-12-13 05:35:49,170 [    INFO] [770/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-02T11-35-14_image/7a75160a-a7d7-4bf4-ba85-b9e56c1c69b9_external_file_0.mp4: OK
+2026-12-13 05:35:49,234 [    INFO] [771/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-04T09-34-06_image/f4b5a02b-da41-486c-aefb-5bbb1598df23_external_file_0.mp4: OK
+2026-12-13 05:35:49,296 [    INFO] [772/1030] sub-812262/sub-812262_ses-oft-2024-06-05T15-24-47_behavior+image/f92be230-7209-4930-99cd-1d1a5bce6dd3_external_file_0.mp4: OK
+2026-12-13 05:35:49,362 [    INFO] [773/1030] sub-812262/sub-812262_ses-reaching-test-2024-07-03T11-34-22_image/a8ff1cce-722f-41a7-8720-4684ed64b850_external_file_0.mp4: OK
+2026-12-13 05:35:49,427 [    INFO] [774/1030] sub-579837/sub-579837_ses-tmaze-2022-10-23T16-44-59_image/f0431dd7-924b-4afb-8c02-981b2db23692_external_file_0.mp4: OK
+2026-12-13 05:35:49,491 [    INFO] [775/1030] sub-579837/sub-579837_ses-tmaze-2022-10-20T14-17-52_image/3e9df77c-c0da-4006-8a8a-e27796284320_external_file_0.mp4: OK
+2026-12-13 05:35:49,555 [    INFO] [776/1030] sub-579837/sub-579837_ses-tmaze-2022-10-21T15-55-36_image/f2354f32-0f09-4d27-aac1-1d483f98f1ee_external_file_0.mp4: OK
+2026-12-13 05:35:49,621 [    INFO] [777/1030] sub-579837/sub-579837_ses-tmaze-2022-10-17T15-17-08_behavior+image/b0117a12-b396-42ed-a219-b3a117bc5fb0_external_file_0.mp4: OK
+2026-12-13 05:35:49,687 [    INFO] [778/1030] sub-579837/sub-579837_ses-tmaze-2022-10-22T18-24-50_image/8fff93a7-f79a-4384-b568-e6a86ca3b13e_external_file_0.mp4: OK
+2026-12-13 05:35:49,756 [    INFO] [779/1030] sub-770700/sub-770700_ses-tmaze-2024-03-05T10-06-35_image/a8e4f8be-7849-4b9a-97e0-a203915a787e_external_file_0.mp4: OK
+2026-12-13 05:35:49,822 [    INFO] [780/1030] sub-770700/sub-770700_ses-reaching-test-2024-04-19T10-37-12_image/bdb7d7ef-522d-4059-8a4a-106c732def58_external_file_0.mp4: OK
+2026-12-13 05:35:49,887 [    INFO] [781/1030] sub-770700/sub-770700_ses-oft-2024-02-27T15-41-10_behavior+image/52e31538-9785-45e3-b882-56a12261d950_external_file_0.mp4: OK
+2026-12-13 05:35:49,953 [    INFO] [782/1030] sub-770700/sub-770700_ses-tmaze-2024-03-04T09-57-54_image/95ffd748-56b2-4570-9c32-1ca7db334a18_external_file_0.mp4: OK
+2026-12-13 05:35:50,021 [    INFO] [783/1030] sub-770700/sub-770700_ses-tmaze-2024-03-06T10-20-27_image/bc763ed2-37b3-4cd9-8652-270360a32b90_external_file_0.mp4: OK
+2026-12-13 05:35:50,088 [    INFO] [784/1030] sub-770700/sub-770700_ses-reaching-test-2024-04-16T11-06-09_image/905823b4-9d83-45aa-9972-551ee30cd162_external_file_0.mp4: OK
+2026-12-13 05:35:50,155 [    INFO] [785/1030] sub-770700/sub-770700_ses-tmaze-2024-03-03T13-57-27_image/57cde5c6-dc25-436f-865a-9f14738b8b31_external_file_0.mp4: OK
+2026-12-13 05:35:50,220 [    INFO] [786/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-18T14-28-31_image/cb34bc4e-233c-47ba-8328-9077a194b81c_external_file_0.mp4: OK
+2026-12-13 05:35:50,287 [    INFO] [787/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-17T13-18-07_image/389e49e9-b7aa-4cf8-b8c8-74f8c762eebe_external_file_0.mp4: OK
+2026-12-13 05:35:50,354 [    INFO] [788/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-20T11-33-21_image/6f8f487f-1606-4ac3-acea-5fd4cc5bb948_external_file_0.mp4: OK
+2026-12-13 05:35:50,417 [    INFO] [789/1030] sub-842433/sub-842433_ses-reaching-test-2024-09-24T14-39-57_image/8d40a1e2-401f-41b9-8089-6ecff90fc31c_external_file_0.mp4: OK
+2026-12-13 05:35:50,484 [    INFO] [790/1030] sub-960850/sub-960850_ses-reaching-test-2025-08-20T11-37-12-960850_image/5f8854da-f2c0-4beb-9d25-c75c49fb07f1_external_file_0.mp4: OK
+2026-12-13 05:35:50,548 [    INFO] [791/1030] sub-960850/sub-960850_ses-reaching-test-2025-08-17T12-42-55-960850_image/d1dbe079-646b-494a-a80d-bedd0439ac99_external_file_0.mp4: OK
+2026-12-13 05:35:50,616 [    INFO] [792/1030] sub-960850/sub-960850_ses-tmaze-2025-07-16T12-52-49_behavior+image/9fd445d4-2b20-4f59-b49a-1f920adba3e9_external_file_0.mp4: OK
+2026-12-13 05:35:50,682 [    INFO] [793/1030] sub-750533/sub-750533_ses-oft-2024-02-27T15-26-26_behavior+image/e0a7a2e2-ffa8-41e5-8ecd-514e9a629cdf_external_file_0.mp4: OK
+2026-12-13 05:35:50,749 [    INFO] [794/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-20T16-02-25_image/5db31d33-83bf-4750-9839-ca4ce1b7b1d9_external_file_0.mp4: OK
+2026-12-13 05:35:50,817 [    INFO] [795/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-23T16-35-54_image/2e0a49d1-f8ba-4b36-89dc-edaf63d4bfe1_external_file_0.mp4: OK
+2026-12-13 05:35:50,883 [    INFO] [796/1030] sub-816515/sub-816515_ses-reaching-test-2024-08-17T08-47-33_image/b2248ce9-4306-4201-a3dd-b392d828a743_external_file_0.mp4: OK
+2026-12-13 05:35:50,948 [    INFO] [797/1030] sub-812261/sub-812261_ses-oft-2024-06-10T13-21-11_behavior+image/00eb6d65-98b7-47f8-8d70-8134694491f4_external_file_0.mp4: OK
+2026-12-13 05:35:51,013 [    INFO] [798/1030] sub-812261/sub-812261_ses-reaching-test-2024-07-02T11-18-13_image/b009193b-ec46-4f14-a457-9fb589b4eb40_external_file_0.mp4: OK
+2026-12-13 05:35:51,079 [    INFO] [799/1030] sub-851586/sub-851586_ses-reaching-test-2025-02-01T16-57-36_image/8ece60ab-4244-4a79-92ab-810a2a5c1cf3_external_file_0.mp4: OK
+2026-12-13 05:35:51,146 [    INFO] [800/1030] sub-851586/sub-851586_ses-reaching-test-2025-01-29T11-27-17_image/c1900d6f-33b7-4a87-b56b-4624d3af0477_external_file_0.mp4: OK
+2026-12-13 05:35:51,212 [    INFO] [801/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-23T14-00-11_image/a3115736-38f6-49d8-80f4-047094481db2_external_file_0.mp4: OK
+2026-12-13 05:35:51,277 [    INFO] [802/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-16T12-47-37_image/d07d1936-ae05-474b-a7db-f9637f586ad6_external_file_0.mp4: OK
+2026-12-13 05:35:51,341 [    INFO] [803/1030] sub-843359/sub-843359_ses-reaching-test-2024-09-19T11-11-29_image/55bda32a-4dd4-4112-add0-58d5ca350eca_external_file_0.mp4: OK
+2026-12-13 05:35:51,405 [    INFO] [804/1030] sub-551239/sub-551239_ses-tmaze-2022-06-18T13-28-48_behavior+image/683f5048-5fbb-4363-a296-36896fabe637_external_file_0.mp4: OK
+2026-12-13 05:35:51,469 [    INFO] [805/1030] sub-700068/sub-700068_ses-tmaze-2023-05-25T17-36-17_behavior+image/c32a52b9-fe12-48aa-a6de-91278c335b34_external_file_0.mp4: OK
+2026-12-13 05:35:51,536 [    INFO] [806/1030] sub-717027/sub-717027_ses-tmaze-2023-11-22T14-36-07_image/7dd5452a-19ce-4808-a33b-e66ab179f84f_external_file_0.mp4: OK
+2026-12-13 05:35:51,602 [    INFO] [807/1030] sub-717027/sub-717027_ses-tmaze-2023-11-23T13-05-38_image/3bd73496-a322-4ef5-89e2-a178237606c6_external_file_0.mp4: OK
+2026-12-13 05:35:51,669 [    INFO] [808/1030] sub-717027/sub-717027_ses-reaching-test-2023-11-10T12-51-11_image/bb74aeb1-bb48-46da-ae06-253b020e5c95_external_file_0.mp4: OK
+2026-12-13 05:35:51,736 [    INFO] [809/1030] sub-717027/sub-717027_ses-reaching-test-2023-11-14T10-49-14_image/ad95702f-4778-4e2d-9a00-d52de7b30201_external_file_0.mp4: OK
+2026-12-13 05:35:51,803 [    INFO] [810/1030] sub-717027/sub-717027_ses-tmaze-2023-11-21T14-08-04_image/881ee3a6-2aa8-49ec-b4d9-cebf35419a7b_external_file_0.mp4: OK
+2026-12-13 05:35:51,872 [    INFO] [811/1030] sub-717027/sub-717027_ses-tmaze-2023-09-21T09-59-17_behavior+image/70156234-46a3-4b88-97a9-f4f7c067e184_external_file_0.mp4: OK
+2026-12-13 05:35:51,939 [    INFO] [812/1030] sub-717027/sub-717027_ses-tmaze-2023-11-24T08-39-59_image/ad12ffd7-ec1b-4348-893e-ddb1d0828031_external_file_0.mp4: OK
+2026-12-13 05:35:52,004 [    INFO] [813/1030] sub-542158/sub-542158_ses-tmaze-2022-06-18T12-54-40_behavior+image/8b06bd93-cf2b-4e45-9929-1f325a9b9e2e_external_file_0.mp4: OK
+2026-12-13 05:35:52,071 [    INFO] [814/1030] sub-810729/sub-810729_ses-oft-2024-04-29T15-33-23_behavior+image/1408ecd0-a143-4689-a368-76fa1d446d11_external_file_0.mp4: OK
+2026-12-13 05:35:52,138 [    INFO] [815/1030] sub-810729/sub-810729_ses-oft-2024-06-03T15-12-21_behavior+image/ae787d65-b5de-482e-a3cf-ed1069a26302_external_file_0.mp4: OK
+2026-12-13 05:35:52,203 [    INFO] [816/1030] sub-960165/sub-960165_ses-tmaze-2025-07-16T12-05-10_behavior+image/041e4bca-1fc5-45f2-a519-e52f195eba7f_external_file_0.mp4: OK
+2026-12-13 05:35:52,269 [    INFO] [817/1030] sub-960165/sub-960165_ses-reaching-test-2025-08-19T11-35-58-960165_image/dbeadd36-def2-403f-9bfe-62ca56d6ec08_external_file_0.mp4: OK
+2026-12-13 05:35:52,334 [    INFO] [818/1030] sub-960165/sub-960165_ses-reaching-test-2025-08-16T11-08-02-960165_image/ff3ece87-9719-4bcd-af9a-a925a9ea2cde_external_file_0.mp4: OK
+2026-12-13 05:35:52,400 [    INFO] [819/1030] sub-797005/sub-797005_ses-oft-2024-04-29T14-40-31_behavior+image/6705be1a-2abb-40df-904c-3cc27f42fd2a_external_file_0.mp4: OK
+2026-12-13 05:35:52,467 [    INFO] [820/1030] sub-741988/sub-741988_ses-tmaze-2023-09-25T09-37-08_behavior+image/b52bb43a-3455-4048-a308-3d4b7720df62_external_file_0.mp4: OK
+2026-12-13 05:35:52,532 [    INFO] [821/1030] sub-721924/sub-721924_ses-tmaze-2023-09-13T13-37-26_behavior+image/7ae051a1-7669-497e-bcdc-38851a2122c7_external_file_0.mp4: OK
+2026-12-13 05:35:52,599 [    INFO] [822/1030] sub-542159/sub-542159_ses-tmaze-2022-06-18T12-39-07_behavior+image/ffb3fda9-60e2-4e5b-b353-33dba2f53be5_external_file_0.mp4: OK
+2026-12-13 05:35:52,663 [    INFO] [823/1030] sub-856145/sub-856145_ses-reaching-test-2025-02-01T17-35-52_image/ebf4b3dc-6d11-4182-824f-b947201556e2_external_file_0.mp4: OK
+2026-12-13 05:35:52,728 [    INFO] [824/1030] sub-856145/sub-856145_ses-reaching-test-2025-01-29T12-00-49_image/3393e92d-c887-4b8b-badb-1000b61262a8_external_file_0.mp4: OK
+2026-12-13 05:35:52,795 [    INFO] [825/1030] sub-730155/sub-730155_ses-tmaze-2023-09-21T09-23-29_behavior+image/936ec721-d622-42cf-87f3-7558d934d253_external_file_0.mp4: OK
+2026-12-13 05:35:52,861 [    INFO] [826/1030] sub-588733/sub-588733_ses-tmaze-2022-10-18T15-09-35_behavior+image/7149b383-a314-4dff-bb06-c2994f90a651_external_file_0.mp4: OK
+2026-12-13 05:35:52,930 [    INFO] [827/1030] sub-720084/sub-720084_ses-tmaze-2023-10-06T15-29-36_image/700ea4e1-dfc4-4a70-abbf-4a1b7b99f3ef_external_file_0.mp4: OK
+2026-12-13 05:35:52,995 [    INFO] [828/1030] sub-720084/sub-720084_ses-tmaze-2023-10-07T16-28-45_image/3e972463-168f-4f4e-b13e-dcff562729c9_external_file_0.mp4: OK
+2026-12-13 05:35:53,062 [    INFO] [829/1030] sub-720084/sub-720084_ses-tmaze-2023-10-08T14-52-08_image/f88da6df-c86b-4c7e-b624-7acefb23401f_external_file_0.mp4: OK
+2026-12-13 05:35:53,127 [    INFO] [830/1030] sub-720084/sub-720084_ses-tmaze-2023-10-09T11-13-40_image/fea7b857-0aa4-423c-9904-6c65776cf3f7_external_file_0.mp4: OK
+2026-12-13 05:35:53,197 [    INFO] [831/1030] sub-810732/sub-810732_ses-oft-2024-04-29T15-53-09_behavior+image/fbd1d55c-2c68-4287-8d9e-34715c0b6e7a_external_file_0.mp4: OK
+2026-12-13 05:35:53,272 [    INFO] [832/1030] sub-810732/sub-810732_ses-oft-2024-06-03T15-26-01_behavior+image/a5cde0f5-94d3-4e99-b8e6-935afbb8efc9_external_file_0.mp4: OK
+2026-12-13 05:35:53,340 [    INFO] [833/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-17T11-01-17_image/57930aa1-c2a9-45dd-80b9-4084efe95f16_external_file_0.mp4: OK
+2026-12-13 05:35:53,407 [    INFO] [834/1030] sub-821710/sub-821710_ses-oft-2024-09-10T12-05-28_behavior+image/7862ade0-8414-43e3-876a-e7d3501e818d_external_file_0.mp4: OK
+2026-12-13 05:35:53,476 [    INFO] [835/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-11T11-03-24_image/bb04a13c-5fc6-43f2-b7e7-874466bd512b_external_file_0.mp4: OK
+2026-12-13 05:35:53,544 [    INFO] [836/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-13T11-29-24_image/3f500800-33ae-4538-abbd-b11a33683675_external_file_0.mp4: OK
+2026-12-13 05:35:53,610 [    INFO] [837/1030] sub-821710/sub-821710_ses-reaching-test-2024-09-12T13-14-22_image/e7d904cb-8a60-4adf-9aee-afd63edb7dff_external_file_0.mp4: OK
+2026-12-13 05:35:53,678 [    INFO] [838/1030] sub-798398/sub-798398_ses-oft-2024-04-29T15-08-11_behavior+image/edf114b2-0233-43aa-848d-e6c0d968d5db_external_file_0.mp4: OK
+2026-12-13 05:35:53,744 [    INFO] [839/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-13T11-47-17_image/dfa40ce0-d991-414d-8776-a535cafb4c16_external_file_0.mp4: OK
+2026-12-13 05:35:53,813 [    INFO] [840/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-12T13-33-04_image/2ba2e800-de1a-4686-adea-4ac7a5851aee_external_file_0.mp4: OK
+2026-12-13 05:35:53,881 [    INFO] [841/1030] sub-842395/sub-842395_ses-reaching-test-2024-09-17T11-27-21_image/9491be34-97d9-4a6d-a425-b792f5626f12_external_file_0.mp4: OK
+2026-12-13 05:35:53,948 [    INFO] [842/1030] sub-842395/sub-842395_ses-oft-2024-09-10T12-30-21_behavior+image/0c9d7912-9af6-4106-868d-f19443300f97_external_file_0.mp4: OK
+2026-12-13 05:35:54,014 [    INFO] [843/1030] sub-730085/sub-730085_ses-tmaze-2023-10-08T15-03-59_image/a9de0e92-702f-4b87-b450-628a2ced2175_external_file_0.mp4: OK
+2026-12-13 05:35:54,078 [    INFO] [844/1030] sub-730085/sub-730085_ses-tmaze-2023-10-07T16-40-46_image/83c5ca1a-c6f2-4ac6-8d1c-ee26ea3738ac_external_file_0.mp4: OK
+2026-12-13 05:35:54,145 [    INFO] [845/1030] sub-730085/sub-730085_ses-tmaze-2023-10-09T11-30-48_image/361396a6-7c06-4a22-80c6-1601e3dbc5e3_external_file_0.mp4: OK
+2026-12-13 05:35:54,220 [    INFO] [846/1030] sub-730085/sub-730085_ses-tmaze-2023-10-06T15-43-06_image/36a3cedf-e362-488a-8574-8d064c46e81d_external_file_0.mp4: OK
+2026-12-13 05:35:54,294 [    INFO] [847/1030] sub-730085/sub-730085_ses-tmaze-2023-09-21T09-51-39_behavior+image/70d1a63e-75a6-4a45-96e2-0329c6557378_external_file_0.mp4: OK
+2026-12-13 05:35:54,361 [    INFO] [848/1030] sub-502045/sub-502045_ses-tmaze-2022-03-25T13-48-32_image/a2879bc4-9bba-4f55-ab87-8b9b577bee8a_external_file_0.mp4: OK
+2026-12-13 05:35:54,429 [    INFO] [849/1030] sub-502045/sub-502045_ses-tmaze-2022-03-23T17-12-09_image/18bde0fc-1adb-47ab-8de6-e4b2647f1197_external_file_0.mp4: OK
+2026-12-13 05:35:54,495 [    INFO] [850/1030] sub-502045/sub-502045_ses-tmaze-2022-03-22T15-31-16_image/cab058a4-76dc-41ca-a43c-f76247367d6f_external_file_0.mp4: OK
+2026-12-13 05:35:54,561 [    INFO] [851/1030] sub-502045/sub-502045_ses-tmaze-2022-03-24T11-44-11_image/1b4d5b7c-f307-474c-8802-447337b8459d_external_file_0.mp4: OK
+2026-12-13 05:35:54,626 [    INFO] [852/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-18T10-02-39_image/1618b6c8-3c2a-4ef7-8b0f-0381c69fe73e_external_file_0.mp4: OK
+2026-12-13 05:35:54,693 [    INFO] [853/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-17T10-34-57_image/18704ef2-727b-4d46-b993-4dbbce6f3576_external_file_0.mp4: OK
+2026-12-13 05:35:54,761 [    INFO] [854/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-11T10-45-59_image/1726a1b5-e53b-4d56-8e8c-06bf104c121b_external_file_0.mp4: OK
+2026-12-13 05:35:54,828 [    INFO] [855/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-13T11-02-53_image/ca3b0819-1ab7-48c5-8587-a7d97581f299_external_file_0.mp4: OK
+2026-12-13 05:35:54,890 [    INFO] [856/1030] sub-821709/sub-821709_ses-oft-2024-09-10T11-42-10_behavior+image/4c9e2b0c-c509-4764-844c-03f3c22d9154_external_file_0.mp4: OK
+2026-12-13 05:35:54,958 [    INFO] [857/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-12T12-57-21_image/ce7eb537-12b6-4236-94f4-c09f123863da_external_file_0.mp4: OK
+2026-12-13 05:35:55,021 [    INFO] [858/1030] sub-821709/sub-821709_ses-reaching-test-2024-09-20T09-59-51_image/b1f6fa61-0bbb-4831-b301-1614912ba69a_external_file_0.mp4: OK
+2026-12-13 05:35:55,088 [    INFO] [859/1030] sub-914945/sub-914945_ses-oft-2025-05-06T15-56-53_behavior+image/14047f89-4b0a-490a-a04c-a489dbd926a4_external_file_0.mp4: OK
+2026-12-13 05:35:55,152 [    INFO] [860/1030] sub-914945/sub-914945_ses-reaching-test-2025-06-04T12-05-36-914945_image/5095ddf2-3a45-42eb-8afd-65be09f21b3f_external_file_0.mp4: OK
+2026-12-13 05:35:55,217 [    INFO] [861/1030] sub-914945/sub-914945_ses-reaching-test-2025-06-01T13-33-03-914945_image/c064e4e7-c111-4848-9052-0a00d6759ce5_external_file_0.mp4: OK
+2026-12-13 05:35:55,284 [    INFO] [862/1030] sub-776770/sub-776770_ses-reaching-test-2024-04-23T12-41-26_image/776fa7bf-6081-4590-9dc5-8ed191906ad2_external_file_0.mp4: OK
+2026-12-13 05:35:55,350 [    INFO] [863/1030] sub-776770/sub-776770_ses-oft-2024-04-11T08-38-14_behavior+image/55d60c70-1744-4d7e-a07b-92f75ad5a6a2_external_file_0.mp4: OK
+2026-12-13 05:35:55,414 [    INFO] [864/1030] sub-776770/sub-776770_ses-oft-2024-03-05T12-45-35_behavior+image/6b4d58b4-0f97-4170-8c07-ac249d30125c_external_file_0.mp4: OK
+2026-12-13 05:35:55,481 [    INFO] [865/1030] sub-776770/sub-776770_ses-reaching-test-2024-04-24T12-00-45_image/a64fd4f3-b905-4946-859e-0ec0d2247854_external_file_0.mp4: OK
+2026-12-13 05:35:55,547 [    INFO] [866/1030] sub-698323/sub-698323_ses-oft-2023-05-17T16-23-21_behavior+image/1eb08d19-759c-4073-90bc-b4cf60ae3c2a_external_file_0.mp4: OK
+2026-12-13 05:35:55,612 [    INFO] [867/1030] sub-698323/sub-698323_ses-tmaze-2023-06-28T11-55-35_image/1389d049-c94f-4a14-a316-be0629009c73_external_file_0.mp4: OK
+2026-12-13 05:35:55,679 [    INFO] [868/1030] sub-698323/sub-698323_ses-tmaze-2023-06-27T16-31-21_image/cee24689-6912-4d53-a1d1-e378ce4bf723_external_file_0.mp4: OK
+2026-12-13 05:35:55,745 [    INFO] [869/1030] sub-698323/sub-698323_ses-tmaze-2023-06-25T17-19-18_image/2ae9ed85-b9bb-48b0-be38-9d83bb4dba1c_external_file_0.mp4: OK
+2026-12-13 05:35:55,810 [    INFO] [870/1030] sub-698323/sub-698323_ses-tmaze-2023-06-26T16-40-14_image/08ad7662-8c17-4e17-986a-bafa447d3406_external_file_0.mp4: OK
+2026-12-13 05:35:55,874 [    INFO] [871/1030] sub-826979/sub-826979_ses-oft-2024-06-05T12-15-45_behavior+image/9776e5a3-54eb-4fa6-bde7-13c77cc20c48_external_file_0.mp4: OK
+2026-12-13 05:35:55,941 [    INFO] [872/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-19T09-35-20_image/56c2fd37-fb62-4ff1-bf75-734ca7736cdf_external_file_0.mp4: OK
+2026-12-13 05:35:56,007 [    INFO] [873/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-23T10-47-31_image/91ef4144-b5b5-4c4d-92d6-6c57d3b15994_external_file_0.mp4: OK
+2026-12-13 05:35:56,075 [    INFO] [874/1030] sub-871735/sub-871735_ses-reaching-test-2025-06-16T13-54-27_image/8157026f-d253-4acb-91e6-5967183b433c_external_file_0.mp4: OK
+2026-12-13 05:35:56,141 [    INFO] [875/1030] sub-726080/sub-726080_ses-tmaze-2023-09-13T14-05-36_behavior+image/b45bb27a-50a5-4019-97d3-cebbc18da2fa_external_file_0.mp4: OK
+2026-12-13 05:35:56,209 [    INFO] [876/1030] sub-914946/sub-914946_ses-reaching-test-2025-06-04T12-42-33-914946_image/fb3c34d6-3a07-4998-8a4f-7e83dfc942f6_external_file_0.mp4: OK
+2026-12-13 05:35:56,275 [    INFO] [877/1030] sub-914946/sub-914946_ses-oft-2025-05-06T16-04-14_behavior+image/d57ffe32-5e09-4040-9a92-ffb3d441cb20_external_file_0.mp4: OK
+2026-12-13 05:35:56,343 [    INFO] [878/1030] sub-914946/sub-914946_ses-reaching-test-2025-06-01T14-13-38-914946_image/dac9acec-d2f9-432f-8b12-8b6c221b0b51_external_file_0.mp4: OK
+2026-12-13 05:35:56,412 [    INFO] [879/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-16T14-13-47_image/666cb6ff-d3a7-4cac-9b6a-acd1734752ea_external_file_0.mp4: OK
+2026-12-13 05:35:56,481 [    INFO] [880/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-23T11-07-45_image/f18a1dd0-c005-428b-b782-9bc9e52c3e4c_external_file_0.mp4: OK
+2026-12-13 05:35:56,549 [    INFO] [881/1030] sub-871737/sub-871737_ses-reaching-test-2025-06-19T09-55-09_image/6ea74bf5-d193-42f4-935a-510796da2d66_external_file_0.mp4: OK
+2026-12-13 05:35:56,615 [    INFO] [882/1030] sub-542157/sub-542157_ses-tmaze-2022-06-18T13-12-41_behavior+image/fb8e864c-7e47-4e31-93d4-f1dbeec585e0_external_file_0.mp4: OK
+2026-12-13 05:35:56,683 [    INFO] [883/1030] sub-707113/sub-707113_ses-tmaze-2023-06-13T17-16-42_behavior+image/d56c266d-219d-4c19-8c15-afef118b34f6_external_file_0.mp4: OK
+2026-12-13 05:35:56,749 [    INFO] [884/1030] sub-953105/sub-953105_ses-tmaze-2025-07-16T11-28-30_behavior+image/070815e0-569e-49f3-8f94-acede2585ce4_external_file_0.mp4: OK
+2026-12-13 05:35:56,811 [    INFO] [885/1030] sub-810736/sub-810736_ses-oft-2024-06-03T15-40-24_behavior+image/63a5f13d-43c8-4c67-9e9f-416ec83b98fd_external_file_0.mp4: OK
+2026-12-13 05:35:56,879 [    INFO] [886/1030] sub-810736/sub-810736_ses-oft-2024-04-29T16-10-47_behavior+image/942d3ab5-4d92-496c-9cb7-4ec795183964_external_file_0.mp4: OK
+2026-12-13 05:35:56,944 [    INFO] [887/1030] sub-687646/sub-687646_ses-tmaze-2023-06-28T09-53-11_image/34c733a5-b50e-4dd8-a87f-293829549e35_external_file_0.mp4: OK
+2026-12-13 05:35:57,012 [    INFO] [888/1030] sub-687646/sub-687646_ses-tmaze-2023-06-26T14-42-34_image/7d51178b-34cb-4f9f-91d6-ac41827c6162_external_file_0.mp4: OK
+2026-12-13 05:35:57,076 [    INFO] [889/1030] sub-687646/sub-687646_ses-oft-2023-05-16T15-48-49_behavior+image/fa7b7172-364c-445f-a256-e8ed51979135_external_file_0.mp4: OK
+2026-12-13 05:35:57,141 [    INFO] [890/1030] sub-687646/sub-687646_ses-tmaze-2023-06-25T15-16-05_image/c7b368b7-90ff-4148-9f2d-f326c2f31a85_external_file_0.mp4: OK
+2026-12-13 05:35:57,206 [    INFO] [891/1030] sub-687646/sub-687646_ses-tmaze-2023-06-27T13-39-30_image/27879ca3-038b-4cd3-88d0-de902d541316_external_file_0.mp4: OK
+2026-12-13 05:35:57,272 [    INFO] [892/1030] sub-687665/sub-687665_ses-tmaze-2023-06-27T14-16-22_image/d411b19b-e680-4d3d-8a8d-0928e1a9231a_external_file_0.mp4: OK
+2026-12-13 05:35:57,337 [    INFO] [893/1030] sub-687665/sub-687665_ses-tmaze-2023-06-28T10-30-23_image/4d45903d-a8a9-4c7f-9c94-407ea25a7eb7_external_file_0.mp4: OK
+2026-12-13 05:35:57,403 [    INFO] [894/1030] sub-687665/sub-687665_ses-tmaze-2023-06-26T15-17-50_image/a22de820-0f53-49ae-ab68-24baef281d2d_external_file_0.mp4: OK
+2026-12-13 05:35:57,470 [    INFO] [895/1030] sub-687665/sub-687665_ses-tmaze-2023-06-25T15-51-07_image/e8247901-39a0-455e-b8d8-cd2a712d6c7b_external_file_0.mp4: OK
+2026-12-13 05:35:57,540 [    INFO] [896/1030] sub-687665/sub-687665_ses-oft-2023-05-16T16-12-32_behavior+image/35e0d38d-f955-4f09-82ea-f25e4bf6b085_external_file_0.mp4: OK
+2026-12-13 05:35:57,607 [    INFO] [897/1030] sub-802372/sub-802372_ses-reaching-test-2024-04-23T12-22-00_image/c26b3aee-4831-4841-86a0-3cd5afe7f108_external_file_0.mp4: OK
+2026-12-13 05:35:57,673 [    INFO] [898/1030] sub-802372/sub-802372_ses-reaching-test-2024-04-24T11-42-50_image/b27d53b9-3271-4b7c-9b25-4489f3349195_external_file_0.mp4: OK
+2026-12-13 05:35:57,742 [    INFO] [899/1030] sub-802372/sub-802372_ses-oft-2024-04-11T09-03-40_behavior+image/4b858d70-990e-4436-9e5c-b034a2b03b4b_external_file_0.mp4: OK
+2026-12-13 05:35:57,811 [    INFO] [900/1030] sub-802372/sub-802372_ses-oft-2024-04-11T09-15-12_behavior+image/cfa49bc4-b8da-480d-9bfe-640ae8879643_external_file_0.mp4: OK
+2026-12-13 05:35:57,877 [    INFO] [901/1030] sub-729833/sub-729833_ses-tmaze-2023-09-25T08-58-23_behavior+image/1c8aeffc-a3f6-46ae-af0b-f5323056df57_external_file_0.mp4: OK
+2026-12-13 05:35:57,944 [    INFO] [902/1030] sub-513383/sub-513383_ses-tmaze-2022-03-24T14-35-36_image/73c0ddd8-47ee-4db5-8ac9-4a6329ccdd64_external_file_0.mp4: OK
+2026-12-13 05:35:58,011 [    INFO] [903/1030] sub-513383/sub-513383_ses-tmaze-2022-03-23T17-34-51_image/1ddf20d8-70e5-4b0c-b0af-a08dfdeb01ce_external_file_0.mp4: OK
+2026-12-13 05:35:58,077 [    INFO] [904/1030] sub-513383/sub-513383_ses-tmaze-2022-03-22T15-57-53_image/c2ebffde-6bc9-4832-9b23-a6aeb0b3ba3e_external_file_0.mp4: OK
+2026-12-13 05:35:58,146 [    INFO] [905/1030] sub-513383/sub-513383_ses-tmaze-2022-03-25T14-14-36_image/cf230946-b057-4d75-b5a0-7102d8d33eb1_external_file_0.mp4: OK
+2026-12-13 05:35:58,212 [    INFO] [906/1030] sub-729835/sub-729835_ses-tmaze-2023-09-25T09-05-53_behavior+image/7e7247ef-ba57-4940-b225-d0ff8ebb5b44_external_file_0.mp4: OK
+2026-12-13 05:35:58,277 [    INFO] [907/1030] sub-960844/sub-960844_ses-reaching-test-2025-08-18T10-55-57-960844_image/3e831da8-5e77-404b-89a1-d92a9b08f5d2_external_file_0.mp4: OK
+2026-12-13 05:35:58,343 [    INFO] [908/1030] sub-960844/sub-960844_ses-reaching-test-2025-08-15T10-32-06-960844_image/c9fc30ef-2597-4c86-94c4-f9f8b5ecf661_external_file_0.mp4: OK
+2026-12-13 05:35:58,409 [    INFO] [909/1030] sub-960844/sub-960844_ses-tmaze-2025-07-16T12-20-35_behavior+image/0da7d9c9-e735-4a51-a3de-b6941280b703_external_file_0.mp4: OK
+2026-12-13 05:35:58,475 [    INFO] [910/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-19T17-47-44_image/ffeb5b64-b3c9-49d1-8cb9-885432bc46cd_external_file_0.mp4: OK
+2026-12-13 05:35:58,541 [    INFO] [911/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-23T15-10-22_image/84981e9d-2b19-4c7e-bc19-ca7382f0e198_external_file_0.mp4: OK
+2026-12-13 05:35:58,609 [    INFO] [912/1030] sub-843360/sub-843360_ses-reaching-test-2024-09-16T14-11-57_image/b35e8085-db40-47d3-9cd4-a36c2a292240_external_file_0.mp4: OK
+2026-12-13 05:35:58,676 [    INFO] [913/1030] sub-730153/sub-730153_ses-oft-2023-10-16T11-22-19_behavior+image/26d3962b-3876-462a-8d09-373cb0fc8c1c_external_file_0.mp4: OK
+2026-12-13 05:35:58,744 [    INFO] [914/1030] sub-730153/sub-730153_ses-tmaze-2023-11-23T13-40-41_image/520d2b11-2a6c-4fa8-a4a1-835e1b8acfc9_external_file_0.mp4: OK
+2026-12-13 05:35:58,810 [    INFO] [915/1030] sub-730153/sub-730153_ses-tmaze-2023-11-24T09-16-10_image/3ea57849-b44b-4158-8fd4-e2ba6c53dada_external_file_0.mp4: OK
+2026-12-13 05:35:58,880 [    INFO] [916/1030] sub-730153/sub-730153_ses-tmaze-2023-11-22T15-10-43_image/0c9fcddb-136b-405d-b603-c0fe3702bda6_external_file_0.mp4: OK
+2026-12-13 05:35:58,945 [    INFO] [917/1030] sub-730153/sub-730153_ses-tmaze-2023-11-21T14-42-55_image/e1fc0ffc-c948-4003-b8fa-8fadd0f389cf_external_file_0.mp4: OK
+2026-12-13 05:35:59,011 [    INFO] [918/1030] sub-730153/sub-730153_ses-reaching-test-2023-11-10T13-35-24_image/0bdd6b6c-d0f1-4d7e-a0ff-e49852957991_external_file_0.mp4: OK
+2026-12-13 05:35:59,079 [    INFO] [919/1030] sub-730153/sub-730153_ses-reaching-test-2023-11-14T11-29-08_image/48e4ffea-5e1a-4601-a1ae-c324e87002ff_external_file_0.mp4: OK
+2026-12-13 05:35:59,146 [    INFO] [920/1030] sub-725942/sub-725942_ses-tmaze-2023-09-12T15-09-04_behavior+image/50c7b912-6bcd-4f66-aaeb-863440331889_external_file_0.mp4: OK
+2026-12-13 05:35:59,209 [    INFO] [921/1030] sub-810728/sub-810728_ses-oft-2024-04-29T15-26-08_behavior+image/00dd30e9-fdb4-45c9-8266-c4d4ebdeb98e_external_file_0.mp4: OK
+2026-12-13 05:35:59,275 [    INFO] [922/1030] sub-810728/sub-810728_ses-oft-2024-06-03T15-05-28_behavior+image/0f10d50b-4b2f-4159-bea8-a190eae68a66_external_file_0.mp4: OK
+2026-12-13 05:35:59,342 [    INFO] [923/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-18T13-16-42_image/70006a63-67ed-4c9c-b8d8-89ffd1c4d0cb_external_file_0.mp4: OK
+2026-12-13 05:35:59,408 [    INFO] [924/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-23T13-19-45_image/344cd84a-530d-43f7-bdc0-646a4f902f76_external_file_0.mp4: OK
+2026-12-13 05:35:59,476 [    INFO] [925/1030] sub-871746/sub-871746_ses-reaching-test-2025-06-16T17-26-17_image/cdd60be7-cdcf-4439-9342-f5388f513108_external_file_0.mp4: OK
+2026-12-13 05:35:59,543 [    INFO] [926/1030] sub-584260/sub-584260_ses-tmaze-2022-10-17T16-07-08_behavior+image/8b735751-6d2b-4338-bcb7-e7e871161de9_external_file_0.mp4: OK
+2026-12-13 05:35:59,608 [    INFO] [927/1030] sub-584260/sub-584260_ses-tmaze-2022-10-22T18-56-23_image/438983ed-b703-491b-be01-36f3b1af3a6e_external_file_0.mp4: OK
+2026-12-13 05:35:59,676 [    INFO] [928/1030] sub-584260/sub-584260_ses-tmaze-2022-10-21T16-34-21_image/f418a9d2-7fcc-472e-94b6-dcc73e4efa8e_external_file_0.mp4: OK
+2026-12-13 05:35:59,744 [    INFO] [929/1030] sub-584260/sub-584260_ses-tmaze-2022-10-20T14-55-17_image/f7af480b-5d18-486a-9bc5-41f0785d0eca_external_file_0.mp4: OK
+2026-12-13 05:35:59,809 [    INFO] [930/1030] sub-584260/sub-584260_ses-tmaze-2022-10-23T17-22-56_image/73324e75-c373-4d96-ae19-df1d24db7bf4_external_file_0.mp4: OK
+2026-12-13 05:35:59,876 [    INFO] [931/1030] sub-717252/sub-717252_ses-tmaze-2023-09-06T15-02-31_behavior+image/7f1d3730-5209-442f-9f7b-e76a46fd238f_external_file_0.mp4: OK
+2026-12-13 05:35:59,946 [    INFO] [932/1030] sub-729832/sub-729832_ses-tmaze-2023-09-25T08-52-00_behavior+image/4eff94af-0c35-4bc9-9f93-4ac2013ed4b0_external_file_0.mp4: OK
+2026-12-13 05:36:00,015 [    INFO] [933/1030] sub-779574/sub-779574_ses-tmaze-2024-03-06T11-08-11_image/809a611d-98ff-44a3-bd81-fdf772a2ad24_external_file_0.mp4: OK
+2026-12-13 05:36:00,082 [    INFO] [934/1030] sub-779574/sub-779574_ses-reaching-test-2024-04-16T12-48-27_image/929fda95-1c6f-4640-9793-2c5b48a8007a_external_file_0.mp4: OK
+2026-12-13 05:36:00,148 [    INFO] [935/1030] sub-779574/sub-779574_ses-tmaze-2024-03-03T14-46-38_image/601aae42-9c20-4ef0-80bc-a3d96d8713b8_external_file_0.mp4: OK
+2026-12-13 05:36:00,213 [    INFO] [936/1030] sub-779574/sub-779574_ses-oft-2024-02-27T16-04-02_behavior+image/84bb2792-3af6-437d-97a7-e670c018feab_external_file_0.mp4: OK
+2026-12-13 05:36:00,281 [    INFO] [937/1030] sub-779574/sub-779574_ses-tmaze-2024-03-05T10-59-51_image/a4e444a0-bf9b-4917-9e76-6d655a708f08_external_file_0.mp4: OK
+2026-12-13 05:36:00,347 [    INFO] [938/1030] sub-779574/sub-779574_ses-tmaze-2024-03-04T10-55-25_image/f17f5635-9aee-4171-a88e-6020b48b097e_external_file_0.mp4: OK
+2026-12-13 05:36:00,413 [    INFO] [939/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-12T11-59-27_image/41fa1a89-e5b7-46fc-a9f7-f8fdfe054442_external_file_0.mp4: OK
+2026-12-13 05:36:00,481 [    INFO] [940/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-13T09-53-12_image/17eaabf0-74b5-409a-bf84-c6a6ad3e0f44_external_file_0.mp4: OK
+2026-12-13 05:36:00,549 [    INFO] [941/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-17T09-15-44_image/b0253a21-1cd7-4caf-9b73-e625311472e0_external_file_0.mp4: OK
+2026-12-13 05:36:00,617 [    INFO] [942/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-18T09-20-21_image/1fe20bad-b672-4996-aa23-df17b6563f2e_external_file_0.mp4: OK
+2026-12-13 05:36:00,682 [    INFO] [943/1030] sub-829248/sub-829248_ses-reaching-test-2024-09-11T09-50-17_image/da3722bc-d013-4f79-bdd9-6252284a29e4_external_file_0.mp4: OK
+2026-12-13 05:36:00,748 [    INFO] [944/1030] sub-829248/sub-829248_ses-oft-2024-09-10T10-12-10_behavior+image/727c83f1-b13b-465e-97af-147dfd590210_external_file_0.mp4: OK
+2026-12-13 05:36:00,814 [    INFO] [945/1030] sub-851587/sub-851587_ses-reaching-test-2025-01-29T11-43-01_image/67d9595f-7cb5-465d-84d8-96fa08dfeb67_external_file_0.mp4: OK
+2026-12-13 05:36:00,881 [    INFO] [946/1030] sub-851587/sub-851587_ses-reaching-test-2025-02-01T17-15-55_image/864bc074-c0b0-43f9-b307-388645bbc213_external_file_0.mp4: OK
+2026-12-13 05:36:00,947 [    INFO] [947/1030] sub-714027/sub-714027_ses-tmaze-2023-09-21T08-38-08_behavior+image/70656812-9d9b-4a71-b58b-c0f5e8f2e4ef_external_file_0.mp4: OK
+2026-12-13 05:36:01,015 [    INFO] [948/1030] sub-714027/sub-714027_ses-tmaze-2023-10-08T13-23-05_image/53fc6eeb-968b-4004-8e34-9dd5979ec535_external_file_0.mp4: OK
+2026-12-13 05:36:01,082 [    INFO] [949/1030] sub-714027/sub-714027_ses-tmaze-2023-10-07T15-00-30_image/999baf49-13ad-43ff-9719-ca38345220ac_external_file_0.mp4: OK
+2026-12-13 05:36:01,146 [    INFO] [950/1030] sub-714027/sub-714027_ses-tmaze-2023-10-06T08-17-19_image/c053532a-3b8e-49e4-9693-6415b7972fa7_external_file_0.mp4: OK
+2026-12-13 05:36:01,213 [    INFO] [951/1030] sub-714027/sub-714027_ses-reaching-test-2023-11-10T09-44-09_image/6ff43a4f-2161-464b-9f2c-37f90171600f_external_file_0.mp4: OK
+2026-12-13 05:36:01,279 [    INFO] [952/1030] sub-714027/sub-714027_ses-tmaze-2023-10-09T09-37-14_image/5e2f9b6d-b6ed-4657-9872-778fb1527973_external_file_0.mp4: OK
+2026-12-13 05:36:01,346 [    INFO] [953/1030] sub-741415/sub-741415_ses-reaching-test-2024-01-24T13-29-19_image/05db9f26-1843-434a-bd51-941f144b57ee_external_file_0.mp4: OK
+2026-12-13 05:36:01,411 [    INFO] [954/1030] sub-741415/sub-741415_ses-tmaze-2024-02-10T17-35-46_image/effbd766-0904-46b5-9a98-55544b99e2fb_external_file_0.mp4: OK
+2026-12-13 05:36:01,476 [    INFO] [955/1030] sub-741415/sub-741415_ses-tmaze-2024-02-11T18-02-05_image/36f3b6d5-1d63-4d5e-b679-f7fbae63019d_external_file_0.mp4: OK
+2026-12-13 05:36:01,549 [    INFO] [956/1030] sub-741415/sub-741415_ses-tmaze-2024-02-09T10-24-50_image/b2c0fd85-4f4e-4f98-a207-6deb18c0c826_external_file_0.mp4: OK
+2026-12-13 05:36:01,623 [    INFO] [957/1030] sub-741415/sub-741415_ses-tmaze-2024-02-20T15-55-46_behavior+image/b6ed6a69-dd72-4469-8c18-4fb61b009d07_external_file_0.mp4: OK
+2026-12-13 05:36:01,689 [    INFO] [958/1030] sub-741415/sub-741415_ses-tmaze-2024-02-12T09-04-21_image/55e8aa4d-9723-404d-89a5-0e0a919e35d8_external_file_0.mp4: OK
+2026-12-13 05:36:01,757 [    INFO] [959/1030] sub-798396/sub-798396_ses-oft-2024-04-29T15-01-16_behavior+image/641f703a-dec9-4b1a-9a88-bd3cf0039b48_external_file_0.mp4: OK
+2026-12-13 05:36:01,825 [    INFO] [960/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-17T09-40-11_image/6effa475-7367-4f83-a6f1-3ec3abf91fa8_external_file_0.mp4: OK
+2026-12-13 05:36:01,893 [    INFO] [961/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-20T09-19-47_image/faa71e7d-a8d7-4693-a326-4680590debfa_external_file_0.mp4: OK
+2026-12-13 05:36:01,959 [    INFO] [962/1030] sub-842388/sub-842388_ses-oft-2024-09-10T10-44-03_behavior+image/c526ae55-f0d2-42e4-90d7-c6c06a608e8f_external_file_0.mp4: OK
+2026-12-13 05:36:02,023 [    INFO] [963/1030] sub-842388/sub-842388_ses-reaching-test-2024-09-13T10-14-09_image/928ac895-7f20-4b73-ba7b-a1ba8cc708d1_external_file_0.mp4: OK
+2026-12-13 05:36:02,088 [    INFO] [964/1030] sub-502041/sub-502041_ses-tmaze-2022-03-22T15-08-03_image/cb53277b-95d1-4604-9b18-079fbb472072_external_file_0.mp4: OK
+2026-12-13 05:36:02,155 [    INFO] [965/1030] sub-502041/sub-502041_ses-tmaze-2022-03-24T11-15-58_image/f4762845-e062-4a85-be05-6f66b17112d2_external_file_0.mp4: OK
+2026-12-13 05:36:02,220 [    INFO] [966/1030] sub-502041/sub-502041_ses-tmaze-2022-03-23T16-48-57_image/f43c1e05-22ae-41d5-9122-06a84151e4c3_external_file_0.mp4: OK
+2026-12-13 05:36:02,287 [    INFO] [967/1030] sub-502041/sub-502041_ses-tmaze-2022-03-25T13-21-31_image/0f6f3d2e-3efb-44bc-8fda-0c013e07ce23_external_file_0.mp4: OK
+2026-12-13 05:36:02,354 [    INFO] [968/1030] sub-730084/sub-730084_ses-tmaze-2023-09-21T09-45-04_behavior+image/609e7e86-2e18-478c-b022-5928dfeb5218_external_file_0.mp4: OK
+2026-12-13 05:36:02,421 [    INFO] [969/1030] sub-721925/sub-721925_ses-tmaze-2023-09-13T13-30-35_behavior+image/60a3b783-87ee-412f-9076-3a7028b73a08_external_file_0.mp4: OK
+2026-12-13 05:36:02,488 [    INFO] [970/1030] sub-802369/sub-802369_ses-oft-2024-04-11T09-36-03_behavior+image/2a46e354-2bb9-44eb-a505-accb5aadade7_external_file_0.mp4: OK
+2026-12-13 05:36:02,555 [    INFO] [971/1030] sub-802369/sub-802369_ses-reaching-test-2024-04-23T13-07-56_image/c9088bf1-f0f2-4cdd-be19-7e5907ff8c7a_external_file_0.mp4: OK
+2026-12-13 05:36:02,621 [    INFO] [972/1030] sub-579835/sub-579835_ses-tmaze-2022-10-17T15-01-12_behavior+image/d62b5c3f-d5a2-4102-a56d-c075de05be08_external_file_0.mp4: OK
+2026-12-13 05:36:02,687 [    INFO] [973/1030] sub-579835/sub-579835_ses-tmaze-2022-10-20T14-05-25_image/2d287792-4ccd-4fac-bda2-ad8fa7fc8fc5_external_file_0.mp4: OK
+2026-12-13 05:36:02,751 [    INFO] [974/1030] sub-579835/sub-579835_ses-tmaze-2022-10-23T16-32-00_image/d99685df-074b-4121-9fd6-9fe01efe991a_external_file_0.mp4: OK
+2026-12-13 05:36:02,816 [    INFO] [975/1030] sub-579835/sub-579835_ses-tmaze-2022-10-22T18-13-45_image/6fc44243-2df9-4c35-bd4b-ace87ead1581_external_file_0.mp4: OK
+2026-12-13 05:36:02,882 [    INFO] [976/1030] sub-579835/sub-579835_ses-tmaze-2022-10-21T15-42-20_image/f13066ad-b906-4a10-a9fb-8f6325b502c0_external_file_0.mp4: OK
+2026-12-13 05:36:02,950 [    INFO] [977/1030] sub-730082/sub-730082_ses-tmaze-2023-10-06T15-16-47_image/b8deefbb-9d62-4d54-8fde-1a61ba9d93ee_external_file_0.mp4: OK
+2026-12-13 05:36:03,017 [    INFO] [978/1030] sub-730082/sub-730082_ses-tmaze-2023-10-09T11-01-27_image/b3288c32-14bc-41cf-bec6-ab54a1ca428e_external_file_0.mp4: OK
+2026-12-13 05:36:03,083 [    INFO] [979/1030] sub-730082/sub-730082_ses-tmaze-2023-10-08T14-39-52_image/e24a2211-8a54-4c5b-b3c9-08c8b7adb5ce_external_file_0.mp4: OK
+2026-12-13 05:36:03,149 [    INFO] [980/1030] sub-730082/sub-730082_ses-tmaze-2023-10-07T16-16-31_image/741b0b4a-2791-4690-a490-169f62451139_external_file_0.mp4: OK
+2026-12-13 05:36:03,214 [    INFO] [981/1030] sub-730082/sub-730082_ses-tmaze-2023-09-21T09-37-55_behavior+image/abae9d5f-4715-4e2d-b51b-ae72130a9326_external_file_0.mp4: OK
+2026-12-13 05:36:03,280 [    INFO] [982/1030] sub-750530/sub-750530_ses-oft-2023-11-28T15-19-00_behavior+image/5461385a-b02f-4bc4-bc20-f2b69339fa8e_external_file_0.mp4: OK
+2026-12-13 05:36:03,346 [    INFO] [983/1030] sub-953109/sub-953109_ses-tmaze-2025-07-16T11-49-16_behavior+image/0d6d9e86-e177-4de0-b752-c6751f7f1689_external_file_0.mp4: OK
+2026-12-13 05:36:03,412 [    INFO] [984/1030] sub-960845/sub-960845_ses-tmaze-2025-07-16T12-27-33_behavior+image/bfdd6f84-5522-4d99-b3f4-e012ba65d760_external_file_0.mp4: OK
+2026-12-13 05:36:03,479 [    INFO] [985/1030] sub-960845/sub-960845_ses-reaching-test-2025-08-18T11-16-05-960845_image/6a640725-ab2a-4edc-823d-ee980407265b_external_file_0.mp4: OK
+2026-12-13 05:36:03,548 [    INFO] [986/1030] sub-960845/sub-960845_ses-reaching-test-2025-08-15T10-58-34-960845_image/1581845c-3fc4-4249-ab84-30d90a49613a_external_file_0.mp4: OK
+2026-12-13 05:36:03,613 [    INFO] [987/1030] sub-587998/sub-587998_ses-tmaze-2022-10-18T14-20-07_behavior+image/840084c7-71b8-455f-bb3e-564de7190431_external_file_0.mp4: OK
+2026-12-13 05:36:03,680 [    INFO] [988/1030] sub-797004/sub-797004_ses-oft-2024-04-29T14-32-54_behavior+image/8238294f-b116-4198-92ce-a089ddcf2594_external_file_0.mp4: OK
+2026-12-13 05:36:03,745 [    INFO] [989/1030] sub-934107/sub-934107_ses-oft-2025-05-06T16-45-23_behavior+image/9b9981f0-c47e-477a-8563-e4b686b87eae_external_file_0.mp4: OK
+2026-12-13 05:36:03,813 [    INFO] [990/1030] sub-934107/sub-934107_ses-reaching-test-2025-06-04T14-40-20-934107_image/aa4bf7ff-631f-48d7-a732-0644fe86a96e_external_file_0.mp4: OK
+2026-12-13 05:36:03,877 [    INFO] [991/1030] sub-934107/sub-934107_ses-reaching-test-2025-06-01T16-02-22-934107_image/2fa64d86-0baf-4659-9809-b1f538e5a6cb_external_file_0.mp4: OK
+2026-12-13 05:36:03,943 [    INFO] [992/1030] sub-588734/sub-588734_ses-tmaze-2022-10-18T15-32-29_behavior+image/583f87e0-7940-4bfe-b8e2-31a00c340fb1_external_file_0.mp4: OK
+2026-12-13 05:36:04,011 [    INFO] [993/1030] sub-583415/sub-583415_ses-tmaze-2022-10-20T14-31-10_image/2b6e1176-f40c-4e72-9ba9-91c779e29151_external_file_0.mp4: OK
+2026-12-13 05:36:04,075 [    INFO] [994/1030] sub-583415/sub-583415_ses-tmaze-2022-10-23T16-57-43_image/85949956-659d-49ac-ade8-40e0637de3eb_external_file_0.mp4: OK
+2026-12-13 05:36:04,140 [    INFO] [995/1030] sub-583415/sub-583415_ses-tmaze-2022-10-21T16-08-07_image/5c9a7198-1c2c-4c4a-aeb0-249483d6c577_external_file_0.mp4: OK
+2026-12-13 05:36:04,205 [    INFO] [996/1030] sub-583415/sub-583415_ses-tmaze-2022-10-17T15-36-04_behavior+image/ce598500-2064-48b2-b49c-c31f3d16b088_external_file_0.mp4: OK
+2026-12-13 05:36:04,272 [    INFO] [997/1030] sub-583415/sub-583415_ses-tmaze-2022-10-22T18-35-23_image/1f9f8d69-c9c0-4118-8567-f446ceee89ea_external_file_0.mp4: OK
+2026-12-13 05:36:04,337 [    INFO] [998/1030] sub-816516/sub-816516_ses-reaching-test-2024-08-13T14-52-28_image/e232cb01-7029-4fa2-8dd2-dcebf7476d8a_external_file_0.mp4: OK
+2026-12-13 05:36:04,403 [    INFO] [999/1030] sub-743240/sub-743240_ses-tmaze-2023-09-25T09-53-09_behavior+image/cdafec10-f20b-4a1b-81a4-110cf94ea4b3_external_file_0.mp4: OK
+2026-12-13 05:36:04,470 [    INFO] [1000/1030] sub-687643/sub-687643_ses-tmaze-2023-06-26T14-20-33_image/b9ee7dac-fdfc-47be-91cd-855934619b8d_external_file_0.mp4: OK
+2026-12-13 05:36:04,537 [    INFO] [1001/1030] sub-687643/sub-687643_ses-tmaze-2023-06-25T14-51-08_image/2cfbf9e5-551f-4f2f-b036-44d4ca11b386_external_file_0.mp4: OK
+2026-12-13 05:36:04,605 [    INFO] [1002/1030] sub-687643/sub-687643_ses-tmaze-2023-06-28T09-29-33_image/32fdfa36-ed1f-4e7d-98f3-c3e67d7e7837_external_file_0.mp4: OK
+2026-12-13 05:36:04,673 [    INFO] [1003/1030] sub-687643/sub-687643_ses-tmaze-2023-06-27T13-14-49_image/e9a90585-2d58-4d9b-b837-86f87f655ceb_external_file_0.mp4: OK
+2026-12-13 05:36:04,740 [    INFO] [1004/1030] sub-687643/sub-687643_ses-oft-2023-05-16T15-31-06_behavior+image/be16d285-e7bd-458a-988c-f1976842fa56_external_file_0.mp4: OK
+2026-12-13 05:36:04,813 [    INFO] [1005/1030] sub-960166/sub-960166_ses-tmaze-2025-07-16T12-12-43_behavior+image/53707422-2eca-4cf9-a714-979e412dc4d1_external_file_0.mp4: OK
+2026-12-13 05:36:04,887 [    INFO] [1006/1030] sub-960166/sub-960166_ses-reaching-test-2025-08-15T11-43-16-960166_image/e491c599-a4e1-4c52-8d5b-2c3c3d2416a8_external_file_0.mp4: OK
+2026-12-13 05:36:04,961 [    INFO] [1007/1030] sub-960166/sub-960166_ses-reaching-test-2025-08-18T11-58-22-960166_image/a7e03de3-fcf1-45ba-bfd8-a8d5afb22700_external_file_0.mp4: OK
+2026-12-13 05:36:05,031 [    INFO] [1008/1030] sub-702561/sub-702561_ses-tmaze-2023-06-05T09-32-32_behavior+image/a6997f95-ce33-4a04-9dbc-b03bf54531b6_external_file_0.mp4: OK
+2026-12-13 05:36:05,096 [    INFO] [1009/1030] sub-579834/sub-579834_ses-tmaze-2022-10-23T16-15-08_image/d0c9c6df-b7c6-4f00-be3f-495da6e3f005_external_file_0.mp4: OK
+2026-12-13 05:36:05,163 [    INFO] [1010/1030] sub-579834/sub-579834_ses-tmaze-2022-10-17T14-44-51_behavior+image/1d3a5831-ab67-4cc9-ba5f-f323d4a9c785_external_file_0.mp4: OK
+2026-12-13 05:36:05,230 [    INFO] [1011/1030] sub-579834/sub-579834_ses-tmaze-2022-10-21T15-28-36_image/09c377cd-fab6-48ab-8385-695fc26f3991_external_file_0.mp4: OK
+2026-12-13 05:36:05,298 [    INFO] [1012/1030] sub-579834/sub-579834_ses-tmaze-2022-10-20T13-54-00_image/25adf4e3-5a1e-425b-bf5d-fee882f66a8c_external_file_0.mp4: OK
+2026-12-13 05:36:05,365 [    INFO] [1013/1030] sub-579834/sub-579834_ses-tmaze-2022-10-22T18-02-46_image/e6a5ce0f-7b90-4750-9886-1a2dbd0284bb_external_file_0.mp4: OK
+2026-12-13 05:36:05,431 [    INFO] [1014/1030] sub-925015/sub-925015_ses-oft-2025-05-06T16-20-14_behavior+image/bb99f51d-9eda-464c-9862-787ef7c331c5_external_file_0.mp4: OK
+2026-12-13 05:36:05,499 [    INFO] [1015/1030] sub-702564/sub-702564_ses-tmaze-2023-06-05T09-58-28_behavior+image/b20cff61-c25b-4db0-9659-db362971d915_external_file_0.mp4: OK
+2026-12-13 05:36:05,563 [    INFO] [1016/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-23T13-42-22_image/399ad57c-a175-401a-9afd-7d9055e8cbf8_external_file_0.mp4: OK
+2026-12-13 05:36:05,631 [    INFO] [1017/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-19T10-54-00_image/31866abc-3ac9-4226-bc04-5319c5035806_external_file_0.mp4: OK
+2026-12-13 05:36:05,698 [    INFO] [1018/1030] sub-843358/sub-843358_ses-reaching-test-2024-09-16T12-27-13_image/bb4d3c82-dc3f-440e-a91d-785393aa800d_external_file_0.mp4: OK
+2026-12-13 05:36:05,764 [    INFO] [1019/1030] sub-776769/sub-776769_ses-reaching-test-2024-04-24T11-21-30_image/aa578034-be98-409a-bacb-acb13db1ea06_external_file_0.mp4: OK
+2026-12-13 05:36:05,828 [    INFO] [1020/1030] sub-776769/sub-776769_ses-oft-2024-03-05T12-11-33_behavior+image/d94d57ec-2492-4b85-be20-be53045e5fa2_external_file_0.mp4: OK
+2026-12-13 05:36:05,892 [    INFO] [1021/1030] sub-776769/sub-776769_ses-oft-2024-03-05T13-30-56_behavior+image/b6c86b88-6483-4f88-85ec-0565c4b80c0a_external_file_0.mp4: OK
+2026-12-13 05:36:05,959 [    INFO] [1022/1030] sub-776769/sub-776769_ses-oft-2024-04-11T08-12-21_behavior+image/f0b07bb1-6b2e-4c0b-ab57-ce55c9464107_external_file_0.mp4: OK
+2026-12-13 05:36:06,026 [    INFO] [1023/1030] sub-776769/sub-776769_ses-reaching-test-2024-04-23T11-57-47_image/1c8f99de-d229-4d17-bb2b-3518c6513b49_external_file_0.mp4: OK
+2026-12-13 05:36:06,093 [    INFO] [1024/1030] sub-584261/sub-584261_ses-tmaze-2022-10-17T16-22-21_behavior+image/44f6e18d-84c6-4063-8454-64c68bdd7307_external_file_0.mp4: OK
+2026-12-13 05:36:06,158 [    INFO] [1025/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-17T13-44-25_image/5c3e83ac-7de4-41ae-92be-aebdc660f04a_external_file_0.mp4: OK
+2026-12-13 05:36:06,223 [    INFO] [1026/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-23T12-43-44_image/dfcca728-4d82-4278-bba9-af0f60c286ca_external_file_0.mp4: OK
+2026-12-13 05:36:06,291 [    INFO] [1027/1030] sub-750528/sub-750528_ses-oft-2023-11-28T14-52-48_behavior+image/dd1d34dd-67cc-433f-be69-4b53e452bdcd_external_file_0.mp4: OK
+2026-12-13 05:36:06,358 [    INFO] [1028/1030] sub-750528/sub-750528_ses-reaching-test-2024-01-18T13-14-49_image/cc6ce9a9-7d78-45b9-9a4e-7ca9cee5f4d1_external_file_0.mp4: OK
+2026-12-13 05:36:06,426 [    INFO] [1029/1030] sub-702562/sub-702562_ses-tmaze-2023-06-05T09-41-08_behavior+image/4028c735-57df-4aa9-9e1e-954fd740fbe7_external_file_0.mp4: OK
+2026-12-13 05:36:06,495 [    INFO] [1030/1030] sub-700065/sub-700065_ses-tmaze-2023-05-25T17-19-25_behavior+image/60899361-9551-461b-8723-373d776f2148_external_file_0.mp4: OK
+2026-12-13 05:36:08,113 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1538
+By severity:
+  ERROR: 505
+  WARNING: 3
+  INFO: 1030
+By validator:
+  dandi: 1030
+  nwbinspector: 508
+By standard:
+  DANDI-LAYOUT: 1030
+  N/A: 508
+2026-12-13 05:36:08,114 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.23.34Z-3900.log
+2026-12-13 05:36:08,785 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.36.08Z-139352.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
